@@ -2,8 +2,6 @@
 
 **Maulik** · Independent research project · December 2026
 
-*Working version. Two personal reflections (Sections 6.8 and 7.2) and the conclusion are still to be added.*
-
 **How this paper was made.** I chose the question and the topics, decided which topics to drop, set the rule that every topic is researched before it is simulated, came up with the idea of simulating people who make their own choices, and chose many of the sources. An AI assistant (Claude) searched and summarised sources, wrote and ran the simulation code under my direction, and drafted much of the text. The paragraphs marked "My view" are my own opinions. Several cited studies were checked through their abstracts or reliable summaries rather than the full papers.
 
 ---
@@ -417,9 +415,9 @@ The *Predictive History* channel is useful as a **case study of persuasion techn
 
 This is a large-scale "default" too: a belief everyone grows up with and rarely examines.
 
-*Does India's exam system feel like a fair race?*
+*Does India's exam system feel like a fair race to me?*
 
-*[Personal reflection to be added.]*
+**My view:** No, but not for the reason people usually give. The exam paper is the same for everyone; what isn't the same is everything before it: coaching that costs lakhs, living in a city with the good institutes, parents who know how the system works. And after the exam, who you know still matters more than the rank: referrals, contacts and how you present yourself open doors that marks don't. The system needs us to believe the race is fair, because nobody runs a race they think is rigged. Still, I don't think the answer is to give up. People who worked hard and found it didn't pay off often reject effort completely, and that is its own trap. And honestly, if I had the chance to get the advantage, I'd take it too; everyone protects their own family first. What would change my mind: if a student from a village with no coaching had the same chance of a top rank as a student who spent two years in Kota. Until the numbers show that, it's a race with different starting lines.
 
 ### 6.9 Platforms and AI: the people who build the machines explain them
 - **The business model.** A social-media founder describes "a vicious cycle of a dopamine hit at both ends": likes keep the user coming back, and every extra minute earns the platform ad money. The goal is time spent, not good choices.
@@ -501,9 +499,9 @@ Rulers needed people to obey, fight, pay and believe long before there were adve
 
 **What changed is the speed and the precision, not the moves.** Tristan Harris (TED 2017) puts it in one line: when people gossiped on the phone in the 1970s, there weren't "a hundred engineers on the other side of the screen who knew exactly how your psychology worked".
 
-*Which "then vs now" pair surprised me most?*
+*Which "then vs now" pair surprised me most? Is there any move today with no ancient version?*
 
-*[Personal reflection to be added.]*
+**My view:** The one that surprised me most is "the crowd punishes uncomfortable truth". Euripides showed Athens its own massacre and lost the prize, the same city that later sentenced Socrates to death. People say they want the truth, but the person who only tells the truth gets pushed out, then and now. As for a move with no ancient version, I don't think there is one. Everything that happened in the past repeats itself in a new coat of paint. The only real difference is precision: Alexander built one symbol to please two audiences, while an algorithm can now build a different message for every single person and test it on millions before you see it. That isn't a new move, it's the old move with no limit on how many times it can be tried.
 
 ### 7.3 World politics: the same policy under different party labels
 *(336 decisions; 48 AI people in 8 countries: India, the USA, Brazil, the UK, Poland, Nigeria, Turkey and South Korea. In each country there were supporters of two rival parties and people with no party.)*
@@ -919,7 +917,11 @@ The rule-based simulation's big effects come from choices where people start at 
 ---
 
 ## 14. Conclusion
-*[Conclusion to be added.]*
+What surprised me most is that the messenger matters more than the message. The same fear worked from a doctor and failed from an ad; a neighbour's story beat every advertisement; and the same policy was judged by the party that proposed it. People aren't convinced by how good an argument is, or how educated the speaker is, but by who is speaking and how they speak. That is also why the oldest tricks still work: Caesar, Bernays and today's apps all go through people we already trust.
+
+What I now notice in daily life is repetition. The first time I see something, it can feel brilliant. The tenth time, I start to see the pattern, and then it gets boring, and then it feels fake. Noticing that shift is a small defence: when a message keeps coming back to me, I ask who benefits from me seeing it again.
+
+The question I want to test next is whether this holds for real people, not AI ones. With an ethics check and their consent, I would like to show classmates the same choice twice, once pushed by an advert and once by a friend's story, and see whether the friend wins as clearly as it did in the simulations. I also know I can't fully see my own bias, which is exactly why the test should be run on real people rather than on my own judgement.
 
 ---
 

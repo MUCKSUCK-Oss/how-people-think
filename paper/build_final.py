@@ -20,8 +20,6 @@ front = f"""{title}
 
 **Maulik** · Independent research project · December 2026
 
-*Working version. Two personal reflections (Sections 6.8 and 7.2) and the conclusion are still to be added.*
-
 **How this paper was made.** I chose the question and the topics, decided which topics to drop, set the rule that every topic is researched before it is simulated, came up with the idea of simulating people who make their own choices, and chose many of the sources. An AI assistant (Claude) searched and summarised sources, wrote and ran the simulation code under my direction, and drafted much of the text. The paragraphs marked "My view" are my own opinions. Several cited studies were checked through their abstracts or reliable summaries rather than the full papers.
 
 ---

@@ -428,7 +428,9 @@ The *Predictive History* channel is useful as a **case study of persuasion techn
 
 This is a large-scale "default" too: a belief everyone grows up with and rarely examines.
 
-**[TO WRITE]** You are inside India's exam system now. Does it feel like a fair race to you? What would change your mind?
+*Does India's exam system feel like a fair race to me?*
+
+**My view:** No, but not for the reason people usually give. The exam paper is the same for everyone; what isn't the same is everything before it: coaching that costs lakhs, living in a city with the good institutes, parents who know how the system works. And after the exam, who you know still matters more than the rank: referrals, contacts and how you present yourself open doors that marks don't. The system needs us to believe the race is fair, because nobody runs a race they think is rigged. Still, I don't think the answer is to give up. People who worked hard and found it didn't pay off often reject effort completely, and that is its own trap. And honestly, if I had the chance to get the advantage, I'd take it too; everyone protects their own family first. What would change my mind: if a student from a village with no coaching had the same chance of a top rank as a student who spent two years in Kota. Until the numbers show that, it's a race with different starting lines.
 
 ### 6.9 Platforms and AI: the people who build the machines explain them
 *(Added 6 Nov 2026 from WTF Ep 2 "Social Media" and Ep 4 "ChatGPT"; see `sources/topic_notes/`.)*
@@ -512,7 +514,9 @@ Rulers needed people to obey, fight, pay and believe long before there were adve
 
 **What changed is the speed and the precision, not the moves.** Tristan Harris (TED 2017) puts it in one line: when people gossiped on the phone in the 1970s, there weren't "a hundred engineers on the other side of the screen who knew exactly how your psychology worked".
 
-**[TO WRITE]** Which "then vs now" pair surprised you most? Is there any move today that has *no* ancient version?
+*Which "then vs now" pair surprised me most? Is there any move today with no ancient version?*
+
+**My view:** The one that surprised me most is "the crowd punishes uncomfortable truth". Euripides showed Athens its own massacre and lost the prize, the same city that later sentenced Socrates to death. People say they want the truth, but the person who only tells the truth gets pushed out, then and now. As for a move with no ancient version, I don't think there is one. Everything that happened in the past repeats itself in a new coat of paint. The only real difference is precision: Alexander built one symbol to please two audiences, while an algorithm can now build a different message for every single person and test it on millions before you see it. That isn't a new move, it's the old move with no limit on how many times it can be tried.
 
 ### 7.3 World politics: the same policy under different party labels
 *(336 decisions; 48 AI people in 8 countries: India, the USA, Brazil, the UK, Poland, Nigeria, Turkey and South Korea. In each country there were supporters of two rival parties and people with no party.)*
@@ -928,10 +932,11 @@ The rule-based simulation's big effects come from choices where people start at 
 ---
 
 ## 14. Conclusion
-**[TO WRITE]** Write this yourself, in 150–250 words. Suggested shape:
-1. What surprised you most (the stacking? confirmation bias? the default? the neighbour's son? the doctor's "ticking time bomb"?).
-2. One thing you now notice in your daily life that you didn't before.
-3. One question you'd want to test next, for example with real classmates, with an ethics check and their consent.
+What surprised me most is that the messenger matters more than the message. The same fear worked from a doctor and failed from an ad; a neighbour's story beat every advertisement; and the same policy was judged by the party that proposed it. People aren't convinced by how good an argument is, or how educated the speaker is, but by who is speaking and how they speak. That is also why the oldest tricks still work: Caesar, Bernays and today's apps all go through people we already trust.
+
+What I now notice in daily life is repetition. The first time I see something, it can feel brilliant. The tenth time, I start to see the pattern, and then it gets boring, and then it feels fake. Noticing that shift is a small defence: when a message keeps coming back to me, I ask who benefits from me seeing it again.
+
+The question I want to test next is whether this holds for real people, not AI ones. With an ethics check and their consent, I would like to show classmates the same choice twice, once pushed by an advert and once by a friend's story, and see whether the friend wins as clearly as it did in the simulations. I also know I can't fully see my own bias, which is exactly why the test should be run on real people rather than on my own judgement.
 
 ---
 
@@ -1042,7 +1047,7 @@ The rule-based simulation's big effects come from choices where people start at 
 ---
 
 ## Your to-do list for this draft
-1. **Fill in every [TO WRITE].** The opinion questions now have "My view" drafts (24 Nov): rewrite them in your own words. The personal-experience ones (India's exam system, the then-vs-now surprise, the conclusion) are still blank.
+1. **Rewrite Sections 1 and 12 in your own words** (optional; every [TO WRITE] now has text, 4 Dec).
 2. **Edit the "How this paper was made" note** at the top so every sentence is true.
 3. **Check the [CHECK] items**, especially Maron 2020 (ISCHEMIA), Open Science Collaboration 2015, and the Milgram/Asch replication papers.
 4. **Rewrite Sections 1, 12 and 14 in your own words.**
