@@ -447,7 +447,9 @@ The cases come from people across the spectrum: Trump supporters (Chamath Paliha
 
 - **Tested directly:** in the AI-people politics experiment (Section 7.3), supporters on both sides of each rivalry in eight countries showed the same label effect, with the same size on each side.
 
-**[TO WRITE]** Did you notice any bias in which cases you found most interesting?
+*Did I notice any bias in which cases I found most interesting?*
+
+**My view:** I can't answer this, and I don't think anyone can. If I knew where I was biased, I wouldn't be biased there anymore. And if I chose to be biased about something on purpose, that would be a choice, not a blind spot. So when someone asks "where are you biased?", there's no honest answer: if you can really see your bias, either it isn't strong enough to matter, or it isn't a bias at all. That is why the checks in this section (cases from every side, the same trick shown on both sides) matter more than my own judgement.
 
 ---
 
@@ -1038,7 +1040,7 @@ The rule-based simulation's big effects come from choices where people start at 
 ---
 
 ## Your to-do list for this draft
-1. **Fill in every [TO WRITE].** The opinion questions now have "My view" drafts (24 Nov): rewrite them in your own words. The personal-experience ones (Johnson vs the doctor, India's exam system, bias in the cases, the then-vs-now surprise, the conclusion) are still blank.
+1. **Fill in every [TO WRITE].** The opinion questions now have "My view" drafts (24 Nov): rewrite them in your own words. The personal-experience ones (Johnson vs the doctor, India's exam system, the then-vs-now surprise, the conclusion) are still blank.
 2. **Edit the "How this paper was made" note** at the top so every sentence is true.
 3. **Check the [CHECK] items**, especially Maron 2020 (ISCHEMIA), Open Science Collaboration 2015, and the Milgram/Asch replication papers.
 4. **Rewrite Sections 1, 12 and 14 in your own words.**
