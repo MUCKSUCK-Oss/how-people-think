@@ -415,7 +415,9 @@ The *Predictive History* channel is useful as a **case study of persuasion techn
 
 **My view:** People drawn to politics and big-picture theories want certainty: they want the world to work like a maths equation. A channel that "connects the dots" sells that certainty, and it makes the listener feel smart, one of the few who see the truth. Marketing works by selling what people feel they lack, and this sells the feeling of understanding. The same need is why grievance and hate content pays so well online.
 
-**[TO WRITE]** What did *you* find convincing before you knew the techniques?
+*What did I find convincing before I knew the techniques?*
+
+**My view:** At first I was hooked. After the first video I thought, "wow, this guy knows something", and after a few more, "he really knows his stuff". I was crazy about the channel for a while. But the more I watched, the more I noticed he was repeating the same things again and again, just talking around them. Now when his videos show up in my feed I skip them; I can't stand them. Sometimes, in the middle of something, I still remember him and think he was right about something. I also noticed he goes easy on topics he is personally attached to. He is clearly religious, and in the video about Jewish people he called them good people and, in the next sentence, said they were egoistic. Saying something bad and immediately moving on to the next topic showed me he wasn't being honest. So for me it works like this: the first time you consume something, it feels perfect. Consume the same thing again and again and it gets boring, and then it starts to feel gross.
 
 ### 6.8 Institutions: the belief that the race is fair
 - In a WTF conversation, Ruchir Sharma argues that capitalism doesn't need equal outcomes, but it does need a *feeling* of equal opportunity.
@@ -1036,7 +1038,7 @@ The rule-based simulation's big effects come from choices where people start at 
 ---
 
 ## Your to-do list for this draft
-1. **Fill in every [TO WRITE].** The opinion questions now have "My view" drafts (24 Nov): rewrite them in your own words. The personal-experience ones (Johnson vs the doctor, what convinced you, India's exam system, bias in the cases, the then-vs-now surprise, the conclusion) are still blank.
+1. **Fill in every [TO WRITE].** The opinion questions now have "My view" drafts (24 Nov): rewrite them in your own words. The personal-experience ones (Johnson vs the doctor, India's exam system, bias in the cases, the then-vs-now surprise, the conclusion) are still blank.
 2. **Edit the "How this paper was made" note** at the top so every sentence is true.
 3. **Check the [CHECK] items**, especially Maron 2020 (ISCHEMIA), Open Science Collaboration 2015, and the Milgram/Asch replication papers.
 4. **Rewrite Sections 1, 12 and 14 in your own words.**
