@@ -14,14 +14,22 @@ src = (HERE / "paper.md").read_text()
 _, fm, body = src.split("---\n", 2)
 meta = dict(re.findall(r'^(\w+): "(.*)"$', fm, flags=re.M))
 
+statement = ""
+ms = re.search(r"::: statement\n(.*?)\n:::\n", body, flags=re.S)
+if ms:
+    statement = '<div class="statement">' + markdown.markdown(ms.group(1)) + "</div>"
+    body = body[: ms.start()] + "STATEMENT_HERE" + body[ms.end():]
+
 abstract = ""
 m = re.search(r"::: abstract\n(.*?)\n:::\n", body, flags=re.S)
 if m:
     abstract = markdown.markdown(m.group(1))
     body = body[: m.start()] + body[m.end():]
 
-md = lambda t: markdown.markdown(t, extensions=["tables", "sane_lists", "footnotes"])
-main = md(body)
+md = lambda t: markdown.markdown(t, extensions=["tables", "sane_lists", "footnotes", "md_in_html"])
+main = md(body).replace("<p>STATEMENT_HERE</p>", statement)
+# keep each table caption on the same page and column as its table
+main = re.sub(r'(<p class="caption">.*?</p>)\s*(<table>.*?</table>)', r'<div class="tbl">\1\2</div>', main, flags=re.S)
 
 css = """
 @page { size: A4; margin: 20mm 17mm 18mm;
@@ -44,6 +52,11 @@ body { font-family: Georgia, 'Times New Roman', serif; font-size: 10pt; line-hei
 .main th, .main td { border-top: .4pt solid #666; padding: 1mm 1.2mm; vertical-align: top; }
 .main thead th { border-bottom: .6pt solid #000; }
 .main .caption { text-indent: 0; font-size: 8.5pt; margin-top: 2mm; }
+.tbl { break-inside: avoid; }
+.wide { column-span: all; margin: 2mm 0 4mm; }
+.wide table { font-size: 8pt; }
+.statement { border-top: .4pt solid #666; margin-top: 4mm; padding-top: 2mm; font-size: 8.5pt; }
+.statement p { text-indent: 0; margin-bottom: 1.5mm; }
 .refs p { text-indent: -4mm; padding-left: 4mm; font-size: 8.5pt; margin-bottom: 1mm; text-align: left; }
 """ % meta
 
