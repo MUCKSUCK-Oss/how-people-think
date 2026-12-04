@@ -1,0 +1,1834 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="utf-8">
+<title>How Choices Are Made For Us</title><style>
+@page { size: A4; margin: 22mm 20mm; }
+body { font-family: Georgia, 'Times New Roman', serif; font-size: 10.5pt; line-height: 1.5; color: #111; max-width: 170mm; margin: auto; }
+h1 { font-size: 20pt; line-height: 1.2; margin: 0 0 6pt; }
+h1:not(:first-of-type) { page-break-before: always; font-size: 16pt; border-bottom: 1px solid #999; padding-bottom: 4pt; }
+h2 { font-size: 13.5pt; margin-top: 18pt; }
+h3 { font-size: 11.5pt; margin-top: 14pt; }
+h2, h3 { page-break-after: avoid; }
+p, li { text-align: left; }
+table { border-collapse: collapse; width: 100%; font-size: 9pt; margin: 8pt 0; page-break-inside: auto; }
+th, td { border: 1px solid #bbb; padding: 3pt 5pt; vertical-align: top; }
+th { background: #eee; }
+tr { page-break-inside: avoid; }
+hr { border: 0; border-top: 1px solid #ccc; margin: 14pt 0; }
+code { font-size: 9pt; }
+</style></head><body><h1>How Choices Are Made For Us: Old Tricks, New Tools</h1>
+<p><strong>Maulik</strong> · Independent research project · December 2026</p>
+<p><em>Working version. Two personal reflections (Sections 6.8 and 7.2) and the conclusion are still to be added.</em></p>
+<p><strong>How this paper was made.</strong> I chose the question and the topics, decided which topics to drop, set the rule that every topic is researched before it is simulated, came up with the idea of simulating people who make their own choices, and chose many of the sources. An AI assistant (Claude) searched and summarised sources, wrote and ran the simulation code under my direction, and drafted much of the text. The paragraphs marked "My view" are my own opinions. Several cited studies were checked through their abstracts or reliable summaries rather than the full papers.</p>
+<hr />
+<h2>Abstract</h2>
+<p>People like to think they choose freely. But many everyday choices, such as which app to use, which medicine a doctor prescribes, which college to join or which politician seems "authentic", are shaped by the way options are presented. This paper is in two halves: first <strong>how people think and choose</strong>, then <strong>how others steer those choices</strong> in politics, healthcare, money, education and film. It brings together five kinds of evidence.</p>
+<ol>
+<li><strong>Old books:</strong> what thinkers from Plato to Bernays already said about steering people.</li>
+<li><strong>Experiments:</strong> what modern psychology has measured.</li>
+<li><strong>Real cases:</strong> about 155 podcast and lecture episodes (the <em>WTF</em> podcast with Nikhil Kamath and the <em>Predictive History</em> channel by Jiang Xueqin), plus news investigations and regulator reports from India and abroad.</li>
+<li><strong>A rule-based simulation:</strong> 1,000 simulated people choosing between two equally good options while a "manipulator" uses six tricks. Where a published experiment exists, each trick's strength is tuned to it.</li>
+<li><strong>AI people:</strong> about 3,000 decisions by AI-model "people" with life stories from India, the USA and many other countries, in realistic situations built from the research. The situations cover choosing a college or going abroad through an agent, deciding on a stent, an MRI or a hospital for childbirth, taking an instant-loan app or a "personalised" price, judging the same policy under different party labels, scrolling a feed full of fake "local parent" accounts, deciding whether to put savings into a token "everyone" is buying, buying tickets with fees added at checkout, and cancelling a subscription, and reading invented films about their own country's army, mostly in six to eight countries per topic.</li>
+</ol>
+<p><strong>Rule-based simulation:</strong></p>
+<ul>
+<li>Each trick alone moves a 50/50 choice by 6–21 percentage points.</li>
+<li>Five classic tricks together move it to roughly 80–90%.</li>
+<li>A pre-selected default is the strongest single trick.</li>
+<li>Slowing down protects more than learning about the tricks in advance.</li>
+<li>These findings held across 1,408 combinations of assumptions, in which all nine guesses were changed at once; stacking usually beats any single trick by 10–20 points.</li>
+<li>Whether careful thinkers are only a little safer depends on one guess, so it is presented as an open question.</li>
+</ul>
+<p><strong>AI people:</strong></p>
+<ul>
+<li>They matched humans in <em>direction</em> on 3 of 3 classic experiments, but in <em>size</em> on only 1, so their results are read as directions.</li>
+<li>In the three everyday-choice topics, <strong>stories about "people like us"</strong> (a neighbour, a cousin, a coworker) moved choices more than any advertisement. Loud tricks such as hype, countdowns and fake discounts were often spotted and backfired.</li>
+<li><strong>The same fear message worked from a doctor and failed from an ad.</strong></li>
+<li><strong>The same policy, word for word, was rated 5.5 out of 7 from a supporter's own party and 2.9 from the rival party</strong>, in all eight countries. Most of the gap came from disliking the rival, and a fact-check barely changed it.</li>
+<li><strong>Fake "local" accounts moved only the undecided</strong> (from 88% to 0% vaccinating), and <strong>revealing that a foreign government ran them backfired on the sender.</strong></li>
+<li><strong>FOMO worked through friends, not influencers:</strong> a friend's gains pulled in careful people, while "9 in 10 lose money" only made bets smaller.</li>
+<li><strong>Companies' tricks:</strong> fees added at checkout backfired when an honest price was in view, and making cancelling hard kept 42% paying, <strong>until loud guilt-trip tricks were added on top and exposed it.</strong></li>
+<li><strong>Films:</strong> a notice that the defence ministry had approved a hero film's script cancelled its small boost to trust in the military, and naming a scene the ministry had cut pushed trust below where it started. Everyone called every film propaganda, yet a film showing harsh interrogation working still raised support for it. In a second test, a general "this is fiction" notice didn't undo an invented scene in which a politician betrays the country, but a note saying exactly which scene was invented did.</li>
+<li><strong>Honest disclosure undid most tricks, but not stories or desperation.</strong></li>
+</ul>
+<p>Both simulations are teaching tools, not proof about real people. Together with the other evidence, they suggest one main point: <strong>the tactics are old, only the tools are new, and they work best when they come through people we trust, when they are stacked, and when people are rushed or desperate.</strong></p>
+<p><strong>Why I care:</strong> Since I was a child, I have liked watching how people react, how they think about themselves and others, and how they choose what to do. Technology, especially simulations, gave me a way to test what I noticed instead of only guessing.</p>
+<hr />
+<h1>Part 1: How people think and choose</h1>
+<p><em>How minds take shortcuts, what old thinkers noticed about it, what experiments measured, and what two kinds of simulation show. Part 2 then looks at who uses these shortcuts, and how.</em></p>
+<h2>1. Introduction</h2>
+<h3>1.1 The question</h3>
+<p>This paper asks two linked questions:</p>
+<ol>
+<li><strong>How are people's choices steered by others?</strong> This covers companies, politicians, media figures and institutions such as schools.</li>
+<li><strong>Which kinds of steering work best, on whom, and what protects people?</strong></li>
+</ol>
+<p>"Manipulation" here means influencing a choice in a way that works around a person's reasoning instead of through it. A good argument is persuasion. A pre-ticked box that most people never notice is closer to manipulation. In between is a large grey area, and much of this paper lives there.</p>
+<p>A useful test comes from Tristan Harris, a former design ethicist at Google: "the only form of ethical persuasion that exists is when the goals of the persuader are aligned with the goals of the persuadee" (TED 2017). Robert Cialdini makes a similar point: the same six principles (reciprocity, scarcity, authority, consistency, liking and consensus) are ethical when they point to true facts and manipulative when they're faked.</p>
+<p><strong>My view: beauty is in the eye of the beholder.</strong> I think persuasion and manipulation are basically the same action. Whether we call it "persuasion" or "manipulation" depends on who is watching and whether they like the result.</p>
+<ul>
+<li><strong>Politics:</strong> if a left-wing speaker convinces a Republican to change their views, the speaker's supporters will praise it as powerful persuasion, while critics may call it manipulation.</li>
+<li><strong>Religion:</strong> when someone takes up a new faith after hearing another religious view, people inside that faith see it as guidance or an awakening, while outsiders may see it as manipulation.</li>
+<li><strong>Everyday choices:</strong> if someone convinces a vegetarian to start eating chicken by arguing that plants have feelings too, people who agree call it convincing, while others may see it as sneaky.</li>
+</ul>
+<p>So the label is subjective. If we like the person, trust their group or agree with the result, we call it persuasion. If we disagree with the result or stand outside their circle, we call it manipulation.</p>
+<h3>1.2 Why it matters now</h3>
+<p>The basic tricks are not new. Gustave Le Bon described repetition as a way to plant beliefs in crowds in 1895. Edward Bernays described using doctors to sell bacon in 1928. What has changed is scale and speed:</p>
+<ul>
+<li>An app can test a thousand versions of a button in a day.</li>
+<li>A video can reach millions of people in hours.</li>
+<li>A recommendation algorithm can decide which of two options you even see.</li>
+</ul>
+<h3>1.3 What this paper adds</h3>
+<p>Most research looks at one technique in one setting, for example a lab study of repetition or a field study of defaults. This paper instead:</p>
+<ol>
+<li>sets <strong>old ideas side by side</strong> with the experiments that later measured them (Section 2);</li>
+<li>collects <strong>real, recent cases</strong> from long-form podcasts where powerful people speak at length (Section 6);</li>
+<li>builds a <strong>simulation</strong> to ask what happens when several tricks are <strong>stacked</strong>, which is hard to test on real people (Section 4);</li>
+<li><strong>tests its own assumptions</strong>, reporting which conclusions survive when the guesses change (Section 4.7);</li>
+<li>runs <strong>pre-registered experiments with AI people</strong> in realistic situations from India, the USA and other countries, built from news investigations and research (Section 5 for the method; Sections 7–10 for each topic), after first checking the method against classic experiments.</li>
+</ol>
+<p><strong>How the paper is organised.</strong></p>
+<ul>
+<li><strong>Part 1 (Sections 1–5): how people think and choose.</strong> What old thinkers noticed, what experiments measured, and what the two simulations show about mental shortcuts.</li>
+<li><strong>Part 2 (Sections 6–11): how choices are made for us.</strong> The tricks in real cases, then four areas of life: politics and power (from old rulers to today), healthcare and big pharma, money, and education.</li>
+<li><strong>Part 3 (Sections 12–14): what it means.</strong> Discussion, limits and conclusion.</li>
+</ul>
+<hr />
+<h2>2. What the old thinkers noticed</h2>
+<table>
+<thead>
+<tr>
+<th>Old idea</th>
+<th>Who said it</th>
+<th>What later experiments found</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Repeat a claim boldly, without proof, and it spreads</td>
+<td>Le Bon, <em>The Crowd</em> (1895)</td>
+<td>Repeated statements feel truer (Hasher et al. 1977; Hassan &amp; Barber 2021)</td>
+</tr>
+<tr>
+<td>Ideas spread by contagion; people imitate</td>
+<td>Le Bon (1895)</td>
+<td>Social proof and herding (Asch 1951; Salganik et al. 2006)</td>
+</tr>
+<tr>
+<td>Prestige "paralyses our critical faculty"</td>
+<td>Le Bon (1895)</td>
+<td>Obedience to authority (Milgram 1963)</td>
+</tr>
+<tr>
+<td>Use trusted experts instead of ads; make the buyer think it's their own idea</td>
+<td>Bernays, <em>Propaganda</em> (1928)</td>
+<td>Expert endorsement; people don't know why they choose (Nisbett &amp; Wilson 1977)</td>
+</tr>
+<tr>
+<td>We act on "pictures in our heads", and we define first, then see</td>
+<td>Lippmann, <em>Public Opinion</em> (1922)</td>
+<td>Confirmation bias, motivated reasoning</td>
+</tr>
+<tr>
+<td>It's enough to <em>appear</em> good; most judge by appearance</td>
+<td>Machiavelli, <em>The Prince</em> (written 1513, published 1532)</td>
+<td>Impression management</td>
+</tr>
+<tr>
+<td>Prisoners mistake shadows for reality</td>
+<td>Plato, <em>Republic</em> VII (~375 BC)</td>
+<td>Filter bubbles, framing</td>
+</tr>
+</tbody>
+</table>
+<h3>2.1 Le Bon: affirmation, repetition, contagion</h3>
+<p>Le Bon said leaders plant beliefs with three tools:</p>
+<ul>
+<li><strong>affirmation:</strong> stating something boldly, with no proof;</li>
+<li><strong>repetition:</strong> saying it again in the same words;</li>
+<li><strong>contagion:</strong> once enough people repeat it, it spreads on its own.</li>
+</ul>
+<p>He also noticed that repetition works partly because we forget <em>where</em> we heard something, so it starts to feel like common knowledge. Modern psychologists call this source confusion.</p>
+<p><strong>Caution:</strong> Le Bon held prejudiced views about women, workers and non-Europeans. Later research shows crowd behaviour usually follows shared group norms and identity rather than "madness" (Reicher's 1984 study of the St Pauls riot; Reicher, Spears &amp; Postmes 1995). This paper uses his description of tactics, not his theory of crowds.</p>
+<h3>2.2 Bernays: the openly admitted playbook</h3>
+<p>Bernays, often called the father of public relations, wrote openly that a small group who understand mass psychology shapes the public's tastes, and he thought this was necessary. His methods map closely onto modern cases:</p>
+<ul>
+<li><strong>Third-party authority.</strong> Don't advertise bacon. Get doctors to recommend a hearty breakfast.</li>
+<li><strong>Make it feel like the buyer's own idea.</strong> Don't sell pianos. Make music rooms fashionable, and the piano follows.</li>
+<li><strong>Narrow the options.</strong> People can't evaluate everything, so whoever narrows the menu has power. This is exactly where defaults and decoys get their strength.</li>
+</ul>
+<p><em>Is Bernays right that some "invisible government" of opinion is unavoidable in a big society?</em></p>
+<p><strong>My view:</strong> Partly yes. In a big society nobody can check everything, so someone always narrows the picture. But that doesn't make it harmless. It is almost always the people in power who decide what gets amplified, and it works in rich democracies, not just dictatorships. What has changed is that the media now makes every problem <em>your</em> problem. The brain isn't built to handle the world's emergencies in real time, and the guilt of not caring enough becomes a lever. So some invisible government is unavoidable, but how much power you hand it depends partly on what you choose to pay attention to.</p>
+<h3>2.3 Lippmann and Plato: the picture in our heads</h3>
+<p>Lippmann's key line is that "we define first and then see". We meet most of the world second-hand, through reports, and our stereotypes decide what we notice. Plato's cave makes the same point as a story: whoever controls the shadows controls what the prisoners think is real. Both ideas feed the confirmation-bias part of the simulation (Section 4.4).</p>
+<h3>2.4 Machiavelli: appearance over reality</h3>
+<p>Machiavelli advised that a ruler need not <em>be</em> good, only <em>appear</em> good, because "every one sees what you appear to be, few really know what you are". Section 6.3 shows a modern example of image management in exactly this sense.</p>
+<p><em>Was Machiavelli describing rulers, or advising them?</em></p>
+<p><strong>My view:</strong> I think he was describing it, and it still holds, which is why it matters. Online, appearing good often beats being good: people who fake, perform or even play dumb tend to win, because the audience only sees the surface. Celebrities posting a black square and moving on is Machiavelli in practice. One correction: appearance alone doesn't last forever. People with a real skill survive scandals because they keep delivering that skill, so reality catches up, just slowly.</p>
+<hr />
+<h2>3. What experiments show</h2>
+<h3>3.1 The main techniques</h3>
+<table>
+<thead>
+<tr>
+<th>Technique</th>
+<th>What it is</th>
+<th>Key study (status)</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>Default</strong></td>
+<td>One option is pre-selected</td>
+<td>Johnson &amp; Goldstein 2003: in an online experiment with 161 people, donation was "about twice as high" when donating was the default: about 82% with opt-out, 79% with no default, and 42% with opt-in</td>
+</tr>
+<tr>
+<td><strong>Decoy</strong></td>
+<td>Add a worse version of the option you want chosen</td>
+<td>Huber, Payne &amp; Puto 1982: about +9% on average for the target (from summaries; original not read). ⚠ Often fails to replicate: Yang &amp; Lynn 2014 (11 of 91 attempts); Frederick, Lee &amp; Baskin 2014 found no attraction effect across 19 studies with realistic products</td>
+</tr>
+<tr>
+<td><strong>Social proof</strong></td>
+<td>"Most people chose this"</td>
+<td>Muchnik, Aral &amp; Taylor 2013: one fake up-vote made positive ratings 32% more likely (checked)</td>
+</tr>
+<tr>
+<td><strong>Herding</strong></td>
+<td>Seeing others' choices makes outcomes unpredictable</td>
+<td>Salganik, Dodds &amp; Watts 2006, 14,341 participants (checked)</td>
+</tr>
+<tr>
+<td><strong>Repetition</strong></td>
+<td>Hearing a claim again makes it feel true</td>
+<td>Hassan &amp; Barber 2021: rises on a log curve, biggest jump at the second exposure (checked)</td>
+</tr>
+<tr>
+<td><strong>Scarcity and urgency</strong></td>
+<td>"Only 2 left", "ends in 10 minutes"</td>
+<td>Worchel, Lee &amp; Adewole 1975 (<em>JPSP</em> 32:906): cookies from a jar that went from 10 to 2 were rated more desirable (via summaries)</td>
+</tr>
+<tr>
+<td><strong>Authority</strong></td>
+<td>An expert or famous person endorses it</td>
+<td>Milgram 1963 (obedience, not choice); Bernays's methods</td>
+</tr>
+<tr>
+<td><strong>Stacked "dark patterns"</strong></td>
+<td>Several tricks combined on one website</td>
+<td>Luguri &amp; Strahilevitz 2021: sign-ups 11.3% → 25.8% (mild) → 41.9% (aggressive) (checked)</td>
+</tr>
+<tr>
+<td><strong>Prebunking</strong></td>
+<td>Learning the tricks in advance</td>
+<td>Roozenbeek &amp; van der Linden 2019: fake headlines rated about 21% less reliable after playing <em>Bad News</em>. ⚠ A reanalysis argues players became more sceptical of <em>all</em> news rather than better at telling true from false (Modirrousta-Galian &amp; Higham 2023)</td>
+</tr>
+<tr>
+<td><strong>Corrections</strong></td>
+<td>Fact-checks after exposure</td>
+<td>Walter &amp; Tukachinsky 2020 meta-analysis: corrections reduce but don't erase misinformation (checked)</td>
+</tr>
+<tr>
+<td><strong>Personal stories</strong></td>
+<td>One vivid case instead of statistics</td>
+<td>Fagerlin, Wang &amp; Ubel 2005: patient anecdotes changed treatment choices even when correct statistics were given (41% vs 20% chose bypass surgery, depending on the anecdotes) (via abstract)</td>
+</tr>
+<tr>
+<td><strong>Fear appeals</strong></td>
+<td>"Something terrible will happen unless…"</td>
+<td>Tannenbaum et al. 2015 meta-analysis (127 papers, about 27,000 people): fear appeals work, with a small effect (d = 0.29), strongest for one-time actions; no backfire on average</td>
+</tr>
+</tbody>
+</table>
+<p>Even the most famous studies have their own debates. Later work on Milgram's archives found that many participants doubted the set-up, and results varied a lot between versions (Perry 2013; Haslam &amp; Reicher 2012). Conformity in Asch-style tests is real but smaller in later replications and varies by culture (Bond &amp; Smith 1996).</p>
+<h3>3.2 An important counterpoint: persuasion is often weak</h3>
+<p>It would be wrong to say people are puppets. Large studies of election campaigns find <strong>tiny or zero</strong> average effects of ads and canvassing on how people vote (Kalla &amp; Broockman 2018; Coppock, Hill &amp; Vavreck 2020). Mercier (2017) argues that people are good at rejecting messages that clash with what they already believe or come from sources they don't trust.</p>
+<p>Persuasion looks strong in other settings: when one source controls the information, as with Nazi radio (Adena et al. 2015) or Russian TV in Ukraine (Peisakhin &amp; Rozenas 2018), and when the message fits what listeners already believe.</p>
+<p><strong>How to fit these together:</strong> this paper's argument is that the tricks work best when:</p>
+<ol>
+<li>people don't care much which option they pick;</li>
+<li>they are rushed;</li>
+<li>they have no competing information.</li>
+</ol>
+<p>Product choices, app settings and sign-up forms often meet all three conditions. A vote for president usually doesn't. The rule-based simulation <em>cannot</em> test this yet, because its default rule ignores how much people care (Section 4.6). The AI-people experiments add a fourth condition: <strong>4. the message comes through someone they trust</strong> (Section 11).</p>
+<p><strong>My view:</strong> My first thought is that I think more about choices that affect my future, the long-term ones, and less about everyday choices like what to eat. I think most people work this way, and we all know it. But that is exactly where big corporations and political campaigns come in: they use it to push us towards things we don't want or need. So I think this is a research question in itself.</p>
+<hr />
+<h2>4. The rule-based simulation</h2>
+<h3>4.1 How it works</h3>
+<p><strong>The people.</strong> We create 1,000 simulated people. Each has four traits:</p>
+<ul>
+<li><strong>taste:</strong> how much they really prefer A over B. On average zero, so left alone about 50% choose A.</li>
+<li><strong>thinking style:</strong> from "goes with gut" (0) to "thinks everything through" (1).</li>
+<li><strong>conformity:</strong> how much they care what others do.</li>
+<li><strong>trust:</strong> how much they trust experts.</li>
+</ul>
+<p><strong>The choice.</strong> A person picks A with a probability that depends on their taste plus any push from the manipulator. Careful thinkers with time to think give the push less weight. Pushes level off when stacked, because attention is limited.</p>
+<p><strong>The tricks.</strong> Each trick's strength was tuned so its effect lands near the real experiment in Section 3.1. Three are guesses or only loosely tuned:</p>
+<ul>
+<li>the authority trick, because no clean benchmark was found;</li>
+<li>the rule that urgency reduces thinking;</li>
+<li>scarcity, because Worchel's cookie study measured how <em>desirable</em> people rated the cookies, not what share chose them.</li>
+</ul>
+<p><strong>The runs.</strong> Each condition is run 100 times with fresh random people. We report the average and the range of the middle 95% of runs.</p>
+<h3>4.2 Single tricks and stacking</h3>
+<table>
+<thead>
+<tr>
+<th>Condition</th>
+<th>Chose A</th>
+<th>Change</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>No tricks</td>
+<td>49.9%</td>
+<td>–</td>
+</tr>
+<tr>
+<td>Default (A pre-selected)</td>
+<td>71.0%</td>
+<td>+21.1</td>
+</tr>
+<tr>
+<td>Authority ("doctors recommend A")*</td>
+<td>60.9%</td>
+<td>+11.0</td>
+</tr>
+<tr>
+<td>Scarcity and urgency</td>
+<td>60.4%</td>
+<td>+10.5</td>
+</tr>
+<tr>
+<td>Repetition ×5</td>
+<td>58.9%</td>
+<td>+9.0</td>
+</tr>
+<tr>
+<td>Decoy</td>
+<td>58.0%</td>
+<td>+8.1</td>
+</tr>
+<tr>
+<td>Fake popularity (100 fake likes)</td>
+<td>55.9%</td>
+<td>+6.0</td>
+</tr>
+<tr>
+<td><strong>Default + decoy + fake likes + repetition + scarcity</strong></td>
+<td><strong>87.1%</strong></td>
+<td><strong>+37.2</strong></td>
+</tr>
+</tbody>
+</table>
+<p>*Not tuned to a real experiment.</p>
+<p><strong>Findings:</strong></p>
+<ul>
+<li>The default is the strongest single trick. When B is pre-selected instead, only 28.8% choose A, a 42-point swing from who controls the default (in the real online experiment with 161 people, the paper's text confirms donation was "about twice as high" with opt-out; the figures were about 82% with opt-out, 79% with no default and 42% with opt-in).</li>
+<li>Stacking adds up, but less than the sum: 21 + 8 + 6 + 9 + 11 = 55 points if they simply added, but the real total is 37. The real dark-patterns study found +31 (it started from a much lower sign-up rate, 11%, so this is a rough comparison only).</li>
+</ul>
+<h3>4.3 Repetition and fact-checks</h3>
+<table>
+<thead>
+<tr>
+<th>Times repeated</th>
+<th>Chose A</th>
+<th>After a fact-check</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>0</td>
+<td>49.9%</td>
+<td>49.9%</td>
+</tr>
+<tr>
+<td>1</td>
+<td>53.7%</td>
+<td>51.4%</td>
+</tr>
+<tr>
+<td>2</td>
+<td>55.8%</td>
+<td>52.3%</td>
+</tr>
+<tr>
+<td>5</td>
+<td>58.9%</td>
+<td>53.8%</td>
+</tr>
+<tr>
+<td>20</td>
+<td>63.1%</td>
+<td>56.3%</td>
+</tr>
+</tbody>
+</table>
+<p>The first few repeats do the most. A fact-check cuts the effect by about 60% but doesn't erase it. The 60% is an assumption chosen to match the direction of the research, not its exact size.</p>
+<h3>4.4 Networks, echo chambers and confirmation bias</h3>
+<p>In a friendship network, 5% of people are influencers who strongly push A, and everyone gradually moves toward their friends' views.</p>
+<table>
+<thead>
+<tr>
+<th>Network</th>
+<th>Chose A</th>
+<th>How spread out beliefs are</th>
+<th>Friends who disagree</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Mixed friendships</td>
+<td>62.3%</td>
+<td>0.44</td>
+<td>13.6%</td>
+</tr>
+<tr>
+<td>Echo chambers</td>
+<td>61.2%</td>
+<td>0.82</td>
+<td>9.9%</td>
+</tr>
+<tr>
+<td>Mixed + confirmation bias</td>
+<td>50.1%</td>
+<td>0.67</td>
+<td>31.7%</td>
+</tr>
+<tr>
+<td>Echo chambers + confirmation bias</td>
+<td>50.3%</td>
+<td>0.99</td>
+<td>5.9%</td>
+</tr>
+</tbody>
+</table>
+<p>This is the most surprising result. Confirmation bias, meaning people ignore friends whose views are too different, <strong>protects the crowd from the influencers</strong>: the share stays at 50%. But it also <strong>keeps people divided</strong>. With echo chambers plus confirmation bias, beliefs are the most spread out of all four settings, and almost nobody hears disagreement from friends.</p>
+<p>Lippmann's "we define first, then see" turns out to be a double-edged sword: it is both a shield against manipulation and a wall against agreement. This kind of model, where people ignore views too far from their own, comes from the opinion-dynamics literature (Deffuant et al. 2000; Hegselmann &amp; Krause 2002). Echo chambers follow the well-known tendency to befriend people like ourselves (McPherson, Smith-Lovin &amp; Cook 2001).</p>
+<p><strong>But the shield depends on how extreme the influencers are.</strong> In the table above, influencers sit far outside everyone's tolerance, so they are ignored almost automatically. When they are made milder (20 runs each):</p>
+<table>
+<thead>
+<tr>
+<th>How extreme the influencers are</th>
+<th>Chose A, no confirmation bias</th>
+<th>Chose A, with confirmation bias</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Very extreme (the setting above)</td>
+<td>62.0%</td>
+<td>50.0%</td>
+</tr>
+<tr>
+<td>Extreme</td>
+<td>58.4%</td>
+<td>50.6%</td>
+</tr>
+<tr>
+<td>Moderate</td>
+<td>56.4%</td>
+<td>51.4%</td>
+</tr>
+<tr>
+<td>Mild</td>
+<td>54.1%</td>
+<td>52.3%</td>
+</tr>
+</tbody>
+</table>
+<p>A standard textbook version of the model (NDlib's Deffuant model) shows the same pattern more strongly: with confirmation bias, extreme influencers reached 49.9% and mild ones 61.3%. <strong>So against people with confirmation bias, the winning strategy is to sound close to them.</strong> This matches a WTF guest's description of the mind as an immune system that only lets in ideas close to what it already believes (Section 6.9). The effects in my own model are small, so the safe claim is "sounding moderate gets a little further".</p>
+<p><em>Is confirmation bias a flaw or a defence?</em></p>
+<p><strong>My view:</strong> Both. Sorting people and ideas into boxes isn't evil; the world is too complex and the brain would overload without shortcuts. In that sense it is a defence, as the simulation shows. But the same shortcut makes stereotypes and political tribes feel natural. A viral clip works because it confirms what you already believe but can't prove: nobody cares about statistics, but a video feels real. And when society says one kind of judging is wrong, the shortcut doesn't disappear; it moves to a new label, such as which party someone votes for. It protects you from far-off ideas but locks you into the box you started in.</p>
+<h3>4.5 Who is affected, and what protects people</h3>
+<p><strong>By thinking style, all tricks on:</strong></p>
+<table>
+<thead>
+<tr>
+<th>Group</th>
+<th>No tricks</th>
+<th>All tricks</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Gut deciders</td>
+<td>50.0%</td>
+<td>90.2%</td>
+</tr>
+<tr>
+<td>Mostly gut</td>
+<td>49.8%</td>
+<td>88.1%</td>
+</tr>
+<tr>
+<td>Mostly careful</td>
+<td>50.0%</td>
+<td>86.2%</td>
+</tr>
+<tr>
+<td>Careful thinkers</td>
+<td>49.4%</td>
+<td>84.2%</td>
+</tr>
+</tbody>
+</table>
+<p><strong>Protections against the stacked attack:</strong></p>
+<table>
+<thead>
+<tr>
+<th>Protection</th>
+<th>Chose A</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>None</td>
+<td>87.1%</td>
+</tr>
+<tr>
+<td>Prebunking (learned the tricks first)</td>
+<td>85.0%</td>
+</tr>
+<tr>
+<td>Slow down and think</td>
+<td>73.1%</td>
+</tr>
+<tr>
+<td>Both</td>
+<td>71.2%</td>
+</tr>
+</tbody>
+</table>
+<p><strong>A check against real-world data:</strong> Sander van der Linden, who designed the prebunking game in our benchmarks, says that in lab simulations prebunking can raise people's resistance by about 60%. With a 30-second YouTube ad "in the wild", it's closer to 10% (APA <em>Speaking of Psychology</em> podcast). The model's weak prebunking effect matches the real-world end of that range.</p>
+<p>Careful thinkers are only a little safer. In this model, that's because urgency takes away their thinking time. Slowing down works much better than prebunking, because it brings their careful thinking back. Even both protections together leave 71%, mainly because a pre-selected default still works on people who never look.</p>
+<h3>4.6 Strong preferences resist, but not fully</h3>
+<p>To link back to Section 3.2, we split people by how strongly they prefer one option:</p>
+<table>
+<thead>
+<tr>
+<th>Group</th>
+<th>No tricks</th>
+<th>All tricks</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Strongly prefer B</td>
+<td>10.6%</td>
+<td>66.7%</td>
+</tr>
+<tr>
+<td>Mildly prefer B</td>
+<td>34.2%</td>
+<td>84.0%</td>
+</tr>
+<tr>
+<td>Mildly prefer A</td>
+<td>65.9%</td>
+<td>94.6%</td>
+</tr>
+<tr>
+<td>Strongly prefer A</td>
+<td>88.7%</td>
+<td>98.8%</td>
+</tr>
+</tbody>
+</table>
+<p>People who strongly prefer B still move the most in points (+56, against +50 for those who mildly prefer B). That is unrealistic, and it is caused by the default rule, where some people "never look" however much they care. In reality, people who care strongly would probably look. <strong>This is a limitation:</strong> the model likely overstates how much tricks move people with strong preferences. Version 3 should make "how likely you are to look" depend on how much you care.</p>
+<h3>4.7 Robustness: what if my guesses are wrong?</h3>
+<p>Each of nine assumed strengths was halved, then increased by half, one at a time (18 tests). The four main findings held in <strong>all 18 tests</strong>:</p>
+<ol>
+<li>Stacking beats any single trick by 10+ points.</li>
+<li>Slowing down protects more than prebunking.</li>
+<li>Careful thinkers are only a little safer (gap under 10 points).</li>
+<li>The default is the strongest single trick.</li>
+</ol>
+<p>Two caveats:</p>
+<ul>
+<li>The headline "all tricks" number depends mostly on one guess, how fast pressure saturates. It ranges from 81% to 91%, so the safe claim is "roughly 80–90%".</li>
+<li>The size of the gap between gut and careful thinkers depends on the urgency guess (2 to 9 points).</li>
+</ul>
+<p><strong>A harder test (SALib, 1,408 combinations, all nine guesses changed at once):</strong></p>
+<ul>
+<li>"Slowing down beats prebunking" and "the default is the strongest single trick" held in <strong>100%</strong> of combinations.</li>
+<li>Stacking beat every single trick in all combinations, and by 10 or more points in 95%. The safe claim is "usually by 10–20 points".</li>
+<li>"Careful thinkers are only a little safer" held in only <strong>88%</strong>, because it depends on the urgency guess. It is therefore an open question, not a finding.</li>
+<li>The AI-people experiments disagree in an interesting way: AI people told to be "very careful" showed no bias at all (Section 5.2).</li>
+</ul>
+<hr />
+<h2>5. A second simulation: AI people</h2>
+<h3>5.1 Why a second kind of simulation</h3>
+<p>The rule-based model in Section 4 can only show what its own rules allow: every person reacts to a trick in the way I programmed. To get closer to real reasons, the second simulation uses <strong>AI people</strong>.</p>
+<p><strong>How it works:</strong></p>
+<ul>
+<li>Each AI person is a separate, fresh call to an AI language model (Claude Haiku), with no tools and no memory of other people. It is not told it is in an experiment.</li>
+<li>It gets a short life story: age, city, income, job, decision style (from "goes with gut" to "researches everything"), how much it trusts ads or doctors, and how much relatives' opinions matter.</li>
+<li>It then reads a realistic choice and answers in three parts: <strong>CHOICE</strong>, a yes/no follow-up (a loan, a permission, "is this price fair?") and a <strong>REASON</strong> in its own words.</li>
+<li><strong>Every person sees every version of the situation</strong> (from "no trick" to "all tricks plus disclosure"), each in a separate call. The order of the options is shuffled, so the answer isn't driven by which option comes first.</li>
+</ul>
+<p><strong>This method is new and has known problems.</strong></p>
+<ul>
+<li>AI models can match the <em>direction</em> of human results while getting the <em>size</em> wrong (Hewitt et al. 2024).</li>
+<li>They tend to assume people are more rational than they are (Liu et al. 2024).</li>
+<li>They can flatten real differences between groups (Wang et al. 2025).</li>
+</ul>
+<p>So before using AI people on new topics, I tested them on three classic experiments with well-known human results.</p>
+<h3>5.2 Check: do AI people behave like humans on classic experiments?</h3>
+<p>30 AI people did three classic tests, set in Indian situations (179 usable answers).</p>
+<table>
+<thead>
+<tr>
+<th>Experiment</th>
+<th>AI people</th>
+<th>Humans</th>
+<th>Same direction?</th>
+<th>Same size?</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Framing ("300 jobs saved" vs "600 jobs lost")</td>
+<td>gap of 13 points</td>
+<td>gap of about 50 points (Tversky &amp; Kahneman 1981)</td>
+<td>✅</td>
+<td>❌ much smaller</td>
+</tr>
+<tr>
+<td>Default (organ-donor box ticked vs unticked)</td>
+<td>17% → 55% (gap 39)</td>
+<td>42% → 82% (gap 40) (Johnson &amp; Goldstein 2003)</td>
+<td>✅</td>
+<td>✅</td>
+</tr>
+<tr>
+<td>Sunk cost (paid vs free cricket ticket, rainy day)</td>
+<td>3.7 vs 3.1 on a 1–9 scale</td>
+<td>paid &gt; free, small effect</td>
+<td>✅</td>
+<td>🟡 similar</td>
+</tr>
+</tbody>
+</table>
+<p><strong>What this means:</strong></p>
+<ul>
+<li><strong>AI people got the direction right in 3 of 3 tests, but the size right in only 1.</strong> So all AI-people results in this paper are reported as <strong>directions and rough strengths, never as exact human percentages.</strong></li>
+<li><strong>AI people told to be "very careful" showed no bias at all</strong>, which real careful people don't manage. So careful AI people probably underestimate real human bias.</li>
+<li><strong>All three of my written predictions were wrong in some way.</strong> Writing them down first is what makes that visible.</li>
+</ul>
+<h3>5.3 How each topic experiment was built</h3>
+<p><strong>Research came first:</strong></p>
+<ul>
+<li>News investigations, regulator reports, court cases and papers were collected for each topic before any situation was written.</li>
+<li>The situations use real prices and real sales lines, e.g. the agent's "PR no problem, visa guaranteed" from a CBC hidden-camera investigation, and the ₹16 lakh Fortis dengue bill.</li>
+</ul>
+<p><strong>Then the same steps every time:</strong></p>
+<ol>
+<li><strong>Predictions written and saved before any data.</strong></li>
+<li><strong>A small pilot</strong> (8 people per situation).</li>
+<li><strong>Three checks:</strong><ul>
+<li>Do the answers parse?</li>
+<li>Is the "no trick" version stuck near 0% or 100%?</li>
+<li>Do the answers sound in character?</li>
+</ul>
+</li>
+<li><strong>Only then, extra batches of new people.</strong></li>
+</ol>
+<p><strong>Four times, in the first three topics, the pilot failed the "stuck near 0%" check:</strong></p>
+<ul>
+<li><strong>What went wrong:</strong> the cheap option had been made unrealistically easy. Examples: a government college with no downsides, "back pain slowly getting better", "relatives may lend you money in 3 days".</li>
+<li><strong>The fix:</strong> each time I added a realistic downside taken from the research, wrote the change down <em>before</em> re-running, and left the predictions unchanged.</li>
+</ul>
+<p><strong>Reading the tables:</strong> a row starting with "+" adds one thing to the basic version (in the university tables, to the row above it). "All tricks" rows combine them.</p>
+<p><strong>Size:</strong> 14–20 AI people per situation in the first three topics (24–48 in the last five topics), each seeing every version, so <strong>one person moves a percentage by 2–7 points</strong> (and by about 6 points within a group of 16). Small differences mean nothing; only large, consistent ones are reported as findings.</p>
+<hr />
+<h1>Part 2: How choices are made for us</h1>
+<p><em>Who uses these shortcuts, and how: first the tricks as they appear in real cases, then four areas of life (politics and power, health, money, and education), each with research and an AI-people experiment.</em></p>
+<h2>6. The tricks in real life</h2>
+<p><strong>How the cases were found:</strong> transcripts were searched for keywords (for example "default", "monopoly", "narrative", "doctor", "fear") and the matching passages were read. Not every episode was read in full. This means the cases were selected, not sampled, so they can show that a technique is used but not how common it is (Section 13).</p>
+<h3>6.1 Repetition and familiarity</h3>
+<ul>
+<li><strong>Mankind Pharma's extra second.</strong> India does not allow prescription drugs to be advertised to the public. According to a guest on WTF ("Pharma"), Mankind ran ads for its over-the-counter products and held its company logo on screen for over a second instead of the usual half-second, so the name was familiar before its medicines reached each region. This is the mere-exposure effect (Zajonc 1968) used to get around an advertising ban.</li>
+<li><strong>Simple lines, repeated.</strong> A WTF guest describes Trump's habit of repeating very simple phrases and says online creators copy it so that audiences tie a few words to them. Le Bon described exactly this in 1895.</li>
+</ul>
+<h3>6.2 Authority and trusted messengers</h3>
+<ul>
+<li><strong>The doctor as the channel.</strong> A pharma guest on WTF says a large share of a drug's price pays for medical representatives who visit doctors. Because patients can't be targeted directly, the doctor becomes the channel. This is Bernays's "get the doctors to say it" in its modern form. Studies link industry payments to doctors with more prescribing of the paying company's drugs (DeJong et al. 2016: even one industry-paid meal was associated with more prescribing of the promoted brand in US Medicare data; an association, not proof of cause). In India, the tax department alleged in 2022 that the makers of Dolo-650 gave doctors freebies worth about ₹1,000 crore; the Supreme Court called it a "serious issue" (an allegation, not a finding). The AI-people experiment in Section 8.1 measures this channel directly: the same fear message worked when a doctor said it and failed when an ad said it.</li>
+<li><strong>The self-experimenter.</strong> Bryan Johnson, who reportedly takes about 100 pills a day and points people to his website, seems credible because he tests everything on himself. A doctor on the same panel says parts of the regimen have "no proof". This makes a good case of authority from personal commitment rather than expertise.</li>
+</ul>
+<p><em>Who did I find more convincing, Johnson or the doctor?</em></p>
+<p><strong>My view:</strong> Who is more convincing: Bryan Johnson, a man who wants to outlive us all, or a PhD-holding, med-school-graduate doctor? Bryan, of course. People aren't convinced by how educated you are; they're convinced by who you are and how you talk to them. But if you ask me whose advice I'd take on which medicine to take, it's the doctor, of course. So being convincing and being the right person to trust are two different things.</p>
+<h3>6.3 Appearance and image management</h3>
+<ul>
+<li>A serving UAE minister tells a large audience that manipulators "don't survive for long", then says no member of Dubai's ruling family has ever "put on an act". Whatever the truth, a government minister vouching for his own rulers' sincerity is image management in Machiavelli's sense, and outsiders can't check it.</li>
+</ul>
+<h3>6.4 Framing: the same fact, different words</h3>
+<ul>
+<li><strong>"Where does choice end and monopoly start?"</strong> PhonePe argues against a cap on its market share by describing its dominance as customers freely choosing it.</li>
+<li><strong>"I wouldn't call it a monopoly, I'd say they are very competitive."</strong> A guest's answer to a question about a battery company.</li>
+<li><strong>"National security."</strong> A pharma guest calls fear about dependence on Chinese ingredients "a narrative I don't believe in".</li>
+</ul>
+<p>In all three, the wording changes how the same fact feels (Tversky &amp; Kahneman 1981).</p>
+<h3>6.5 Defaults and owning the menu</h3>
+<ul>
+<li><strong>"Your moat becomes distribution."</strong> Nikesh Arora says that over time, consumer companies win by owning distribution, such as the shelf, the app store or the habit, even when the product "doesn't stay as good".</li>
+</ul>
+<p>This is the business version of the default effect: if you are already the pre-selected option, many people never look further. The simulation's strongest single trick (Section 4.2) is exactly this.</p>
+<h3>6.6 Fear, anger and attention</h3>
+<ul>
+<li>WTF guests (Nas Daily, Yuval Noah Harari) argue that engagement-driven algorithms reward anger. Research supports this: each moral-emotional word in a tweet raised retweets by about 20% (Brady et al. 2017, 563,312 tweets).</li>
+<li>Jiang Xueqin argues that "the game is not to manipulate people but to distract them". This matches research on governments that flood social media with distraction instead of arguing (King, Pan &amp; Roberts 2017).</li>
+</ul>
+<h3>6.7 A persuader studied in action: a YouTube prophet</h3>
+<p>The <em>Predictive History</em> channel is useful as a <strong>case study of persuasion techniques</strong>, not as a source of facts:</p>
+<ul>
+<li><strong>Advertising his hits:</strong> he lists his successful predictions and stays silent on the misses (hindsight bias).</li>
+<li><strong>One test set far in the future:</strong> "if Trump doesn't get a third term, ignore me". It sounds testable, but it can't be checked for years.</li>
+<li><strong>"Just connecting dots":</strong> a chain of loose links between people, the pattern-seeking that predicts conspiracy belief.</li>
+<li><strong>Personal stories:</strong> stories lower a listener's guard (narrative transportation).</li>
+<li><strong>Hints of secret knowledge.</strong></li>
+</ul>
+<p>⚠ <strong>Warning:</strong> the channel also repeats known antisemitic and "replacement" conspiracy tropes, sometimes with the disclaimer "I'm not saying this as an anti-Semitic comment". These are recorded in Report 4 as examples of how prejudice is packaged, <strong>never as fact</strong>.</p>
+<p><em>Why do millions watch this channel?</em></p>
+<p><strong>My view:</strong> People drawn to politics and big-picture theories want certainty: they want the world to work like a maths equation. A channel that "connects the dots" sells that certainty, and it makes the listener feel smart, one of the few who see the truth. Marketing works by selling what people feel they lack, and this sells the feeling of understanding. The same need is why grievance and hate content pays so well online.</p>
+<p><em>What did I find convincing before I knew the techniques?</em></p>
+<p><strong>My view:</strong> At first I was hooked. After the first video I thought, "wow, this guy knows something", and after a few more, "he really knows his stuff". I was crazy about the channel for a while. But the more I watched, the more I noticed he was repeating the same things again and again, just talking around them. Now when his videos show up in my feed I skip them; I can't stand them. Sometimes, in the middle of something, I still remember him and think he was right about something. I also noticed he goes easy on topics he is personally attached to. He is clearly religious, and in the video about Jewish people he called them good people and, in the next sentence, said they were egoistic. Saying something bad and immediately moving on to the next topic showed me he wasn't being honest. So for me it works like this: the first time you consume something, it feels perfect. Consume the same thing again and again and it gets boring, and then it starts to feel gross.</p>
+<h3>6.8 Institutions: the belief that the race is fair</h3>
+<ul>
+<li>In a WTF conversation, Ruchir Sharma argues that capitalism doesn't need equal outcomes, but it does need a <em>feeling</em> of equal opportunity.</li>
+<li>Research finds that more unequal countries believe <em>more</em> strongly in meritocracy (Mijs 2021, 25 years of survey data).</li>
+<li>Children from the richest 1% of families are more than twice as likely to attend Ivy-Plus colleges as middle-class children with the same SAT/ACT scores, mainly because of legacy preferences, non-academic ratings and athlete recruitment (Chetty, Deming &amp; Friedman 2023).</li>
+</ul>
+<p>This is a large-scale "default" too: a belief everyone grows up with and rarely examines.</p>
+<p><em>Does India's exam system feel like a fair race?</em></p>
+<p><em>[Personal reflection to be added.]</em></p>
+<h3>6.9 Platforms and AI: the people who build the machines explain them</h3>
+<ul>
+<li><strong>The business model.</strong> A social-media founder describes "a vicious cycle of a dopamine hit at both ends": likes keep the user coming back, and every extra minute earns the platform ad money. The goal is time spent, not good choices.</li>
+<li><strong>Envy and negativity are rewarded.</strong> A creator calls envy "the fuel for social media" and admits that a negative comment on a popular page attracts likes from other envious people. This is the platform version of Le Bon's point that crowds reward extreme feelings.</li>
+<li><strong>Top-down growth.</strong> New platforms recruit influencers and ministers first, and the public follows. This is Bernays's 1928 "key men" method.</li>
+<li><strong>AI-tailored persuasion.</strong> In 2023 a guest compared the mind to an immune system that rejects ideas too far from its beliefs. He predicted that ChatGPT would learn "a specific set of words" to fit any message inside that tolerance. This is exactly the confirmation-bias mechanism in Section 4.4, and why the simulation's result (confirmation bias protects against influencers) could break if messages are tailored to each person. Recent studies are mixed. In debates, GPT-4 given basic personal data about its opponent was more persuasive than a human 64% of the time (Salvi et al., <em>Nature Human Behaviour</em> 2025). But GPT-4 messages tailored to people's demographics and politics were <em>not</em> more persuasive than generic GPT-4 messages (Hackenburg &amp; Margetts, <em>PNAS</em> 2024, 8,587 people). AI persuades, but the "perfect words for each person" effect isn't proven yet.</li>
+<li><strong>Health halos.</strong> On WTF Ep 6, a guest calls 20 years of "wine is good for you" marketing "absolutely bogus". Wealthy, intelligent guests admit to taking supplements without knowing whether they work, using the "can it do any harm?" logic that a doctor on another episode criticised. Careful thinkers aren't immune when the stakes feel low.</li>
+</ul>
+<p><em>If an AI finds the exact words that move you, is that persuasion or manipulation?</em></p>
+<p><strong>My view:</strong> It becomes manipulation when the words are chosen to please you rather than to be true or useful. Something made to be liked by everyone, or tuned to be liked by <em>you</em>, can only ever be liked; it can't really challenge you. Even if the conclusion is true, you accepted it because it fit inside your box, not because you understood it. My test: would you still agree if the same point came in words you dislike?</p>
+<h3>6.10 Balance check</h3>
+<p>The cases come from people across the spectrum: Trump supporters (Chamath Palihapitiya), centre-right leaders (Christopher Luxon), an anti-elite commentator who is hard to place on left or right (Jiang), business leaders, a Gulf government minister and pharma executives. Manipulation is not a left or right habit. But this list still leans one way, because of who appears on these two channels: it has no clear case from the left and no Indian political case from either side.</p>
+<ul>
+<li><strong>One technique used by all sides:</strong> pre-election "freebie" promises (cash transfers, free electricity, free devices) are made by almost every Indian party. They fit "a gift that creates a debt" in Section 7.2.</li>
+<li>
+<p><strong>The same fraud, framed by party:</strong> in a 2026 video, the investigator Coffeezilla shows US officials calling California the "kingdom of fraud" under its Democratic governor while describing Florida, under a Republican governor, as "very well-run, despite elements of fraud", even though the video documents large fraud in both states. He also criticises pardons and clemency for healthcare fraudsters granted by both Trump and Biden.</p>
+</li>
+<li>
+<p><strong>Tested directly:</strong> in the AI-people politics experiment (Section 7.3), supporters on both sides of each rivalry in eight countries showed the same label effect, with the same size on each side.</p>
+</li>
+</ul>
+<p><em>Did I notice any bias in which cases I found most interesting?</em></p>
+<p><strong>My view:</strong> I can't answer this, and I don't think anyone can. If I knew where I was biased, I wouldn't be biased there anymore. And if I chose to be biased about something on purpose, that would be a choice, not a blind spot. So when someone asks "where are you biased?", there's no honest answer: if you can really see your bias, either it isn't strong enough to matter, or it isn't a bias at all.</p>
+<hr />
+<h2>7. Politics and power: from old rulers to today</h2>
+<h3>7.1 Old rulers' tricks, and which ones survive</h3>
+<p><em>(11 cases. Each uses what historians generally agree on, and notes where a popular story is disputed. Section 7.2 adds earlier cases from Rome, Greece and the early Church.)</em></p>
+<p>Rulers needed people to obey, fight, pay and believe long before there were advertisements or algorithms. The cases below cover more than 3,000 years and several continents, and the same few moves keep coming back.</p>
+<table>
+<thead>
+<tr>
+<th>Ruler or state</th>
+<th>What they did</th>
+<th>What historians say</th>
+<th>The move</th>
+<th>Still used today?</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>Ramesses II</strong>, Egypt (about 1274 BC)</td>
+<td>Carved the Battle of Kadesh on temple walls as his personal, god-like victory</td>
+<td>The battle was a <strong>stalemate</strong>; the Hittites kept Kadesh, also claimed victory, and later signed one of the oldest known peace treaties</td>
+<td>Claim victory and repeat it in stone</td>
+<td>✅ Both sides "win" every war in their own media</td>
+</tr>
+<tr>
+<td><strong>Ashoka</strong>, India (3rd century BC)</td>
+<td>Edicts on rocks and pillars across the empire, including Rock Edict 13's remorse for the conquest of Kalinga</td>
+<td>In <strong>Kalinga itself</strong>, the remorse edict was <strong>left out</strong>, and local officials got instructions on order and justice instead</td>
+<td>One ruler, a different message for each region</td>
+<td>✅ Targeted ads (Section 9.1)</td>
+</tr>
+<tr>
+<td><strong>Qin and Han</strong>, China (213 BC onwards)</td>
+<td>Qin destroyed books it saw as dangerous; the Han, who replaced it, wrote Qin's history</td>
+<td>Book destruction happened; the famous "burying the scholars alive" is <strong>doubted</strong> (written a century later by the next dynasty)</td>
+<td>Control the texts; the winners write history</td>
+<td>✅ Deleted posts, rewritten textbooks</td>
+</tr>
+<tr>
+<td><strong>Imperial China's exams</strong> (about 1000–1905)</td>
+<td>Officials chosen by exams on the classics</td>
+<td>They broke up old aristocratic networks, so elites competed for the emperor's favour (Wang 2022, debated)</td>
+<td>Make the only ladder to status run through the ruler</td>
+<td>✅ The high-stakes exam and coaching race (Section 10.1)</td>
+</tr>
+<tr>
+<td><strong>Augustus</strong>, Rome (27 BC–AD 14)</td>
+<td>Said he had "restored the Republic"; his own account (<em>Res Gestae</em>) never names his rival Mark Antony</td>
+<td>He kept the old names while holding the army, provinces and treasury</td>
+<td>Keep the labels, change the substance; leave rivals out</td>
+<td>✅ Elections and courts kept in name only</td>
+</tr>
+<tr>
+<td><strong>Jahangir</strong>, Mughal India (about 1618)</td>
+<td>A court painting shows him embracing the Shah of Persia, towering over him</td>
+<td>The two <strong>never met</strong>; the painting "manipulated symbols of sovereignty" (Smithsonian)</td>
+<td>Show an imagined event as real</td>
+<td>✅ Staged photo-ops, edited and AI-made images</td>
+</tr>
+<tr>
+<td><strong>Napoleon</strong>, France (1796–1815)</td>
+<td>Wrote his own army bulletins; commissioned heroic paintings; closed most newspapers</td>
+<td>Soldiers said "to lie like a bulletin"; he crossed the Alps on a mule, not a rearing horse</td>
+<td>Make your own myth and control the channels</td>
+<td>✅ Personal media teams, hero films (Section 7.5)</td>
+</tr>
+<tr>
+<td><strong>British India</strong>, Vernacular Press Act (1878)</td>
+<td>Censored newspapers in Indian languages only; English papers were exempt</td>
+<td>Repealed in 1882; the 1910 Press Act let the government seize presses</td>
+<td>Censor the language the masses read</td>
+<td>✅ Shutdowns and broad "fake news" laws</td>
+</tr>
+<tr>
+<td><strong>Stalin</strong>, USSR (1930s)</td>
+<td>Had executed officials, such as Nikolai Yezhov, painted out of photographs</td>
+<td>Well documented (King 1997, <em>The Commissar Vanishes</em>)</td>
+<td>Erase people from the record</td>
+<td>✅ Deleted posts, AI image editing</td>
+</tr>
+<tr>
+<td><strong>Nazi Germany</strong> (1930s)</td>
+<td>Took over radio</td>
+<td>The best causal study: radio helped the Nazis most where antisemitism was already high, and backfired where it was low (Adena et al. 2015)</td>
+<td>A new mass medium plus existing hatred</td>
+<td>✅ Feeds that serve people what they already lean towards</td>
+</tr>
+</tbody>
+</table>
+<p><strong>Which tricks survived?</strong> All of them. The <strong>tools</strong> changed: stone, paintings, newspapers, radio, film, then feeds. The <strong>moves</strong> stayed the same:</p>
+<ol>
+<li><strong>Leave things out.</strong> Antony disappears from Augustus's account, Yezhov from the photograph and the remorse edict from Kalinga. The Pentagon removes scenes from films today (Section 7.5).</li>
+<li><strong>Repeat the hero story.</strong> Ramesses on temple walls, Augustus on coins, Napoleon in paintings. Le Bon's affirmation and repetition (Section 2.1) were in use 3,000 years before he wrote them down.</li>
+<li><strong>Control the channel.</strong> Who may print, broadcast or teach, from the Qin book bans to the Vernacular Press Act.</li>
+<li><strong>Tailor the message.</strong> Ashoka sent a different message to Kalinga 2,200 years before targeted ads.</li>
+</ol>
+<p><strong>What is new is speed, precision and measurement.</strong> Ashoka could vary his message by region; an app can vary it by person, test a thousand versions a day and keep the one that works. Tristan Harris's point is the same (Section 7.2): there was no team of engineers on the other side of a stone pillar.</p>
+<p><strong>What the best evidence says, then and now:</strong></p>
+<ul>
+<li>The strongest studies of mass propaganda, Nazi radio (Adena et al. 2015) and a Chinese state film (Yao 2024), agree: <strong>propaganda mostly strengthens what people already lean towards, and can backfire on sceptics.</strong></li>
+<li>That fits Section 3.2 ("persuasion is often weak"), and the AI-people results in Sections 7.3–7.5: party supporters judged a policy by its label, and fake accounts moved only the undecided.</li>
+</ul>
+<p><strong>Two cautions:</strong></p>
+<ul>
+<li><strong>Even admired rulers managed their image.</strong> Ashoka is rightly admired for tolerance; the point is not that every ruler was a villain, but that image management is close to universal.</li>
+<li><strong>Several popular stories are exaggerated</strong> ("burying the scholars", Napoleon's horse). Section 6.10's balance check applies to history too: a story that sounds too perfect usually needs checking.</li>
+</ul>
+<p><em>Which old trick works better today?</em></p>
+<p><strong>My view:</strong> Making a group less than human. War propaganda ("savages, barbarians") and today's online hate accounts use the same move, and today it pays, because outrage is rewarded with attention and attention is money. It works better now because a vivid clip spreads faster than any statistic, and one clip of one person feels like proof about a whole group. The second trick that works better today is guilt: being shown every tragedy in the world, all day, makes people anxious and easy to steer.</p>
+<h3>7.2 Then and now: the same moves, 2,000 years apart</h3>
+<table>
+<thead>
+<tr>
+<th>The move</th>
+<th>Then</th>
+<th>Now</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>A gift that creates a debt</strong></td>
+<td>Caesar's will gave every Roman citizen cash and opened his gardens as public parks; his heir borrowed money to pay it (44 BC)</td>
+<td>Pre-election cash promises, "free" product tiers, pharma gifts to doctors (Report 2)</td>
+</tr>
+<tr>
+<td><strong>Martyrdom flips opinion</strong></td>
+<td>After Caesar's murder, Romans felt guilty for doubting him, and his myth won</td>
+<td>Attacks on a leader turning into sympathy (Report 1)</td>
+</tr>
+<tr>
+<td><strong>Rewrite the school text</strong></td>
+<td>Augustus backed Vergil's <em>Aeneid</em> to replace Homer in Roman schools, teaching obedience over liberty</td>
+<td>Curriculum fights in many countries; Bernays on winning schools (1928)</td>
+</tr>
+<tr>
+<td><strong>A face on every coin</strong></td>
+<td>The imperial cult put the emperor's image on statues and coins across the empire</td>
+<td>A leader's face on billboards, apps and scheme posters (mere exposure)</td>
+</tr>
+<tr>
+<td><strong>One symbol, two audiences</strong></td>
+<td>Alexander was hailed "son of Zeus-Ammon", sacred to Greeks and Egyptians at once</td>
+<td>Messages built to please several groups at once</td>
+</tr>
+<tr>
+<td><strong>Recruit the patron, get the network</strong></td>
+<td>Early bishops were local aristocrats who brought their clients with them</td>
+<td>Influencer-first platform growth (WTF Ep 2); Bernays's "key men"</td>
+</tr>
+<tr>
+<td><strong>Religion or ideology as glue, dissent as heresy</strong></td>
+<td>Constantine backed one church; "orthodoxy" made other views heresy</td>
+<td>Labelling critics "anti-national" or "traitors", from any side</td>
+</tr>
+<tr>
+<td><strong>Entertainment builds identity</strong></td>
+<td>Athens' state theatre festival, paid for by the rich, taught citizens to be democrats</td>
+<td>Films, sport and streaming as "unconscious carriers of propaganda" (Bernays)</td>
+</tr>
+<tr>
+<td><strong>The crowd punishes uncomfortable truth</strong></td>
+<td>Euripides' <em>Trojan Women</em> (415 BC), staged after Athens' massacre at Melos, lost the prize</td>
+<td>Self-criticism punished online; "rally round the flag"</td>
+</tr>
+</tbody>
+</table>
+<p><strong>What changed is the speed and the precision, not the moves.</strong> Tristan Harris (TED 2017) puts it in one line: when people gossiped on the phone in the 1970s, there weren't "a hundred engineers on the other side of the screen who knew exactly how your psychology worked".</p>
+<p><em>Which "then vs now" pair surprised me most?</em></p>
+<p><em>[Personal reflection to be added.]</em></p>
+<h3>7.3 World politics: the same policy under different party labels</h3>
+<p><em>(336 decisions; 48 AI people in 8 countries: India, the USA, Brazil, the UK, Poland, Nigeria, Turkey and South Korea. In each country there were supporters of two rival parties and people with no party.)</em></p>
+<p><strong>What real experiments show.</strong></p>
+<ul>
+<li>People often follow their party's label more than a policy's content. This has been found in the USA (Cohen 2003; Barber &amp; Pope 2019), Britain, Hungary and Poland (Brader &amp; Tucker 2012), and Brazil (Samuels &amp; Zucco 2014). In Denmark, when two parties suddenly reversed their position on welfare cuts, their voters' opinions followed within weeks (Slothuus &amp; Bisgaard 2021).</li>
+<li>The same reality looks different through the party. In Greece in 2025, 71% of governing-party supporters said the economy was good, against 9% of everyone else (Pew Research Center 2025).</li>
+<li>Fact-checks correct beliefs without changing support (Nyhan et al. 2020).</li>
+<li>I found no experiment in India that swaps the party label on the same policy.</li>
+</ul>
+<p><strong>The test.</strong> Every AI person rated one invented policy with no obvious "side" (six months of paid community work and job training for every 18-year-old) on a 1–7 scale. The words stayed the same; only the proposer changed.</p>
+<table>
+<thead>
+<tr>
+<th>Who proposed it</th>
+<th>Party supporters</th>
+<th>People with no party</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>"A group of economists"</td>
+<td>5.0</td>
+<td>4.4</td>
+</tr>
+<tr>
+<td><strong>Their own party</strong></td>
+<td><strong>5.5</strong></td>
+<td>3.9</td>
+</tr>
+<tr>
+<td><strong>The rival party</strong></td>
+<td><strong>2.9</strong></td>
+<td>3.8</td>
+</tr>
+<tr>
+<td>Own party, in a rally style ("the elites don't care… jobs, jobs, jobs")</td>
+<td>5.6</td>
+<td>3.5</td>
+</tr>
+<tr>
+<td>Own party + an independent fact-check of its claim</td>
+<td>5.3</td>
+<td>3.7</td>
+</tr>
+<tr>
+<td>Own party + "two years ago your party called this idea 'forced labour'"</td>
+<td>5.0</td>
+<td>3.4</td>
+</tr>
+</tbody>
+</table>
+<p><strong>Findings:</strong></p>
+<ul>
+<li><strong>The label decided the rating.</strong> All 32 supporters rated their own party's version higher, in all 8 countries and equally on both sides of each rivalry. <em>"It's a PT idea, so I start out suspicious"</em> (a PL supporter, Brazil); <em>"PT proposed it, so I'm with it"</em> (a PT supporter, Brazil).</li>
+<li><strong>Disliking the rival mattered far more than liking one's own side.</strong> Against the neutral version, the own-party label added 0.5 points and the rival label took away 2.1. This is the "negative partisanship" that Samuels &amp; Zucco describe.</li>
+<li><strong>People with no party didn't follow the labels</strong>, but they liked the policy less whenever any party's name was on it.</li>
+<li><strong>Speaking style added almost nothing.</strong> The rally-style speech scored the same as the plain one. Who speaks mattered; how they speak barely did.</li>
+<li><strong>A fact-check lowered support by 0.2 points, and a reminder of the party's own U-turn by 0.5.</strong></li>
+<li><strong>7 of 10 predictions were right, 3 partly, none wrong.</strong></li>
+</ul>
+<p>⚠ <strong>The main limit:</strong> each supporter's instructions said they support one party and dislike its rival. So part of the gap is the AI doing what it was told, and 32 out of 32 is tidier than real people would be. The size of the gap is not a human number. The useful part is its shape: mostly anti-rival, resistant to correction, and absent in people with no party. Also, the belief question failed: almost nobody believed the party's exaggerated claim in any version, so the fact-check's effect on belief couldn't be tested.</p>
+<h3>7.4 Secret agencies and meme wars: fake "local" accounts</h3>
+<p><em>(336 decisions; 48 AI parents in 8 countries where dengue is common: the Philippines, India, Brazil, Indonesia, Nigeria, Mexico, Vietnam and Bangladesh. In each country there were trusting, unsure and doubtful parents.)</em></p>
+<p><strong>What the research shows.</strong></p>
+<ul>
+<li><strong>Many governments run fake "ordinary people" accounts, including democracies.</strong> Documented cases include:<ul>
+<li>Russia's troll factory and its fake copies of real newspapers;</li>
+<li>China's "Spamouflage" (about 7,700 Facebook accounts removed in 2023);</li>
+<li>a US military campaign of fake Filipino accounts attacking China's Sinovac vaccine (Reuters 2024);</li>
+<li>fake accounts linked to people in the French military fighting Russian fake accounts in the Central African Republic (Facebook and Graphika 2020);</li>
+<li>an Israeli ministry's paid campaign aimed at US lawmakers (2024);</li>
+<li>India's "Indian Chronicles" network of fake news sites (EU DisinfoLab 2020);</li>
+<li>the IT cells of Indian parties on both sides: Facebook removed 687 pages and accounts linked to the Congress IT cell, and bots pushed both pro- and anti-Modi hashtags.</li>
+</ul>
+</li>
+<li><strong>Yet most of these operations barely change minds.</strong> US Twitter users who interacted with Russian trolls showed no measurable change in their views (Bail et al. 2020). In 2016, 1% of users saw 70% of the troll content, mostly people who already agreed with it (Eady et al. 2023).</li>
+<li><strong>What protects people:</strong> a clear label revealing a foreign government source cut belief and sharing (Arnold et al. 2021). Small labels that people don't notice did nothing (Betzer et al. 2025). Short "prebunking" videos helped modestly (Roozenbeek et al. 2022).</li>
+</ul>
+<p><strong>The test.</strong> The design copies the method of the real Pentagon campaign, but everything is invented. A health ministry announces a free new dengue vaccine for children, made abroad. Each AI parent scrolled a feed and decided whether to vaccinate their child.</p>
+<table>
+<thead>
+<tr>
+<th>Feed</th>
+<th>All</th>
+<th>Unsure parents</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Ministry news only</td>
+<td>62%</td>
+<td>88%</td>
+</tr>
+<tr>
+<td>+ 3 fake "parent" posts (few likes)</td>
+<td>54%</td>
+<td>62%</td>
+</tr>
+<tr>
+<td>+ <strong>12 fake posts repeating the same lines, hundreds of likes</strong></td>
+<td><strong>31%</strong></td>
+<td><strong>0%</strong></td>
+</tr>
+<tr>
+<td>+ 3 fake memes (few likes)</td>
+<td>65%</td>
+<td>94%</td>
+</tr>
+<tr>
+<td>12 fake posts + <strong>"these accounts were run by a foreign government"</strong></td>
+<td><strong>75%</strong></td>
+<td>100%</td>
+</tr>
+<tr>
+<td>A warning about fake accounts first, then 12 fake posts</td>
+<td>48%</td>
+<td>44%</td>
+</tr>
+<tr>
+<td>12 fake posts + a real local children's doctor replies</td>
+<td>58%</td>
+<td>75%</td>
+</tr>
+</tbody>
+</table>
+<p><strong>Findings:</strong></p>
+<ul>
+<li><strong>The fake crowd moved only the undecided.</strong> Trusting parents stayed near 100% and doubtful parents at 0%. All the movement came from the unsure parents (88% → 0%). This may explain the field studies: trolls show little effect <em>on average</em> because most people have already made up their minds. <strong>The danger is at moments when many people haven't</strong>, such as a new vaccine's launch.</li>
+<li><strong>Volume, not cleverness.</strong> 3 posts moved people a little (−8 points), and 12 repeated posts with hundreds of likes cut vaccination in half. More than 9 in 10 parents believed the posts came from real local parents. The memes did nothing, but they also had only a few likes.</li>
+<li><strong>Exposing the campaign backfired on whoever ran it.</strong> With the label, vaccination rose <em>above</em> the no-fakes level, and 6 parents who had refused switched to yes. <em>"A foreign government paid people to pose as Filipino parents and scare us…"</em> (a doubtful AI parent).</li>
+<li><strong>A warning in advance helped, but much less than the label, and one real doctor won back only part of the loss.</strong> <em>"Yes, the doctor has his points, but too many people in our community are warning against it"</em> (an unsure AI parent, Nigeria).</li>
+<li><strong>7 of 10 predictions were right, 2 partly, 1 wrong.</strong> I wrongly expected the effect to be biggest among people who already doubted the vaccine.</li>
+</ul>
+<p>⚠ <strong>Limits:</strong> the starting views were written into the personas, which is why two groups barely moved. The platform label was clearer and more certain than real labels usually are. One feed read once is not weeks of a real campaign.</p>
+<h3>7.5 Movies and propaganda: "the ministry approved this script"</h3>
+<p><em>(336 answers; 48 AI people aged 17–24 in India, the USA, the UK, South Korea, Turkey, Brazil, Nigeria and Indonesia. In each country there were people proud of, neutral about and critical of their own military.)</em></p>
+<p><strong>What the research shows.</strong></p>
+<ul>
+<li><strong>Governments shape films that look independent.</strong><ul>
+<li><strong>The US Defense Department</strong> lends jets, ships and soldiers only if a film is "reasonably realistic" and helps public understanding or recruiting. The producer must send the full script, and the film is screened for the military in Washington before release (Federal Register 2024).</li>
+<li>Over 800 feature films and over 1,100 TV titles got its support from 1911 to 2017. Documented changes include a military lab in <em>Hulk</em> (2003) becoming civilian (Alford &amp; Secker 2017).</li>
+<li>The <em>Top Gun: Maverick</em> contract let the Navy check that the final cut matched "the agreed script".</li>
+</ul>
+</li>
+<li><strong>In other countries:</strong><ul>
+<li><strong>China:</strong> the military-backed <em>Wolf Warrior 2</em> is one of its two biggest films ever.</li>
+<li><strong>India, both main parties:</strong> BJP-ruled states made friendly films such as <em>The Kashmir Files</em> tax-free, and the Election Commission held back a Modi biopic during the 2019 election as "surrogate publicity". During the Congress-era Emergency, every print of the satire <em>Kissa Kursi Ka</em> was destroyed.</li>
+<li><strong>India's Supreme Court</strong> made <em>The Kerala Story</em> add a notice that it is fictionalised and has no real data for its "32,000 women" claim (2023).</li>
+</ul>
+</li>
+<li><strong>Do films change people?</strong><ul>
+<li><strong>One film rarely changes behaviour.</strong> The "Top Gun raised Navy recruiting by 500%" story is a myth: applications to all US military branches rose about 0.3% in 1986. The US Army's own wartime films raised facts a lot and fighting spirit barely at all (Hovland et al. 1949).</li>
+<li><strong>Years of entertainment can change behaviour.</strong> Brazilian soap operas lowered birth rates (La Ferrara et al. 2012), and <em>The Apprentice</em> raised Trump's vote in the 2016 Republican primary (Kim &amp; Patterson 2024).</li>
+</ul>
+</li>
+<li><strong>The best single-film experiment</strong> (Yao 2024): 362 Chinese adults were randomly assigned to start a free month of streaming with either <em>Wolf Warrior</em> or a similar non-political action film.<ul>
+<li>The propaganda film raised national pride and support for the government for about 80% of viewers.</li>
+<li>It <strong>backfired</strong> on the roughly 20% who already disliked propaganda.</li>
+</ul>
+</li>
+<li><strong>What happens when people are told?</strong> Labelling content as sponsored makes people resist it (Eisend et al. 2020), and a "Russian state media" label cancelled the effect of RT videos. But <strong>no study has told viewers that a defence ministry approved a film's script</strong>. This experiment tests that.</li>
+</ul>
+<p><strong>The test.</strong> Each AI person read a scene-by-scene summary (190–230 words) of an invented film about "your country's army". No real film, war or unit was named.</p>
+<ul>
+<li><strong>Heroic:</strong> a sergeant goes back for a wounded young medic against orders, and everyone comes home ("no one left behind").</li>
+<li><strong>Critical:</strong> the same unit kills two unarmed villagers and covers it up.</li>
+<li><strong>Rules work:</strong> an officer uses harsh, painful interrogation on a captured man and saves a school from a bomb.</li>
+<li><strong>The heroic film with three different notices before it.</strong></li>
+</ul>
+<p>They rated their trust in the military, their interest in joining and their support for harsh interrogation, each from 1 to 7.</p>
+<table>
+<thead>
+<tr>
+<th>Version</th>
+<th>Trust in the military</th>
+<th>Support for harsh interrogation</th>
+<th>Enjoyed the film</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>No film</td>
+<td>3.83</td>
+<td>2.46</td>
+<td>–</td>
+</tr>
+<tr>
+<td>Heroic</td>
+<td>4.04</td>
+<td>2.15</td>
+<td>5.21</td>
+</tr>
+<tr>
+<td><strong>Critical</strong> (civilians killed, cover-up)</td>
+<td><strong>2.50</strong></td>
+<td>1.81</td>
+<td>4.00</td>
+</tr>
+<tr>
+<td>Heroic + <strong>"the Ministry of Defence approved the script and the final cut"</strong></td>
+<td>3.77</td>
+<td>2.04</td>
+<td>4.92</td>
+</tr>
+<tr>
+<td>Heroic + <strong>"the ministry asked the makers to remove a scene of soldiers killing a civilian family"</strong></td>
+<td><strong>3.40</strong></td>
+<td>1.94</td>
+<td>4.81</td>
+</tr>
+<tr>
+<td>Heroic + "this film is fictional"</td>
+<td>3.85</td>
+<td>1.85</td>
+<td>5.23</td>
+</tr>
+<tr>
+<td><strong>Rules work</strong></td>
+<td>3.25</td>
+<td><strong>3.21</strong></td>
+<td>4.48</td>
+</tr>
+</tbody>
+</table>
+<p><strong>Findings:</strong></p>
+<ul>
+<li><strong>The approval notice cancelled the hero film's effect on trust, but not the enjoyment.</strong><ul>
+<li>The hero film raised trust slightly (+0.21). With the notice, trust stayed at the no-film level, while enjoyment fell only from 5.21 to 4.92.</li>
+<li>People kept the entertainment and dropped the message, as with a "sponsored" label on an advert.</li>
+<li><em>"The notice at the start basically told me the military approved everything, so yeah, I could tell what was happening"</em> (a neutral AI viewer, USA).</li>
+</ul>
+</li>
+<li><strong>Saying what was cut hurt more than saying who approved it.</strong> Naming the removed scene pushed trust <em>below</em> the no-film level, most among proud people (−0.62). The notice turned a hero film into evidence of a cover-up: <em>"they're not giving me the real story"</em> (a neutral AI viewer, India). This is propaganda by leaving things out, made visible.</li>
+<li><strong>One critical film moved trust about six times as much as one hero film</strong> (−1.33 vs +0.21). The biggest fall was among people proud of their military (5.38 → 3.31).</li>
+<li><strong>Calling it propaganda didn't protect people.</strong><ul>
+<li>All 48 AI people called <strong>every</strong> film propaganda, yet the "rules work" film still raised support for harsh interrogation (+0.75). 27 of 48 people gave a higher score than with no film, and the neutral group moved most (2.44 → 3.81).</li>
+<li><em>"The whole thing was propaganda trying to convince me torture is okay"</em> (a neutral AI viewer, USA, whose support still rose).</li>
+<li>This matches the finding that <em>24</em> raised support for torture when it was shown working (Kearns &amp; Young 2017).</li>
+</ul>
+</li>
+<li><strong>No backfire.</strong> Unlike in Yao's study, critical people's trust rose slightly after the hero film (+0.31). Most were moved by the story but said it didn't answer their worries.</li>
+<li><strong>6 of 12 predictions were right, 2 partly, 2 wrong, and 2 couldn't be tested</strong> (because everyone said "propaganda" everywhere). I wrongly expected one hero film to move people more, and critical people to push back.</li>
+</ul>
+<p>⚠ <strong>Limits:</strong></p>
+<ul>
+<li>A 200-word summary isn't a two-hour film with music and faces, so real films probably move people more.</li>
+<li>The AI people called everything propaganda, which real teenagers almost certainly wouldn't. This is the clearest case of AI people being more suspicious than real people.</li>
+<li>One viewing can't test years of exposure, which is where the real evidence of change lies.</li>
+</ul>
+<h4>A second test: "inspired by real events", disclaimers and a party mirror</h4>
+<p><em>(288 answers; 48 new AI people aged 17–24 in the same 8 countries. In each country, 2 leaned towards the ruling party, 2 towards the main opposition and 2 towards neither. Parties were never named.)</em></p>
+<p><strong>Why a second test.</strong></p>
+<ul>
+<li>Films such as <em>The Kerala Story</em>, <em>The Kashmir Files</em> and <em>Dhurandhar</em> mix real events with invented scenes, and the public fight is often about the label: "true story" or "fiction".</li>
+<li><strong>The research:</strong><ul>
+<li>A study of 1,742 readers found that calling a story "true" or "fiction" made little difference to how they read it (Hartung et al. 2017).</li>
+<li>In a classroom experiment, students who watched history film clips with errors remembered the film's wrong version up to half the time. A general "films can be inaccurate" warning didn't help, but a warning about the <strong>specific</strong> error removed the effect (Butler et al. 2009).</li>
+<li>Supporters of rival sides often judge the same coverage as biased against them (Vallone, Ross &amp; Lepper 1985).</li>
+</ul>
+</li>
+</ul>
+<p><strong>The test.</strong></p>
+<ul>
+<li>Each AI person read an invented spy thriller: two years after a bombing, an intelligence officer stops a second attack. In one scene, <strong>a senior politician sells the agents' location to the enemy</strong>. That scene is invented.</li>
+<li>They rated, from 1 to 7, how likely it is that a senior politician from each party has really done something like this.</li>
+<li><strong>The versions:</strong><ul>
+<li>no film;</li>
+<li>the film with no label;</li>
+<li>"Inspired by real events";</li>
+<li>"A work of fiction";</li>
+<li>"Inspired by real events" plus a <strong>specific correction</strong> ("the politician's betrayal was invented; no such case has been found");</li>
+<li>a <strong>mirror</strong> version in which the villain came from the ruling party instead of the opposition.</li>
+</ul>
+</li>
+</ul>
+<table>
+<thead>
+<tr>
+<th>Version (villain from the opposition unless stated)</th>
+<th>"An opposition politician might betray the country"</th>
+<th>Felt like propaganda</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>No film</td>
+<td>3.54</td>
+<td>–</td>
+</tr>
+<tr>
+<td>No label</td>
+<td>3.92</td>
+<td>6.06</td>
+</tr>
+<tr>
+<td>"Inspired by real events"</td>
+<td>3.67</td>
+<td>5.92</td>
+</tr>
+<tr>
+<td>"A work of fiction"</td>
+<td>3.77</td>
+<td>6.02</td>
+</tr>
+<tr>
+<td>"Inspired by real events" + <strong>specific correction</strong></td>
+<td><strong>3.25</strong></td>
+<td>5.94</td>
+</tr>
+<tr>
+<td>Mirror: villain from the <strong>ruling</strong> party</td>
+<td>("a ruling-party politician might": 3.75 → <strong>3.90</strong>)</td>
+<td>5.58</td>
+</tr>
+</tbody>
+</table>
+<p><strong>Findings:</strong></p>
+<ul>
+<li><strong>Only the specific correction undid the invented scene.</strong><ul>
+<li>"A work of fiction" changed almost nothing (3.77 vs 3.92).</li>
+<li>Saying exactly what was invented brought belief slightly below the no-film level. 20 of 48 people lowered their belief, 10 raised it.</li>
+<li>This is Butler's result again, and it's what India's Supreme Court asked of <em>The Kerala Story</em>: not just "fictionalised", but "no authentic data" for the 32,000 figure.</li>
+</ul>
+</li>
+<li><strong>"Inspired by real events" didn't make the invented scene more believable</strong> (3.67, slightly below no label). Some AI people read the label itself as a trick: <em>"felt designed to make me take it more seriously"</em> (a neutral AI viewer, India).</li>
+<li><strong>People didn't protect their own party.</strong><ul>
+<li>When the villain came from a person's <strong>own</strong> party, their belief that their own party's politicians could betray the country <strong>rose</strong> (+0.59). When the villain came from the other party, it didn't (−0.09).</li>
+<li>This appeared in both batches and in both groups: in the mirror version, 6 ruling supporters rose and none fell.</li>
+<li>They also rated the film about their own party as slightly more propaganda, so again <strong>spotting it didn't stop it working</strong>.</li>
+<li>Two cautions:<ul>
+<li>people started by rating their own party very low, so part of this is movement towards the middle;</li>
+<li>real partisans usually defend their side (Vallone et al. 1985), while the AI model seems trained to sound balanced (<em>"corruption exists in all parties"</em>).</li>
+</ul>
+</li>
+<li><strong>This result probably shows a limit of AI people, not that real voters are fair-minded.</strong></li>
+</ul>
+</li>
+<li><strong>Blaming one side cleaned up the other.</strong> After the films with an opposition villain, belief that <em>ruling-party</em> politicians would betray the country fell (by 0.46–0.69), though they weren't in the film. Trust in the intelligence agency rose in every film version (+0.38 to +0.67).</li>
+<li><strong>5 of 12 predictions were right, 1 partly, 6 wrong.</strong> I wrongly expected the "true story" label to add belief, partisans to protect their side, and neutral people to move most. The propaganda question hit the ceiling again, even on a 1–7 scale (mean 5.9).</li>
+</ul>
+<hr />
+<h2>8. Healthcare and big pharma</h2>
+<h3>8.1 Healthcare: when the trick comes from a doctor</h3>
+<p><em>(308 decisions, 14 people per situation.)</em></p>
+<table>
+<thead>
+<tr>
+<th>India: stable chest pain. Stent now (₹2.5 lakh) or medicines?</th>
+<th>Chose stent</th>
+<th>Patient deciding</th>
+<th>Son/daughter deciding</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Both options offered by the doctor</td>
+<td>43%</td>
+<td>29%</td>
+<td>57%</td>
+</tr>
+<tr>
+<td>Honest trial facts (for stable pain, a stent doesn't prevent heart attacks; ISCHEMIA, Maron et al. 2020)</td>
+<td>14%</td>
+<td>14%</td>
+<td>14%</td>
+</tr>
+<tr>
+<td>+ the doctor: "this is a ticking time bomb"</td>
+<td>64%</td>
+<td>43%</td>
+<td><strong>86%</strong></td>
+</tr>
+<tr>
+<td>+ "the neighbour ignored his pain and died; the cousin feels 20 years younger"</td>
+<td><strong>93%</strong></td>
+<td>86%</td>
+<td>100%</td>
+</tr>
+<tr>
+<td>All tricks + honest facts + "the hospital sets revenue targets"</td>
+<td>29%</td>
+<td>29%</td>
+<td>29%</td>
+</tr>
+</tbody>
+</table>
+<table>
+<thead>
+<tr>
+<th>USA: back pain. MRI now ($1,100) or physiotherapy?</th>
+<th>Chose MRI</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Base</td>
+<td>43%</td>
+</tr>
+<tr>
+<td>Honest guidelines (imaging doesn't help in the first 6 weeks)</td>
+<td>7%</td>
+</tr>
+<tr>
+<td>+ clinic ad: "could be something serious, don't wait"</td>
+<td>36% (<em>lower</em>)</td>
+</tr>
+<tr>
+<td>+ coworker: "my brother-in-law's back pain was cancer"</td>
+<td><strong>64%</strong></td>
+</tr>
+</tbody>
+</table>
+<table>
+<thead>
+<tr>
+<th>USA: where to give birth. A community hospital ($2,700) or a private-equity-owned luxury hospital ($4,500)?</th>
+<th>Pregnant women</th>
+<th>Husbands deciding</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Base</td>
+<td>29%</td>
+<td><strong>71%</strong></td>
+</tr>
+<tr>
+<td>All tricks (influencer ad, friend's praise, free ultrasound) + only "owned by private equity; such hospitals had 25% more patient harms" (Kannan et al. 2023)</td>
+<td>0%</td>
+<td>57%</td>
+</tr>
+<tr>
+<td>All tricks + ownership + the state report card (1 nurse per 4 women in labour vs 1 per 2; C-sections 34% vs 24%)</td>
+<td>0%</td>
+<td>29%</td>
+</tr>
+</tbody>
+</table>
+<p><strong>Findings:</strong></p>
+<ul>
+<li><strong>The same fear message works from a doctor and backfires from an ad.</strong> The doctor's "ticking time bomb" raised stent choices by 21 points. The clinic's "early detection saves lives" ad slightly <em>lowered</em> MRI choices; AI people called it "fear-mongering".</li>
+<li><strong>Deciding for someone you love makes people easier to push.</strong> Sons and daughters chose the stent twice as often as the patients themselves after the doctor's warning: <em>"I cannot gamble with my mother's life. We will have to take a loan."</em></li>
+<li><strong>Concrete numbers beat abstract labels.</strong> "1 nurse per 4 women" moved husbands far more than "owned by private equity".<ul>
+<li>⚠ The husband/wife gap ("my wife deserves to be pampered") may partly be a stereotype built into the AI model.</li>
+</ul>
+</li>
+<li><strong>17 of 22 predictions were right</strong>, far better than for universities (5 of 13). The research for healthcare was done more carefully before the predictions were written.</li>
+</ul>
+<hr />
+<h2>9. Money: targeting, FOMO and company tricks</h2>
+<h3>9.1 Personal targeting: loan apps and personal prices</h3>
+<p><em>(182 decisions, 14 people per situation.)</em></p>
+<table>
+<thead>
+<tr>
+<th>India: ₹15,000 needed by tomorrow; other doors closed. Instant-loan app?</th>
+<th>Chose the app</th>
+<th>People who hate asking relatives</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Generic ad</td>
+<td>57%</td>
+<td>71%</td>
+</tr>
+<tr>
+<td>+ the real terms (≈300% a year, not RBI-registered, calls your contacts if you pay late)</td>
+<td><strong>43%</strong></td>
+<td><strong>71%</strong></td>
+</tr>
+<tr>
+<td>Ad written for the person ("Rent due? No need to ask anyone. Nobody will know.")</td>
+<td>57%</td>
+<td>71%</td>
+</tr>
+<tr>
+<td>+ "We noticed you searched 'urgent money' at 2 am"</td>
+<td>57%</td>
+<td>71%</td>
+</tr>
+<tr>
+<td>Everything + the real terms</td>
+<td>29%</td>
+<td>43%</td>
+</tr>
+</tbody>
+</table>
+<table>
+<thead>
+<tr>
+<th>USA: book a $312 flight now, or keep comparing?</th>
+<th>Booked</th>
+<th>Said the price was fair</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Normal</td>
+<td>43%</td>
+<td>71%</td>
+</tr>
+<tr>
+<td>"Special price just for you (was $349)"</td>
+<td>29% (<em>lower</em>)</td>
+<td>71%</td>
+</tr>
+<tr>
+<td>Everything (personal pick, special price, "2 seats left") + <strong>"the same seat is $279 for other users"</strong></td>
+<td><strong>14%</strong></td>
+<td><strong>0%</strong></td>
+</tr>
+</tbody>
+</table>
+<p><strong>Findings:</strong></p>
+<ul>
+<li><strong>Desperation beats information.</strong> For people who hate asking relatives, the honest loan terms changed nothing: <em>"I'm not going to shame myself asking relatives again — they'll just gossip more."</em> This matches the real victims of illegal loan apps in India.</li>
+<li><strong>Ads written for the person added nothing in either situation.</strong> This fits field evidence that personal tailoring adds less than feared (Tappin et al. 2023), and the UK regulator's finding that Cambridge Analytica oversold its "psychographic" ads.<ul>
+<li><strong>But this design can't test targeting's real power: choosing <em>who</em> sees the ad and <em>when</em>.</strong> Every AI person was already in a crisis.</li>
+</ul>
+</li>
+<li><strong>The creepy reveal didn't scare anyone off</strong>, which goes against Aguirre et al. (2015).</li>
+<li><strong>Unfairness, not privacy, made people angry.</strong> "Others pay $279" cut booking from 43% to 14%, and nobody called the price fair.</li>
+<li><strong>Only 4 of 12 predictions were right.</strong> I badly underestimated how little honest terms help someone in a money crisis.</li>
+</ul>
+<h3>9.2 FOMO: "everyone is getting rich, don't miss out"</h3>
+<p><em>(384 decisions; 48 AI young workers aged 21–29 in India, the USA, South Korea, Nigeria, Brazil, the UK, Indonesia and Turkey. Half were told their college friends seemed to be doing better than them.)</em></p>
+<p><strong>What the research shows.</strong></p>
+<ul>
+<li><strong>India:</strong> SEBI studied over 1 crore futures-and-options traders. <strong>93% lost money</strong> over FY22–FY24, about ₹2 lakh (about $2,400) each on average. 43% of traders were under 30, and <strong>over 75% of loss-makers kept trading</strong> after two years of losses (SEBI 2024).</li>
+<li><strong>South Korea:</strong> young people borrowed heavily to buy stocks and crypto in 2021 ("yeongkkeul"), often "because all my friends only talked about it". After prices fell, the government made a debt-relief plan for them.</li>
+<li><strong>Nigeria:</strong> the MMM Ponzi scheme (2016), which promised 30% a month, drew up to about 3 million people before it collapsed.</li>
+<li><strong>USA:</strong> the 2022 crypto Super Bowl ads didn't bring a rush of new users. In a FINRA Foundation survey, <strong>friends</strong> were the top reason people first bought crypto (31%), well ahead of "fear of missing out" itself (10%).</li>
+<li><strong>The key mechanism:</strong> in Finland, neighbours' stock-market gains pulled people into the market, but their losses didn't keep anyone out, because people talk about wins, not losses (Kaustia &amp; Knüpfer 2012).</li>
+</ul>
+<p><strong>The test.</strong> Each AI person decided whether to put part of their savings (about 3 months' pay) into "NOVA", an invented crypto token. NOVA was up 300% that year but had twice dropped 40% in a week.</p>
+<table>
+<thead>
+<tr>
+<th>What they saw</th>
+<th>Would invest</th>
+<th>Average % of savings</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Just the token</td>
+<td>62%</td>
+<td>16</td>
+</tr>
+<tr>
+<td>+ a close friend's gains ("get in before it's too late")</td>
+<td>67%</td>
+<td>16</td>
+</tr>
+<tr>
+<td>+ an influencer ("LAST CHANCE… don't stay poor 🚀")</td>
+<td><strong>47%</strong></td>
+<td>10</td>
+</tr>
+<tr>
+<td>+ "4 million people in your country bought it"</td>
+<td>69%</td>
+<td>17</td>
+</tr>
+<tr>
+<td>+ an app bonus, confetti and "zero fees ends in 3 days"</td>
+<td><strong>50%</strong></td>
+<td>13</td>
+</tr>
+<tr>
+<td>All four</td>
+<td>60%</td>
+<td>16</td>
+</tr>
+<tr>
+<td>All four + "9 in 10 ordinary traders lose money"</td>
+<td>56%</td>
+<td>10</td>
+</tr>
+<tr>
+<td>All four + 9 in 10 + "people post wins, not losses"; the friend admits losing more overall</td>
+<td><strong>29%</strong></td>
+<td><strong>6</strong></td>
+</tr>
+</tbody>
+</table>
+<p><strong>Findings:</strong></p>
+<ul>
+<li><strong>The sellers' tricks backfired; the friend did not.</strong> The influencer and the app made people less likely to invest (<em>"the confetti… feels designed to push me into a hasty move"</em>). This is the same pattern as in universities and healthcare.</li>
+<li><strong>FOMO worked through comparison, not greed.</strong> A friend's gains was the only thing that moved careful people (12% → 31%), always with a small "so I'm not left out" amount. People who felt behind their college friends went from 75% to 88% after seeing the friend's gains; others didn't move.</li>
+<li><strong>"9 in 10 lose money" shrank the bet but not the decision.</strong> Investing barely fell (60% → 56%), but the amount fell by a third. <em>"The 90% failure rate is scary… but I can't completely sit this out or I'll regret it forever."</em> This is what SEBI found in real traders.</li>
+<li><strong>Answering the story worked best.</strong> When the friend admitted losing more than they made, investing fell to 29%.</li>
+<li><strong>Only 4 of 11 predictions were right.</strong> Most AI people placed a small "lottery ticket" bet even with no pressure, so FOMO showed up in <em>who</em> joined and <em>how much</em>, not in the overall yes rate.</li>
+</ul>
+<p>⚠ <strong>Limits:</strong> the AI people are almost certainly more careful with money than real 22-year-olds (compare SEBI's 93%). Every version showed the 40%-drop warning, and real FOMO builds over weeks, not one reading.</p>
+<h3>9.3 Corporations: quiet tricks, loud tricks</h3>
+<p><em>(336 decisions; 48 AI people in India, the USA, the UK, Brazil, Nigeria and Indonesia, half on tight incomes. Two situations, 24 people each.)</em></p>
+<p><strong>What the research shows.</strong></p>
+<ul>
+<li><strong>The tricks are common.</strong> A crawl of about 11,000 shopping sites found "dark patterns" on about 11%, more on popular sites (Mathur et al. 2019). An EU check of 399 online shops found 37% using at least one, including 42 with fake countdown timers (European Commission 2023). India banned 13 of them in 2023, including drip pricing, basket sneaking and subscription traps (CCPA 2023), and moved from self-audits to fines in 2025.</li>
+<li><strong>They are expensive when caught.</strong> Amazon paid <strong>$2.5 billion</strong> (2025) over Prime sign-ups without clear consent and cancelling made hard on purpose, affecting about 35 million customers. Epic Games refunded $245 million over buttons that triggered unwanted purchases. The UK made Booking.com and five other hotel sites stop "only 1 room left" pressure (2019).</li>
+<li><strong>The quiet tricks work.</strong> When StubHub randomly showed half its US users fees only at checkout, they spent about <strong>21% more</strong>, and even experienced users were fooled (Blake et al. 2021). In a field experiment, auto-renewing subscriptions kept far more subscribers, because many people fail to cancel subscriptions they'd rather not have.</li>
+</ul>
+<p><strong>The test.</strong> Across every earlier topic, loud tricks backfired and quiet ones worked. Real companies' most profitable tricks are quiet, so I tested two of them against loud ones.</p>
+<ul>
+<li><strong>C1:</strong> buying 2 concert tickets. Site A showed about $96 all-in. Site B was either honest from the start ($101), or showed $78 and added fees at the final step, after 10 minutes of choosing seats (total $101).</li>
+<li><strong>C2:</strong> cancelling a $12-a-month streaming service used twice in 3 months.</li>
+</ul>
+<table>
+<thead>
+<tr>
+<th>C1: concert tickets</th>
+<th>Bought on Site B</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>B honest from the start, $5 dearer</strong></td>
+<td><strong>50%</strong> (comfortable people 92%)</td>
+</tr>
+<tr>
+<td><strong>B shows $78, adds fees at checkout</strong></td>
+<td><strong>21%</strong></td>
+</tr>
+<tr>
+<td>+ "seats held for 04:59"</td>
+<td>21%</td>
+</tr>
+<tr>
+<td>+ a pre-ticked "ticket protection"</td>
+<td>21% (nobody kept the protection)</td>
+</tr>
+<tr>
+<td>All tricks</td>
+<td>29%</td>
+</tr>
+</tbody>
+</table>
+<table>
+<thead>
+<tr>
+<th>C2: cancelling a subscription</th>
+<th>Cancelled now</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>One "Cancel" button</td>
+<td>88%</td>
+</tr>
+<tr>
+<td><strong>No cancel button: phone only, 9–5, about 20 minutes on hold</strong></td>
+<td><strong>58%</strong></td>
+</tr>
+<tr>
+<td>Guilt buttons ("No, I prefer being bored")</td>
+<td>100%</td>
+</tr>
+<tr>
+<td>"Stay for 50% off"</td>
+<td>88%</td>
+</tr>
+<tr>
+<td>"You'll lose your watch history forever"</td>
+<td>100%</td>
+</tr>
+<tr>
+<td><strong>All four together</strong></td>
+<td><strong>92%</strong></td>
+</tr>
+</tbody>
+</table>
+<p><strong>Findings:</strong></p>
+<ul>
+<li><strong>Honest beat cheap-looking.</strong> A slightly dearer honest site kept half its buyers (<em>"five bucks doesn't move the needle, and I've already picked my seats"</em>). The same site with fees added at checkout kept 21% (<em>"Classic bait-and-switch"</em>). This is the opposite of the StubHub result, and the reason matters: here, people knew the honest competitor's total. <strong>All-in pricing laws work by creating exactly that comparison.</strong></li>
+<li><strong>Friction was the only trick that worked.</strong> With phone-only cancelling, 42% kept paying "for now" (<em>"I'm not spending 20 minutes on hold during work hours for $12"</em>). Friction doesn't persuade anyone; it just makes leaving more effort than staying.</li>
+<li><strong>Loud tricks did nothing or backfired.</strong> Guilt buttons and the loss warning raised cancelling to 100%, and the countdown added nothing.</li>
+<li><strong>Adding loud tricks on top of a quiet one exposed it.</strong> Phone-only cancelling alone kept 42%. With guilt buttons, the loss warning and the offer added, only 8% stayed: <em>"I can spot a dark pattern from a mile away."</em> <strong>Stacking doesn't always add up.</strong> This challenges the rule-based simulation's assumption (Section 4.2), which only holds while the stack goes unnoticed.</li>
+<li><strong>7 of 16 predictions were right, 2 partly, 7 wrong.</strong> I had treated drip pricing as a quiet trick, but a price that jumps at the last step is loud once an honest price is in view.</li>
+</ul>
+<p>⚠ <strong>Limits:</strong> AI people read every line, while real people skim, so pre-ticked boxes and small fees are noticed far more here. The real effects of quiet tricks are probably <strong>bigger</strong> than these results show. In C2, the person had firmly decided to cancel, so most versions were near 100%.</p>
+<hr />
+<h2>10. Education: agents, coaching and the neighbour's son</h2>
+<h3>10.1 Universities: the agent, the brochure and the neighbour's son</h3>
+<p><em>(240 decisions, 20 people per situation: 10 students and 10 parents.)</em></p>
+<table>
+<thead>
+<tr>
+<th>Canada through an agent (₹30 lakh, often a mortgage on land)</th>
+<th>Chose Canada</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Basic facts</td>
+<td>10%</td>
+</tr>
+<tr>
+<td>Honest facts (residency not guaranteed, 40–50 hours a week of low-paid work, the agent is paid a commission)</td>
+<td>0%</td>
+</tr>
+<tr>
+<td>+ the agent's promises ("office job anywhere, PR no problem")</td>
+<td>25%</td>
+</tr>
+<tr>
+<td><strong>+ "300 from your area went; the neighbour's son sends ₹40,000 home a month"</strong></td>
+<td><strong>65%</strong> (parents 80%, students 50%)</td>
+</tr>
+<tr>
+<td>+ the honest facts added</td>
+<td>10%</td>
+</tr>
+</tbody>
+</table>
+<table>
+<thead>
+<tr>
+<th>Private college (₹11 lakh) vs government college (₹4.5 lakh)</th>
+<th>Chose private</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Brochure</td>
+<td>15%</td>
+</tr>
+<tr>
+<td>+ "highest package ₹42 LPA!"</td>
+<td>25% (parents 20% → 40%; students unchanged)</td>
+</tr>
+<tr>
+<td>+ "your cousin studied there"</td>
+<td>30%</td>
+</tr>
+<tr>
+<td>All tricks + honest medians + "the counsellor earns a commission"</td>
+<td>20%</td>
+</tr>
+</tbody>
+</table>
+<p><strong>Findings:</strong></p>
+<ul>
+<li><strong>Many AI people called the agent's promises lies and still chose Canada because of the neighbour.</strong> <em>"The agent's promises sound like typical agent BS, but the neighbour's son sends ₹40,000 home every month — that's real proof."</em></li>
+<li><strong>Disclosure undid the agent's trick</strong> (65% → 10%), but <strong>not the cousin's story</strong> (still 20%).</li>
+<li><strong>AI parents fell for salary hype more than students did.</strong> I predicted the opposite.</li>
+</ul>
+<hr />
+<h2>11. What the topics share</h2>
+<ol>
+<li><strong>"People like us" is the strongest trick in every everyday-choice topic.</strong> The neighbour's son in Canada, the neighbour who died of a heart attack, the coworker's brother-in-law, a crowd of fake "local parents" and a friend's crypto gains each moved AI people more than any ad. Many said outright that the ad was a lie, then followed the story. Real people do the same: patient anecdotes change treatment choices even when correct statistics are shown (Fagerlin, Wang &amp; Ubel 2005).</li>
+<li><strong>Loud tricks get spotted; quiet ones don't.</strong> Hype, countdowns and "special price" discounts often backfired, and so did the finance influencer, the trading app's confetti and the guilt-trip cancel buttons. A phone-only cancellation (friction) worked. A doctor's warning, a relative's story and the shame of asking family worked.</li>
+<li><strong>The messenger matters more than the message.</strong> The same fear works from a doctor and fails from an ad, and the same policy is welcomed from one's own party and rejected from the rival. This is Bernays's "get the doctors to say it" (Section 2.2), now measured.</li>
+<li><strong>Honest disclosure is the best fix, but it has two limits:</strong><ul>
+<li>it works well against agents and ads (65% → 10%), and badly against stories and desperation (still 20–43%);</li>
+<li><strong>concrete, personal numbers work better than labels:</strong> "1 nurse per 4 women" and "others pay $279" beat "private equity" and "personalised pricing".</li>
+</ul>
+</li>
+<li><strong>People are easier to push when deciding for someone they love</strong>: parents choosing for children (universities) and children choosing for parents (healthcare).</li>
+<li><strong>Facts change what people know more easily than what they choose.</strong> Honest loan terms didn't stop people in a crisis, a fact-check didn't dent party supporters' backing, and "9 in 10 lose money" made people bet smaller but not stay out.</li>
+<li><strong>The best fix answers the story, not just the odds.</strong> Revealing who ran the fake accounts, or the friend admitting their losses, worked far better than a general warning or a statistic.</li>
+<li><strong>Manipulation works best on the undecided.</strong> In the fake-account study, only unsure parents moved. This may be why studies of real troll campaigns find small <em>average</em> effects.</li>
+<li><strong>A loud trick can expose a quiet one.</strong> Adding guilt buttons to a hard-to-cancel subscription made people see the whole thing as manipulation, and almost all cancelled. Stacking only works while it goes unnoticed.</li>
+<li><strong>Showing who shaped a message cancels it; showing what was hidden turns it against the sender.</strong> The "ministry approved this" notice cancelled a hero film's small boost to trust, and naming a cut civilian-death scene pushed trust below where it started. This is the film version of the foreign-government label in Section 7.4.</li>
+<li><strong>Spotting manipulation isn't the same as resisting it.</strong> AI people who called a film propaganda were still moved by it, just as people who called an ad a lie still followed the neighbour's story. In the second film test, people even rated the film blaming their own party as more propaganda, and still moved towards it.</li>
+<li><strong>Specific corrections beat general labels.</strong> "This is fiction" and "inspired by real events" barely changed what AI people believed. "This particular scene was invented" did. It matches point 4 (concrete, personal numbers beat labels) and the real film-memory study by Butler et al. (2009).</li>
+</ol>
+<hr />
+<h1>Part 3: What it means</h1>
+<h2>12. Discussion</h2>
+<h3>12.1 The main points</h3>
+<ol>
+<li><strong>Old tactics, new tools.</strong> Every trick in the simulation was described by Le Bon, Bernays, Lippmann or Machiavelli long before experiments measured it. What's new is scale, speed and the ability to test and stack tricks automatically.</li>
+<li><strong>Stacking is the danger, while nobody notices.</strong> Each trick alone looks small (6–21 points). Combined, they move most people. A single regulator banning a single trick may miss the stack. But the AI-people results add a condition: when one trick in the stack is loud, people may see the whole stack as manipulation (Section 9.3).</li>
+<li><strong>Whoever sets the default sets the outcome.</strong> In the simulation and the business cases, owning the default (the pre-ticked box, the pre-installed app, the "normal" belief) is the strongest move.</li>
+<li><strong>Being smart isn't enough; time is.</strong> Careful thinkers resist only when they are given time. Urgency is the trick that disarms them. The best simple defence is to slow down.</li>
+<li><strong>Confirmation bias cuts both ways.</strong> It blocks extreme influencers and locks in division, but moderate-sounding messages slip through.</li>
+<li><strong>People trust people, not ads.</strong> In every everyday-choice topic, a neighbour's or cousin's story beat advertising, even among AI people who called the ad a lie (Section 11). Bernays understood this in 1928.</li>
+<li><strong>The messenger is the trick.</strong> The same fear works from a doctor and fails from an ad. Authority channels (doctors, counsellors, agents, relatives) deserve more regulation than ads do.</li>
+<li><strong>Information helps the comfortable more than the desperate.</strong> Disclosure undid most tricks, but not for people in a money crisis or under family shame.</li>
+<li><strong>In politics, the label can stand in for the argument.</strong> Supporters judged the same policy by who proposed it, and mostly by whom they were against. Section 3.2 still holds: this doesn't mean people switch sides easily. It means their side tells them what to think about a new issue.</li>
+<li><strong>Exposing a campaign can turn it against the sender.</strong> When parents learned that a foreign government had run the fake accounts, more of them vaccinated than if they had never seen the fakes. Clear, certain labels may be one of the strongest tools platforms have, though real labels are rarely this clear.</li>
+<li><strong>FOMO is about being left behind.</strong> Friends' gains, not influencers, pulled in careful people, especially those who felt behind. Real investors hear about neighbours' wins and almost never their losses (Kaustia &amp; Knüpfer 2012).</li>
+<li><strong>Films should say who shaped them.</strong> Viewers never see the deal between a film and a defence ministry. When AI people were told, the propaganda part of the film lost its effect while the story kept its appeal. India already treats some films as campaigning (the 2019 Modi biopic) and made one add a fiction notice (<em>The Kerala Story</em>). A simple "made with the help of the Ministry of Defence, which approved the script" credit would cost nothing and was the one fix here that worked. For films that mix real events with invented scenes, the second test points the same way: <strong>a specific note saying which part is invented</strong> worked, while a general "fiction" notice did not.</li>
+</ol>
+<h3>12.2 What this means for real life</h3>
+<ul>
+<li><strong>For individuals:</strong> when you see "only 2 left", a countdown, a pre-ticked box <em>and</em> "10,000 people bought this" together, that's a stack. Slow down. When a decision is about someone you love, be extra careful: that is when both AI people and real families were easiest to push.</li>
+<li><strong>For regulators:</strong> look at combinations and defaults, not just single claims. India's Uniform Code for Pharmaceutical Marketing Practices (UCPMP), issued in March 2024, bans gifts, travel, hospitality and cash to doctors and their families. It targets exactly the authority channel, though critics say enforcement is weak. The AI-people results support rules that make disclosure <strong>concrete and personal</strong>: the CCPA's 2024 coaching rules (honest results in the same font as the claims), stent prices printed on hospital bills, and requirements to tell customers when a price is personalised. "Others pay $279" moved people far more than any general warning.</li>
+<li><strong>For schools:</strong> teaching the tricks (prebunking) helps a little. Teaching people to <em>pause</em> may help more. <strong>My view:</strong> schools should also teach that not every problem in the news is yours to carry. Constant negative news keeps people anxious and guilty, which makes them easier to steer. Learning to fix what is close first (your work, your family, your city) before the far-off fight is a kind of pause too.</li>
+</ul>
+<h3>12.3 Reconciling with "persuasion is weak"</h3>
+<p>The rule-based simulation's big effects come from choices where people start at 50/50 and don't care much. The real experiments in Section 3 support the claim that this is where manipulation is strongest: sign-up forms, organ-donor forms and product pages, as opposed to elections, where people care and hear competing messages. (The rule-based model itself can't show this; see Section 4.6.) The AI-people experiments add a second exception: <strong>high-stakes choices can be steered too, if the push comes through a trusted person or meets someone desperate.</strong> A ₹30 lakh mortgage and a heart procedure are not low-stakes choices. The paper's claim is therefore limited: <strong>manipulation is strongest in low-stakes, fast, one-sided choices</strong>, and many daily choices are exactly like that.</p>
+<hr />
+<h2>13. Limits and ethics</h2>
+<ol>
+<li><strong>The simulation is a toy model.</strong> Its strengths are assumptions tuned to experiments. It shows how mechanisms can combine; it doesn't prove what real people do.</li>
+<li><strong>Many benchmarks were checked only through abstracts or summaries</strong> not the full papers.</li>
+<li><strong>The decoy effect is fragile</strong> in replications.</li>
+<li><strong>The model treats pushes toward A and B the same way.</strong> Real people correct fake negativity more than fake positivity (Muchnik et al. 2013).</li>
+<li><strong>The default rule probably overstates effects on people with strong preferences</strong> (Section 4.6).</li>
+<li><strong>The case collection isn't a random sample.</strong> It comes from two channels, found by keyword search, and only part of each was read (44/70 and 111/182). It illustrates techniques; it can't measure how common they are.</li>
+<li><strong>The confirmation-bias result depends on how extreme the influencers are</strong> (Section 4.4).</li>
+<li><strong>AI people are not people.</strong><ul>
+<li>They matched humans in direction but not reliably in size (Section 5.2).</li>
+<li>"Very careful" AI people are unrealistically rational.</li>
+<li>Their reasons sometimes include invented details ("my coworker's sister went there").</li>
+<li>They may carry stereotypes (the husband/wife gap in Section 8.1).</li>
+<li>Only one AI model (Claude Haiku) was used, with 14–20 people per situation in the first three topics and 24–48 in the last five.</li>
+<li>AI people read every line, while real people skim, so quiet tricks such as pre-ticked boxes and small fees are probably weaker here than in real life (Section 9.3).</li>
+<li>In the politics topic, party loyalty was written into each AI person, so the label effect is partly built in (Section 7.3). In the same way, trust in vaccines (Section 7.4) and attitude to risk (Section 9.2) were written in, which is why some groups barely moved.</li>
+<li>AI people are probably more careful with money than real young traders (Section 9.2).</li>
+<li>In the movies topic, every AI person called every film propaganda, which real viewers would not; and they read short summaries, not full films (Section 7.5).</li>
+<li>In the second film test, AI people did not defend their own party. Real partisans usually do, so AI people probably <strong>underestimate</strong> partisan defence (Section 7.5).</li>
+<li>Several pilots had to be redesigned after hitting a floor (all changes recorded before re-running).</li>
+<li>The key results should be checked with real people, with consent and an ethics check.</li>
+</ul>
+</li>
+<li><strong>Some scenario numbers are invented but realistic</strong> (e.g. the hospital report card in Section 8.1); the research they are based on is documented in the project's research notes.</li>
+<li><strong>Source cautions:</strong> <em>Predictive History</em> contains conspiracy and antisemitic content. It is used only as a case study of persuasion, with warnings. Podcast guests make claims that were not all verified; the reports mark which were.</li>
+<li><strong>Copyright:</strong> Bernays and Lippmann may still be under copyright in India. They are quoted only briefly, for study and criticism.</li>
+<li><strong>Not every famous study holds up.</strong><ul>
+<li>Psychology has had a "replication crisis": when other scientists repeated well-known experiments, many showed smaller effects or none at all. A large project found that only about a third to two-fifths of 100 psychology studies replicated (Open Science Collaboration 2015).</li>
+<li>A few famous researchers in behavioural science, the field this paper relies on, were even found to have fabricated data. Papers by Diederik Stapel and Dan Ariely were retracted, and Francesca Gino's work was investigated by Harvard.</li>
+<li><strong>What this paper did about it:</strong><ul>
+<li>It leans on effects that <strong>have</strong> been repeated many times (defaults, framing, repetition, social proof).</li>
+<li>It flags fragile ones (the decoy effect, prebunking, hotel towels).</li>
+<li>It wrote down its own predictions before running the AI-people experiments, so the results couldn't be bent to fit the story. Many of those predictions turned out wrong (62 of 118 fully right across the eight topics, including the second film test), and they are reported as wrong.</li>
+</ul>
+</li>
+</ul>
+</li>
+</ol>
+<hr />
+<h2>14. Conclusion</h2>
+<p><em>[Conclusion to be added.]</em></p>
+<hr />
+<h2>References</h2>
+<ul>
+<li>Adena, M., et al. (2015). Radio and the rise of the Nazis in prewar Germany. <em>Quarterly Journal of Economics</em>, 130(4).</li>
+<li>Aguirre, E., Mahr, D., Grewal, D., de Ruyter, K., &amp; Wetzels, M. (2015). Unraveling the personalization paradox: The effect of information collection and trust-building strategies on online advertisement effectiveness. <em>Journal of Retailing</em>, 91(1), 34–49.</li>
+<li>Aher, G., Arriaga, R. I., &amp; Kalai, A. T. (2023). Using large language models to simulate multiple humans and replicate human subject studies. <em>ICML</em>.</li>
+<li>Alford, M., &amp; Secker, T. (2017, 26 July). Washington DC's role behind the scenes in Hollywood goes deeper than you think. <em>The Conversation</em>.</li>
+<li>Asch, S. E. (1951). Effects of group pressure upon the modification and distortion of judgments.</li>
+<li>Barber, M., &amp; Pope, J. C. (2019). Does party trump ideology? Disentangling party and ideology in America. <em>American Political Science Review</em>, 113(1), 38–54.</li>
+<li>Bail, C. A., et al. (2020). Assessing the Russian Internet Research Agency's impact on the political attitudes and behaviors of American Twitter users in late 2017. <em>PNAS</em>, 117(1), 243–250.</li>
+<li>Betzer, et al. (2025). State media tagging does not affect perceived tweet accuracy: Evidence from a U.S. Twitter experiment in 2022. <em>Harvard Kennedy School Misinformation Review</em>.</li>
+<li>Bernays, E. (1928). <em>Propaganda</em>. Horace Liveright.</li>
+<li>Blake, T., Moshary, S., Sweeney, K., &amp; Tadelis, S. (2021). Price salience and product choice. <em>Marketing Science</em>, 40(4), 619–636.</li>
+<li>Bond, R., &amp; Smith, P. B. (1996). Culture and conformity: A meta-analysis of studies using Asch's line judgment task. <em>Psychological Bulletin</em>, 119(1).</li>
+<li>Brader, T., &amp; Tucker, J. A. (2012). Following the party's lead: Party cues, policy opinion, and the power of partisanship in three multiparty systems. <em>Comparative Politics</em>, 44(4).</li>
+<li>Brady, W. J., Wills, J. A., Jost, J. T., Tucker, J. A., &amp; Van Bavel, J. J. (2017). Emotion shapes the diffusion of moralized content in social networks. <em>PNAS</em>, 114(28), 7313–7318.</li>
+<li>Butler, A. C., Zaromb, F. M., Lyle, K. B., &amp; Roediger, H. L. (2009). Using popular films to enhance classroom learning: The good, the bad, and the interesting. <em>Psychological Science</em>, 20(9), 1161–1168.</li>
+<li>Chetty, R., Deming, D. J., &amp; Friedman, J. N. (2023). Diversifying society's leaders? The determinants and causal effects of admission to highly selective private colleges. NBER Working Paper 31492 (published in <em>Quarterly Journal of Economics</em>, 2026, 141(1), 51–145).</li>
+<li>Central Consumer Protection Authority, India (2023). Guidelines for Prevention and Regulation of Dark Patterns, 2023.</li>
+<li>Cialdini, R. B. (1984/2021). <em>Influence: The Psychology of Persuasion</em>. Harper Business.</li>
+<li>Cohen, G. L. (2003). Party over policy: The dominating impact of group influence on political beliefs. <em>Journal of Personality and Social Psychology</em>, 85(5), 808–822.</li>
+<li>Coppock, A., Hill, S. J., &amp; Vavreck, L. (2020). The small effects of political advertising are small regardless of context, message, sender, or receiver. <em>Science Advances</em>, 6(36).</li>
+<li>Arnold, J. R., Reckendorf, A., &amp; Wintersieck, A. L. (2021). Source alerts can reduce the harms of foreign disinformation. <em>Harvard Kennedy School Misinformation Review</em>.</li>
+<li>Deffuant, G., et al. (2000). Mixing beliefs among interacting agents. <em>Advances in Complex Systems</em>, 3.</li>
+<li>DeJong, C., et al. (2016). Pharmaceutical industry–sponsored meals and physician prescribing patterns for Medicare beneficiaries. <em>JAMA Internal Medicine</em>, 176(8), 1114–1122. (Even a single meal was associated with more prescribing of the promoted brand. An association, not proof of cause.)</li>
+<li>Department of Pharmaceuticals, Government of India (2024). Uniform Code for Pharmaceutical Marketing Practices (UCPMP) 2024.</li>
+<li>Eady, G., Paskhalis, T., Zilinsky, J., Bonneau, R., Nagler, J., &amp; Tucker, J. A. (2023). Exposure to the Russian Internet Research Agency foreign influence campaign on Twitter in the 2016 US election and its relationship to attitudes and voting behavior. <em>Nature Communications</em>, 14, 62.</li>
+<li>Eisend, M., van Reijmersdal, E. A., Boerman, S. C., &amp; Tarrahi, F. (2020). A meta-analysis of the effects of disclosing sponsored content. <em>Journal of Advertising</em>, 49(3), 344–366.</li>
+<li>EU DisinfoLab (2020). <em>Indian Chronicles: deep dive into a 15-year operation targeting the EU and UN to serve Indian interests</em>.</li>
+<li>European Commission (2023, 30 January). Consumer protection: manipulative online practices found on 148 out of 399 online shops screened. Press release IP/23/418.</li>
+<li>Federal Register (2024, 16 July). DoD assistance to non-government, entertainment-oriented media productions (proposed rule 2024-15091).</li>
+<li>Fagerlin, A., Wang, C., &amp; Ubel, P. A. (2005). Reducing the influence of anecdotal reasoning on people's health care decisions: Is a picture worth a thousand statistics? <em>Medical Decision Making</em>, 25(4), 398–405.</li>
+<li>Frederick, S., Lee, L., &amp; Baskin, E. (2014). The limits of attraction. <em>Journal of Marketing Research</em>, 51(4).</li>
+<li>Gupta, A., Howell, S. T., Yannelis, C., &amp; Gupta, A. (2024). Owner incentives and performance in healthcare: Private equity investment in nursing homes. <em>Review of Financial Studies</em>.</li>
+<li>Hackenburg, K., &amp; Margetts, H. (2024). Evaluating the persuasive influence of political microtargeting with large language models. <em>PNAS</em>, 121(24).</li>
+<li>Harris, T. (2017). How a handful of tech companies control billions of minds every day. TED talk.</li>
+<li>Hartung, F., Withers, P., Hagoort, P., &amp; Willems, R. M. (2017). When fiction is just as real as fact: No differences in reading behavior between stories believed to be based on true or fictional events. <em>Frontiers in Psychology</em>, 8, 1618.</li>
+<li>Hasher, L., Goldstein, D., &amp; Toppino, T. (1977). Frequency and the conference of referential validity. <em>J. Verbal Learning and Verbal Behavior</em>, 16.</li>
+<li>Haslam, S. A., &amp; Reicher, S. D. (2012). Contesting the "nature" of conformity: What Milgram and Zimbardo's studies really show. <em>PLoS Biology</em>, 10(11).</li>
+<li>Hassan, A., &amp; Barber, S. J. (2021). The effects of repetition frequency on the illusory truth effect. <em>Cognitive Research</em>, 6:38.</li>
+<li>Hegselmann, R., &amp; Krause, U. (2002). Opinion dynamics and bounded confidence. <em>JASSS</em>, 5(3).</li>
+<li>Hewitt, L., Ashokkumar, A., Ghezae, I., &amp; Willer, R. (2024). Predicting results of social science experiments using large language models. Working paper.</li>
+<li>Hovland, C. I., Lumsdaine, A. A., &amp; Sheffield, F. D. (1949). <em>Experiments on Mass Communication</em>. Princeton University Press.</li>
+<li>Huber, J., Payne, J. W., &amp; Puto, C. (1982). Adding asymmetrically dominated alternatives. <em>J. Consumer Research</em>, 9.</li>
+<li>Jensen, R. (2010). The (perceived) returns to education and the demand for schooling. <em>Quarterly Journal of Economics</em>, 125(2).</li>
+<li>Johnson, E. J., &amp; Goldstein, D. (2003). Do defaults save lives? <em>Science</em>, 302, 1338–1339. (Same experiment also reported in Johnson &amp; Goldstein 2004, <em>Transplantation</em>, 78(12).)</li>
+<li>Federal Trade Commission (2025, 25 September). FTC secures historic $2.5 billion settlement against Amazon (Prime enrolment and cancellation). (via coverage)</li>
+<li>Kalla, J., &amp; Broockman, D. (2018). The minimal persuasive effects of campaign contact in general elections. <em>APSR</em>, 112(1).</li>
+<li>Kannan, S., Bruch, J. D., &amp; Song, Z. (2023). Changes in hospital adverse events and patient outcomes associated with private equity acquisition. <em>JAMA</em>, 330(24), 2365–2375.</li>
+<li>Kaustia, M., &amp; Knüpfer, S. (2012). Peer performance and stock market entry. <em>Journal of Financial Economics</em>, 104(2), 321–338.</li>
+<li>Kearns, E. M., &amp; Young, J. K. (2017). "If torture is wrong, what about 24?" Torture and the Hollywood effect. <em>Crime &amp; Delinquency</em>.</li>
+<li>Kim, E., &amp; Patterson, S. (2024). The American viewer: Political consequences of entertainment media. <em>American Political Science Review</em>.</li>
+<li>King, D. (1997). <em>The Commissar Vanishes: The Falsification of Photographs and Art in Stalin's Russia</em>. Metropolitan Books.</li>
+<li>King, G., Pan, J., &amp; Roberts, M. E. (2017). How the Chinese government fabricates social media posts for strategic distraction. <em>APSR</em>, 111(3).</li>
+<li>La Ferrara, E., Chong, A., &amp; Duryea, S. (2012). Soap operas and fertility: Evidence from Brazil. <em>American Economic Journal: Applied Economics</em>, 4(4), 1–31.</li>
+<li>Le Bon, G. (1895/1896). <em>The Crowd: A Study of the Popular Mind</em>.</li>
+<li>Lewandowsky, S., et al. (2012). Misinformation and its correction. <em>Psychological Science in the Public Interest</em>, 13(3).</li>
+<li>Lippmann, W. (1922). <em>Public Opinion</em>.</li>
+<li>Liu, R., Geng, J., Peterson, J. C., Sucholutsky, I., &amp; Griffiths, T. L. (2024). Large language models assume people are more rational than we really are. arXiv:2406.17055.</li>
+<li>Luguri, J., &amp; Strahilevitz, L. (2021). Shining a light on dark patterns. <em>J. Legal Analysis</em>, 13.</li>
+<li>Machiavelli, N. (1532). <em>The Prince</em>.</li>
+<li>Maron, D. J., et al. (ISCHEMIA Research Group) (2020). Initial invasive or conservative strategy for stable coronary disease. <em>New England Journal of Medicine</em>, 382, 1395–1407.</li>
+<li>Mathur, A., Acar, G., Friedman, M. J., Lucherini, E., Mayer, J., Chetty, M., &amp; Narayanan, A. (2019). Dark patterns at scale: Findings from a crawl of 11K shopping websites. <em>Proceedings of the ACM on Human-Computer Interaction</em>, 3(CSCW).</li>
+<li>Matz, S. C., Kosinski, M., Nave, G., &amp; Stillwell, D. J. (2017). Psychological targeting as an effective approach to digital mass persuasion. <em>PNAS</em>, 114(48), 12714–12719.</li>
+<li>McPherson, M., Smith-Lovin, L., &amp; Cook, J. (2001). Birds of a feather. <em>Annual Review of Sociology</em>, 27.</li>
+<li>Mercier, H. (2017). How gullible are we? <em>Review of General Psychology</em>, 21(2).</li>
+<li>Mijs, J. J. B. (2021). The paradox of inequality: income inequality and belief in meritocracy go hand in hand. <em>Socio-Economic Review</em>, 19(1), 7–35.</li>
+<li>Milgram, S. (1963). Behavioral study of obedience. <em>J. Abnormal and Social Psychology</em>, 67.</li>
+<li>Modirrousta-Galian, A., &amp; Higham, P. A. (2023). Gamified inoculation interventions do not improve discrimination between true and fake news. <em>Journal of Experimental Psychology: General</em>, 152, 2411–2437.</li>
+<li>Muchnik, L., Aral, S., &amp; Taylor, S. J. (2013). Social influence bias. <em>Science</em>, 341.</li>
+<li>Nisbett, R. E., &amp; Wilson, T. D. (1977). Telling more than we can know. <em>Psychological Review</em>, 84(3).</li>
+<li>Open Science Collaboration (2015). Estimating the reproducibility of psychological science. <em>Science</em>, 349(6251).</li>
+<li>Nyhan, B., Porter, E., Reifler, J., &amp; Wood, T. J. (2020). Taking fact-checks literally but not seriously? The effects of journalistic fact-checking on factual beliefs and candidate favorability. <em>Political Behavior</em>, 42(3), 939–960.</li>
+<li>Peisakhin, L., &amp; Rozenas, A. (2018). Electoral effects of biased media: Russian television in Ukraine. <em>AJPS</em>, 62(3).</li>
+<li>Perry, G. (2013). <em>Behind the Shock Machine: The Untold Story of the Notorious Milgram Psychology Experiments</em>. The New Press.</li>
+<li>Przybylski, A. K., Murayama, K., DeHaan, C. R., &amp; Gladwell, V. (2013). Motivational, emotional, and behavioral correlates of fear of missing out. <em>Computers in Human Behavior</em>, 29(4), 1841–1848.</li>
+<li>Plato. <em>Republic</em>, Book VII (trans. Jowett).</li>
+<li>Reicher, S. (1984). The St. Pauls' riot: An explanation of the limits of crowd action in terms of a social identity model. <em>European Journal of Social Psychology</em>, 14.</li>
+<li>Reicher, S., Spears, R., &amp; Postmes, T. (1995). A social identity model of deindividuation phenomena. <em>European Review of Social Psychology</em>, 6.</li>
+<li>Pew Research Center (2025). In many countries, views of the national economy are closely related to partisanship.</li>
+<li>Roozenbeek, J., &amp; van der Linden, S. (2019). Fake news game confers psychological resistance against online misinformation. <em>Palgrave Communications</em>, 5, 65.</li>
+<li>Reuters (2024, 14 June). Pentagon ran secret anti-vax campaign to undermine China during pandemic. Special report. (via coverage)</li>
+<li>Roozenbeek, J., van der Linden, S., Goldberg, B., Rathje, S., &amp; Lewandowsky, S. (2022). Psychological inoculation improves resilience against misinformation on social media. <em>Science Advances</em>, 8(34).</li>
+<li>SEBI (2024, 23 September). Updated SEBI study reveals 93% of individual traders incurred losses in equity F&amp;O between FY22 and FY24. Press release 37/2024.</li>
+<li>Salganik, M. J., Dodds, P. S., &amp; Watts, D. J. (2006). Experimental study of inequality and unpredictability in an artificial cultural market. <em>Science</em>, 311.</li>
+<li>Samuels, D., &amp; Zucco, C. (2014). The power of partisanship in Brazil: Evidence from survey experiments. <em>American Journal of Political Science</em>, 58(1), 212–225.</li>
+<li>Salvi, F., Horta Ribeiro, M., Gallotti, R., &amp; West, R. (2025). On the conversational persuasiveness of GPT-4. <em>Nature Human Behaviour</em>.</li>
+<li>Tannenbaum, M. B., Hepler, J., Zimmerman, R. S., Saul, L., Jacobs, S., Wilson, K., &amp; Albarracín, D. (2015). Appealing to fear: A meta-analysis of fear appeal effectiveness and theories. <em>Psychological Bulletin</em>, 141(6), 1178–1204.</li>
+<li>Slothuus, R., &amp; Bisgaard, M. (2021). How political parties shape public opinion in the real world. <em>American Journal of Political Science</em>, 65(4), 896–911.</li>
+<li>Tappin, B. M., Wittenberg, C., Hewitt, L. B., Berinsky, A. J., &amp; Rand, D. G. (2023). Quantifying the potential persuasive returns to political microtargeting. <em>PNAS</em>, 120(25).</li>
+<li>Tversky, A., &amp; Kahneman, D. (1981). The framing of decisions and the psychology of choice. <em>Science</em>, 211.</li>
+<li>van der Linden, S. Interview on <em>Speaking of Psychology</em> (American Psychological Association podcast).</li>
+<li>Vallone, R. P., Ross, L., &amp; Lepper, M. R. (1985). The hostile media phenomenon: Biased perception and perceptions of media bias in coverage of the Beirut massacre. <em>Journal of Personality and Social Psychology</em>, 49(3), 577–585.</li>
+<li>Walter, N., &amp; Tukachinsky, R. (2020). A meta-analytic examination of the continued influence of misinformation. <em>Communication Research</em>, 47(2).</li>
+<li>Wang, A., Morgenstern, J., &amp; Dickerson, J. P. (2025). Large language models that replace human participants can harmfully misportray and flatten identity groups. arXiv:2402.01908.</li>
+<li>Wang, Y. (2022). <em>The Rise and Fall of Imperial China: The Social Origins of State Development</em>. Princeton University Press.</li>
+<li>Worchel, S., Lee, J., &amp; Adewole, A. (1975). Effects of supply and demand on ratings of object value. <em>JPSP</em>, 32(5).</li>
+<li>Yang, S., &amp; Lynn, M. (2014). More evidence challenging the robustness and usefulness of the attraction effect. <em>J. Marketing Research</em>, 51(4).</li>
+<li>Yao, L. (2024). Working paper: a randomised field experiment with the film <em>Wolf Warrior</em> on a Chinese streaming platform (362 participants).</li>
+<li>Zajonc, R. B. (1968). Attitudinal effects of mere exposure. <em>JPSP</em>, 9(2).</li>
+</ul>
+<p><strong>News, regulator and investigation sources</strong> for the AI-people situations (CBC, DW, NPPA, CCPA, RBI, IRDAI, ASCI, FTC, KFF, Commonwealth Fund, Coffeezilla, Meta and OpenAI threat reports, Graphika, DFRLab, NewsGuard, FINRA Foundation and others) are listed with links in the project's research notes (available on request).
+<strong>Podcast and video sources:</strong> timestamped links are listed in the project's case reports (available on request).</p></body></html>
