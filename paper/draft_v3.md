@@ -380,7 +380,9 @@ So before using AI people on new topics, I tested them on three classic experime
 - **The doctor as the channel.** A pharma guest on WTF says a large share of a drug's price pays for medical representatives who visit doctors. Because patients can't be targeted directly, the doctor becomes the channel. This is Bernays's "get the doctors to say it" in its modern form. Studies link industry payments to doctors with more prescribing of the paying company's drugs (DeJong et al. 2016 ✔: even one industry-paid meal was associated with more prescribing of the promoted brand in US Medicare data; an association, not proof of cause). In India, the tax department alleged in 2022 that the makers of Dolo-650 gave doctors freebies worth about ₹1,000 crore; the Supreme Court called it a "serious issue" (an allegation, not a finding). The AI-people experiment in Section 8.1 measures this channel directly: the same fear message worked when a doctor said it and failed when an ad said it.
 - **The self-experimenter.** Bryan Johnson, who reportedly takes about 100 pills a day and points people to his website, seems credible because he tests everything on himself. A doctor on the same panel says parts of the regimen have "no proof". This makes a good case of authority from personal commitment rather than expertise.
 
-**[TO WRITE]** Who did *you* find more convincing, Johnson or the doctor? Why?
+*Who did I find more convincing, Johnson or the doctor?*
+
+**My view:** Who is more convincing: Bryan Johnson, a man who wants to outlive us all, or a PhD-holding, med-school-graduate doctor? Bryan, of course. People aren't convinced by how educated you are; they're convinced by who you are and how you talk to them. But if you ask me whose advice I'd take on which medicine to take, it's the doctor, of course. So being convincing and being the right person to trust are two different things.
 
 ### 6.3 Appearance and image management
 - A serving UAE minister tells a large audience that manipulators "don't survive for long", then says no member of Dubai's ruling family has ever "put on an act". Whatever the truth, a government minister vouching for his own rulers' sincerity is image management in Machiavelli's sense, and outsiders can't check it.
@@ -1040,7 +1042,7 @@ The rule-based simulation's big effects come from choices where people start at 
 ---
 
 ## Your to-do list for this draft
-1. **Fill in every [TO WRITE].** The opinion questions now have "My view" drafts (24 Nov): rewrite them in your own words. The personal-experience ones (Johnson vs the doctor, India's exam system, the then-vs-now surprise, the conclusion) are still blank.
+1. **Fill in every [TO WRITE].** The opinion questions now have "My view" drafts (24 Nov): rewrite them in your own words. The personal-experience ones (India's exam system, the then-vs-now surprise, the conclusion) are still blank.
 2. **Edit the "How this paper was made" note** at the top so every sentence is true.
 3. **Check the [CHECK] items**, especially Maron 2020 (ISCHEMIA), Open Science Collaboration 2015, and the Milgram/Asch replication papers.
 4. **Rewrite Sections 1, 12 and 14 in your own words.**
