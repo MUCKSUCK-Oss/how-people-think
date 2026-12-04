@@ -76,6 +76,15 @@ assert "[TO WRITE]" not in text, re.findall(r".{60}\[TO WRITE\].{60}", text)
 leftover = re.findall(r"`[^`]*/[^`]*`", text)
 assert not leftover, leftover
 
+# 4b. No emoji ticks or warning signs in the clean copy: plain words instead.
+text = re.sub(r"\| ✅ \|", "| Yes |", text)
+text = re.sub(r"\| ✅ \|", "| Yes |", text)  # second pass for adjacent cells
+text = text.replace("| ❌ much smaller |", "| No, much smaller |").replace("| 🟡 similar |", "| Partly, similar |")
+text = re.sub(r"\| ✅ ", "| Yes: ", text)
+text = re.sub(r"⚠\uFE0F?\s*", "", text)
+bad = re.findall(r"[✔✓✅❌✗🟡⚠]", text)
+assert not bad, bad
+
 (ROOT / "final").mkdir(exist_ok=True)
 (ROOT / "final" / "paper.md").write_text(text)
 

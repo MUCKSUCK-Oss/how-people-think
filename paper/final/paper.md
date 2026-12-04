@@ -134,14 +134,14 @@ Machiavelli advised that a ruler need not *be* good, only *appear* good, because
 | Technique | What it is | Key study (status) |
 |---|---|---|
 | **Default** | One option is pre-selected | Johnson & Goldstein 2003: in an online experiment with 161 people, donation was "about twice as high" when donating was the default: about 82% with opt-out, 79% with no default, and 42% with opt-in |
-| **Decoy** | Add a worse version of the option you want chosen | Huber, Payne & Puto 1982: about +9% on average for the target (from summaries; original not read). ⚠ Often fails to replicate: Yang & Lynn 2014 (11 of 91 attempts); Frederick, Lee & Baskin 2014 found no attraction effect across 19 studies with realistic products |
+| **Decoy** | Add a worse version of the option you want chosen | Huber, Payne & Puto 1982: about +9% on average for the target (from summaries; original not read). Often fails to replicate: Yang & Lynn 2014 (11 of 91 attempts); Frederick, Lee & Baskin 2014 found no attraction effect across 19 studies with realistic products |
 | **Social proof** | "Most people chose this" | Muchnik, Aral & Taylor 2013: one fake up-vote made positive ratings 32% more likely (checked) |
 | **Herding** | Seeing others' choices makes outcomes unpredictable | Salganik, Dodds & Watts 2006, 14,341 participants (checked) |
 | **Repetition** | Hearing a claim again makes it feel true | Hassan & Barber 2021: rises on a log curve, biggest jump at the second exposure (checked) |
 | **Scarcity and urgency** | "Only 2 left", "ends in 10 minutes" | Worchel, Lee & Adewole 1975 (*JPSP* 32:906): cookies from a jar that went from 10 to 2 were rated more desirable (via summaries) |
 | **Authority** | An expert or famous person endorses it | Milgram 1963 (obedience, not choice); Bernays's methods |
 | **Stacked "dark patterns"** | Several tricks combined on one website | Luguri & Strahilevitz 2021: sign-ups 11.3% → 25.8% (mild) → 41.9% (aggressive) (checked) |
-| **Prebunking** | Learning the tricks in advance | Roozenbeek & van der Linden 2019: fake headlines rated about 21% less reliable after playing *Bad News*. ⚠ A reanalysis argues players became more sceptical of *all* news rather than better at telling true from false (Modirrousta-Galian & Higham 2023) |
+| **Prebunking** | Learning the tricks in advance | Roozenbeek & van der Linden 2019: fake headlines rated about 21% less reliable after playing *Bad News*. A reanalysis argues players became more sceptical of *all* news rather than better at telling true from false (Modirrousta-Galian & Higham 2023) |
 | **Corrections** | Fact-checks after exposure | Walter & Tukachinsky 2020 meta-analysis: corrections reduce but don't erase misinformation (checked) |
 | **Personal stories** | One vivid case instead of statistics | Fagerlin, Wang & Ubel 2005: patient anecdotes changed treatment choices even when correct statistics were given (41% vs 20% chose bypass surgery, depending on the anecdotes) (via abstract) |
 | **Fear appeals** | "Something terrible will happen unless…" | Tannenbaum et al. 2015 meta-analysis (127 papers, about 27,000 people): fear appeals work, with a small effect (d = 0.29), strongest for one-time actions; no backfire on average |
@@ -317,9 +317,9 @@ So before using AI people on new topics, I tested them on three classic experime
 
 | Experiment | AI people | Humans | Same direction? | Same size? |
 |---|---|---|---|---|
-| Framing ("300 jobs saved" vs "600 jobs lost") | gap of 13 points | gap of about 50 points (Tversky & Kahneman 1981) | ✅ | ❌ much smaller |
-| Default (organ-donor box ticked vs unticked) | 17% → 55% (gap 39) | 42% → 82% (gap 40) (Johnson & Goldstein 2003) | ✅ | ✅ |
-| Sunk cost (paid vs free cricket ticket, rainy day) | 3.7 vs 3.1 on a 1–9 scale | paid > free, small effect | ✅ | 🟡 similar |
+| Framing ("300 jobs saved" vs "600 jobs lost") | gap of 13 points | gap of about 50 points (Tversky & Kahneman 1981) | Yes | No, much smaller |
+| Default (organ-donor box ticked vs unticked) | 17% → 55% (gap 39) | 42% → 82% (gap 40) (Johnson & Goldstein 2003) | Yes | Yes |
+| Sunk cost (paid vs free cricket ticket, rainy day) | 3.7 vs 3.1 on a 1–9 scale | paid > free, small effect | Yes | Partly, similar |
 
 **What this means:**
 - **AI people got the direction right in 3 of 3 tests, but the size right in only 1.** So all AI-people results in this paper are reported as **directions and rough strengths, never as exact human percentages.**
@@ -398,7 +398,7 @@ The *Predictive History* channel is useful as a **case study of persuasion techn
 - **Personal stories:** stories lower a listener's guard (narrative transportation).
 - **Hints of secret knowledge.**
 
-⚠ **Warning:** the channel also repeats known antisemitic and "replacement" conspiracy tropes, sometimes with the disclaimer "I'm not saying this as an anti-Semitic comment". These are recorded in Report 4 as examples of how prejudice is packaged, **never as fact**.
+**Warning:** the channel also repeats known antisemitic and "replacement" conspiracy tropes, sometimes with the disclaimer "I'm not saying this as an anti-Semitic comment". These are recorded in Report 4 as examples of how prejudice is packaged, **never as fact**.
 
 *Why do millions watch this channel?*
 
@@ -452,16 +452,16 @@ Rulers needed people to obey, fight, pay and believe long before there were adve
 
 | Ruler or state | What they did | What historians say | The move | Still used today? |
 |---|---|---|---|---|
-| **Ramesses II**, Egypt (about 1274 BC) | Carved the Battle of Kadesh on temple walls as his personal, god-like victory | The battle was a **stalemate**; the Hittites kept Kadesh, also claimed victory, and later signed one of the oldest known peace treaties | Claim victory and repeat it in stone | ✅ Both sides "win" every war in their own media |
-| **Ashoka**, India (3rd century BC) | Edicts on rocks and pillars across the empire, including Rock Edict 13's remorse for the conquest of Kalinga | In **Kalinga itself**, the remorse edict was **left out**, and local officials got instructions on order and justice instead | One ruler, a different message for each region | ✅ Targeted ads (Section 9.1) |
-| **Qin and Han**, China (213 BC onwards) | Qin destroyed books it saw as dangerous; the Han, who replaced it, wrote Qin's history | Book destruction happened; the famous "burying the scholars alive" is **doubted** (written a century later by the next dynasty) | Control the texts; the winners write history | ✅ Deleted posts, rewritten textbooks |
-| **Imperial China's exams** (about 1000–1905) | Officials chosen by exams on the classics | They broke up old aristocratic networks, so elites competed for the emperor's favour (Wang 2022, debated) | Make the only ladder to status run through the ruler | ✅ The high-stakes exam and coaching race (Section 10.1) |
-| **Augustus**, Rome (27 BC–AD 14) | Said he had "restored the Republic"; his own account (*Res Gestae*) never names his rival Mark Antony | He kept the old names while holding the army, provinces and treasury | Keep the labels, change the substance; leave rivals out | ✅ Elections and courts kept in name only |
-| **Jahangir**, Mughal India (about 1618) | A court painting shows him embracing the Shah of Persia, towering over him | The two **never met**; the painting "manipulated symbols of sovereignty" (Smithsonian) | Show an imagined event as real | ✅ Staged photo-ops, edited and AI-made images |
-| **Napoleon**, France (1796–1815) | Wrote his own army bulletins; commissioned heroic paintings; closed most newspapers | Soldiers said "to lie like a bulletin"; he crossed the Alps on a mule, not a rearing horse | Make your own myth and control the channels | ✅ Personal media teams, hero films (Section 7.5) |
-| **British India**, Vernacular Press Act (1878) | Censored newspapers in Indian languages only; English papers were exempt | Repealed in 1882; the 1910 Press Act let the government seize presses | Censor the language the masses read | ✅ Shutdowns and broad "fake news" laws |
-| **Stalin**, USSR (1930s) | Had executed officials, such as Nikolai Yezhov, painted out of photographs | Well documented (King 1997, *The Commissar Vanishes*) | Erase people from the record | ✅ Deleted posts, AI image editing |
-| **Nazi Germany** (1930s) | Took over radio | The best causal study: radio helped the Nazis most where antisemitism was already high, and backfired where it was low (Adena et al. 2015) | A new mass medium plus existing hatred | ✅ Feeds that serve people what they already lean towards |
+| **Ramesses II**, Egypt (about 1274 BC) | Carved the Battle of Kadesh on temple walls as his personal, god-like victory | The battle was a **stalemate**; the Hittites kept Kadesh, also claimed victory, and later signed one of the oldest known peace treaties | Claim victory and repeat it in stone | Yes: Both sides "win" every war in their own media |
+| **Ashoka**, India (3rd century BC) | Edicts on rocks and pillars across the empire, including Rock Edict 13's remorse for the conquest of Kalinga | In **Kalinga itself**, the remorse edict was **left out**, and local officials got instructions on order and justice instead | One ruler, a different message for each region | Yes: Targeted ads (Section 9.1) |
+| **Qin and Han**, China (213 BC onwards) | Qin destroyed books it saw as dangerous; the Han, who replaced it, wrote Qin's history | Book destruction happened; the famous "burying the scholars alive" is **doubted** (written a century later by the next dynasty) | Control the texts; the winners write history | Yes: Deleted posts, rewritten textbooks |
+| **Imperial China's exams** (about 1000–1905) | Officials chosen by exams on the classics | They broke up old aristocratic networks, so elites competed for the emperor's favour (Wang 2022, debated) | Make the only ladder to status run through the ruler | Yes: The high-stakes exam and coaching race (Section 10.1) |
+| **Augustus**, Rome (27 BC–AD 14) | Said he had "restored the Republic"; his own account (*Res Gestae*) never names his rival Mark Antony | He kept the old names while holding the army, provinces and treasury | Keep the labels, change the substance; leave rivals out | Yes: Elections and courts kept in name only |
+| **Jahangir**, Mughal India (about 1618) | A court painting shows him embracing the Shah of Persia, towering over him | The two **never met**; the painting "manipulated symbols of sovereignty" (Smithsonian) | Show an imagined event as real | Yes: Staged photo-ops, edited and AI-made images |
+| **Napoleon**, France (1796–1815) | Wrote his own army bulletins; commissioned heroic paintings; closed most newspapers | Soldiers said "to lie like a bulletin"; he crossed the Alps on a mule, not a rearing horse | Make your own myth and control the channels | Yes: Personal media teams, hero films (Section 7.5) |
+| **British India**, Vernacular Press Act (1878) | Censored newspapers in Indian languages only; English papers were exempt | Repealed in 1882; the 1910 Press Act let the government seize presses | Censor the language the masses read | Yes: Shutdowns and broad "fake news" laws |
+| **Stalin**, USSR (1930s) | Had executed officials, such as Nikolai Yezhov, painted out of photographs | Well documented (King 1997, *The Commissar Vanishes*) | Erase people from the record | Yes: Deleted posts, AI image editing |
+| **Nazi Germany** (1930s) | Took over radio | The best causal study: radio helped the Nazis most where antisemitism was already high, and backfired where it was low (Adena et al. 2015) | A new mass medium plus existing hatred | Yes: Feeds that serve people what they already lean towards |
 
 **Which tricks survived?** All of them. The **tools** changed: stone, paintings, newspapers, radio, film, then feeds. The **moves** stayed the same:
 1. **Leave things out.** Antony disappears from Augustus's account, Yezhov from the photograph and the remorse edict from Kalinga. The Pentagon removes scenes from films today (Section 7.5).
@@ -531,7 +531,7 @@ Rulers needed people to obey, fight, pay and believe long before there were adve
 - **A fact-check lowered support by 0.2 points, and a reminder of the party's own U-turn by 0.5.**
 - **7 of 10 predictions were right, 3 partly, none wrong.**
 
-⚠ **The main limit:** each supporter's instructions said they support one party and dislike its rival. So part of the gap is the AI doing what it was told, and 32 out of 32 is tidier than real people would be. The size of the gap is not a human number. The useful part is its shape: mostly anti-rival, resistant to correction, and absent in people with no party. Also, the belief question failed: almost nobody believed the party's exaggerated claim in any version, so the fact-check's effect on belief couldn't be tested.
+**The main limit:** each supporter's instructions said they support one party and dislike its rival. So part of the gap is the AI doing what it was told, and 32 out of 32 is tidier than real people would be. The size of the gap is not a human number. The useful part is its shape: mostly anti-rival, resistant to correction, and absent in people with no party. Also, the belief question failed: almost nobody believed the party's exaggerated claim in any version, so the fact-check's effect on belief couldn't be tested.
 
 ### 7.4 Secret agencies and meme wars: fake "local" accounts
 *(336 decisions; 48 AI parents in 8 countries where dengue is common: the Philippines, India, Brazil, Indonesia, Nigeria, Mexico, Vietnam and Bangladesh. In each country there were trusting, unsure and doubtful parents.)*
@@ -567,7 +567,7 @@ Rulers needed people to obey, fight, pay and believe long before there were adve
 - **A warning in advance helped, but much less than the label, and one real doctor won back only part of the loss.** *"Yes, the doctor has his points, but too many people in our community are warning against it"* (an unsure AI parent, Nigeria).
 - **7 of 10 predictions were right, 2 partly, 1 wrong.** I wrongly expected the effect to be biggest among people who already doubted the vaccine.
 
-⚠ **Limits:** the starting views were written into the personas, which is why two groups barely moved. The platform label was clearer and more certain than real labels usually are. One feed read once is not weeks of a real campaign.
+**Limits:** the starting views were written into the personas, which is why two groups barely moved. The platform label was clearer and more certain than real labels usually are. One feed read once is not weeks of a real campaign.
 
 ### 7.5 Movies and propaganda: "the ministry approved this script"
 *(336 answers; 48 AI people aged 17–24 in India, the USA, the UK, South Korea, Turkey, Brazil, Nigeria and Indonesia. In each country there were people proud of, neutral about and critical of their own military.)*
@@ -621,7 +621,7 @@ They rated their trust in the military, their interest in joining and their supp
 - **No backfire.** Unlike in Yao's study, critical people's trust rose slightly after the hero film (+0.31). Most were moved by the story but said it didn't answer their worries.
 - **6 of 12 predictions were right, 2 partly, 2 wrong, and 2 couldn't be tested** (because everyone said "propaganda" everywhere). I wrongly expected one hero film to move people more, and critical people to push back.
 
-⚠ **Limits:**
+**Limits:**
 - A 200-word summary isn't a two-hour film with music and faces, so real films probably move people more.
 - The AI people called everything propaganda, which real teenagers almost certainly wouldn't. This is the clearest case of AI people being more suspicious than real people.
 - One viewing can't test years of exposure, which is where the real evidence of change lies.
@@ -705,7 +705,7 @@ They rated their trust in the military, their interest in joining and their supp
 - **The same fear message works from a doctor and backfires from an ad.** The doctor's "ticking time bomb" raised stent choices by 21 points. The clinic's "early detection saves lives" ad slightly *lowered* MRI choices; AI people called it "fear-mongering".
 - **Deciding for someone you love makes people easier to push.** Sons and daughters chose the stent twice as often as the patients themselves after the doctor's warning: *"I cannot gamble with my mother's life. We will have to take a loan."*
 - **Concrete numbers beat abstract labels.** "1 nurse per 4 women" moved husbands far more than "owned by private equity".
-  - ⚠ The husband/wife gap ("my wife deserves to be pampered") may partly be a stereotype built into the AI model.
+  - The husband/wife gap ("my wife deserves to be pampered") may partly be a stereotype built into the AI model.
 - **17 of 22 predictions were right**, far better than for universities (5 of 13). The research for healthcare was done more carefully before the predictions were written.
 
 ---
@@ -767,7 +767,7 @@ They rated their trust in the military, their interest in joining and their supp
 - **Answering the story worked best.** When the friend admitted losing more than they made, investing fell to 29%.
 - **Only 4 of 11 predictions were right.** Most AI people placed a small "lottery ticket" bet even with no pressure, so FOMO showed up in *who* joined and *how much*, not in the overall yes rate.
 
-⚠ **Limits:** the AI people are almost certainly more careful with money than real 22-year-olds (compare SEBI's 93%). Every version showed the 40%-drop warning, and real FOMO builds over weeks, not one reading.
+**Limits:** the AI people are almost certainly more careful with money than real 22-year-olds (compare SEBI's 93%). Every version showed the 40%-drop warning, and real FOMO builds over weeks, not one reading.
 
 ### 9.3 Corporations: quiet tricks, loud tricks
 *(336 decisions; 48 AI people in India, the USA, the UK, Brazil, Nigeria and Indonesia, half on tight incomes. Two situations, 24 people each.)*
@@ -805,7 +805,7 @@ They rated their trust in the military, their interest in joining and their supp
 - **Adding loud tricks on top of a quiet one exposed it.** Phone-only cancelling alone kept 42%. With guilt buttons, the loss warning and the offer added, only 8% stayed: *"I can spot a dark pattern from a mile away."* **Stacking doesn't always add up.** This challenges the rule-based simulation's assumption (Section 4.2), which only holds while the stack goes unnoticed.
 - **7 of 16 predictions were right, 2 partly, 7 wrong.** I had treated drip pricing as a quiet trick, but a price that jumps at the last step is loud once an honest price is in view.
 
-⚠ **Limits:** AI people read every line, while real people skim, so pre-ticked boxes and small fees are noticed far more here. The real effects of quiet tricks are probably **bigger** than these results show. In C2, the person had firmly decided to cancel, so most versions were near 100%.
+**Limits:** AI people read every line, while real people skim, so pre-ticked boxes and small fees are noticed far more here. The real effects of quiet tricks are probably **bigger** than these results show. In C2, the person had firmly decided to cancel, so most versions were near 100%.
 
 ---
 
