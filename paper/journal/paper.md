@@ -34,16 +34,16 @@ Many of the techniques examined in this article were described long before they 
 
 | Observation | Source | Later experimental evidence |
 |---|---|---|
-| A claim stated boldly and repeated without proof comes to be believed | Le Bon (1895) | Repeated statements are judged truer (Hasher et al., 1977; Hassan & Barber, 2021) |
-| Ideas and behaviour spread by imitation | Le Bon (1895) | Conformity and social proof (Asch, 1951; Salganik et al., 2006) |
-| Prestige suspends critical judgement | Le Bon (1895) | Obedience to authority (Milgram, 1963) |
+| A claim stated boldly and repeated without proof comes to be believed | Le Bon (1895/1896) | Repeated statements are judged truer (Hasher et al., 1977; Hassan & Barber, 2021) |
+| Ideas and behaviour spread by imitation | Le Bon (1895/1896) | Conformity and social proof (Asch, 1951; Salganik et al., 2006) |
+| Prestige suspends critical judgement | Le Bon (1895/1896) | Obedience to authority (Milgram, 1963) |
 | Trusted experts sell better than advertisements; the buyer should feel the idea is their own | Bernays (1928) | Expert endorsement; people often cannot report why they chose (Nisbett & Wilson, 1977) |
 | People act on "pictures in their heads" and define before they see | Lippmann (1922) | Confirmation bias and motivated reasoning |
 | It is enough to appear good, because most judge by appearance | Machiavelli (1532) | Impression management |
 | Prisoners take shadows for reality | Plato (c. 375 BCE) | Framing and selective exposure |
 </div>
 
-Le Bon (1895) argued that leaders plant beliefs in crowds through affirmation, repetition and contagion, and noted that repetition works partly because people forget where they first heard a claim, so that it begins to feel like common knowledge. His theory of crowds is now largely rejected: later work showed that crowd behaviour follows shared norms and social identity rather than collective madness (Reicher, 1984; Reicher et al., 1995), and his writing contains prejudiced views of women, workers and non-Europeans. His description of the tactics, however, has held up well. Bernays (1928), often called the founder of public relations, went further and described the methods openly. Rather than advertise bacon, he had doctors recommend a hearty breakfast; rather than sell pianos, he made music rooms fashionable, so that the piano followed. Above all, he understood that people cannot evaluate every option and that whoever narrows the menu holds power, which is the source of the strength of defaults and decoys.
+Le Bon (1895/1896) argued that leaders plant beliefs in crowds through affirmation, repetition and contagion, and noted that repetition works partly because people forget where they first heard a claim, so that it begins to feel like common knowledge. His theory of crowds is now largely rejected: later work showed that crowd behaviour follows shared norms and social identity rather than collective madness (Reicher, 1984; Reicher et al., 1995), and his writing contains prejudiced views of women, workers and non-Europeans. His description of the tactics, however, has held up well. Bernays (1928), often called the founder of public relations, went further and described the methods openly. Rather than advertise bacon, he had doctors recommend a hearty breakfast; rather than sell pianos, he made music rooms fashionable, so that the piano followed. Above all, he understood that people cannot evaluate every option and that whoever narrows the menu holds power, which is the source of the strength of defaults and decoys.
 
 Bernays also claimed that an "invisible government" of opinion is unavoidable in a large society. I regard this claim as partly correct. In a society of millions nobody can verify everything, so someone always narrows the picture. That does not make the narrowing harmless, since it is usually those with power who decide what is amplified, and this happens in wealthy democracies as much as in authoritarian states. What has changed is that modern media present every distant crisis as the viewer's own responsibility; the resulting guilt becomes a lever in its own right. Some invisible government may be unavoidable, but how much power it has depends partly on what people choose to attend to.
 
@@ -174,11 +174,11 @@ The politics scenario used 48 agents in eight countries (India, the United State
 | Own party, rally style | 5.6 | 3.5 |
 | Own party + fact-check | 5.3 | 3.7 |
 
-A related scenario modelled covert influence campaigns of the kind documented for several governments, including a United States military campaign of fake Filipino accounts attacking a Chinese vaccine (Reuters, 2024). Forty-eight parents in eight countries with endemic dengue scrolled a feed announcing a free, foreign-made dengue vaccine and decided whether to vaccinate their child. Twelve fake "local parent" posts repeating the same lines with hundreds of likes cut vaccination from 62% to 31%, but all of the movement came from undecided parents, whose vaccination fell from 88% to 0%, while trusting and doubtful parents did not move. This may explain why field studies of troll campaigns find small average effects (Bail et al., 2020; Eady et al., 2023): most people have already decided. Labelling the accounts as run by a foreign government reversed the campaign, raising vaccination to 75%, above the baseline, in line with evidence on source labels (Arnold et al., 2021); a general warning beforehand helped much less, and a reply from a real local doctor recovered only part of the loss.
+A related scenario modelled covert influence campaigns of the kind documented for several governments, including a United States military campaign of fake Filipino accounts attacking a Chinese vaccine (Bing & Schectman, 2024). Forty-eight parents in eight countries with endemic dengue scrolled a feed announcing a free, foreign-made dengue vaccine and decided whether to vaccinate their child. Twelve fake "local parent" posts repeating the same lines with hundreds of likes cut vaccination from 62% to 31%, but all of the movement came from undecided parents, whose vaccination fell from 88% to 0%, while trusting and doubtful parents did not move. This may explain why field studies of troll campaigns find small average effects (Bail et al., 2020; Eady et al., 2023): most people have already decided. Labelling the accounts as run by a foreign government reversed the campaign, raising vaccination to 75%, above the baseline, in line with evidence on source labels (Arnold et al., 2021); a general warning beforehand helped much less, and a reply from a real local doctor recovered only part of the loss.
 
 ### Results: Film
 
-Two scenarios concerned film. In the first, 48 agents aged 17–24 in eight countries read scene-by-scene summaries of invented films about their country's army (Table 8). A heroic film raised trust in the military slightly (+0.21), and a notice that the Ministry of Defence had approved the script cancelled this effect while barely reducing enjoyment, much as a sponsorship label does for advertising (Eisend et al., 2020). Naming a scene the ministry had asked to be removed pushed trust below the baseline. A single critical film moved trust about six times as much as a heroic one. All 48 agents called every film propaganda, yet a film showing harsh interrogation succeeding still raised support for it by 0.75 points, consistent with Kearns and Young's (2017) finding for the television series *24*: recognising propaganda did not prevent its effect.
+Two scenarios concerned film. In the first, 48 agents aged 17–24 in eight countries read scene-by-scene summaries of invented films about their country's army (Table 8). A heroic film raised trust in the military slightly (+0.21), and a notice that the Ministry of Defence had approved the script cancelled this effect while barely reducing enjoyment, much as a sponsorship label does for advertising (Eisend et al., 2020). Naming a scene the ministry had asked to be removed pushed trust below the baseline. A single critical film moved trust about six times as much as a heroic one. All 48 agents called every film propaganda, yet a film showing harsh interrogation succeeding still raised support for it by 0.75 points, consistent with Kearns and Young's (2018) finding for the television series *24*: recognising propaganda did not prevent its effect.
 
 <p class="caption"><b>Table 8.</b> Trust in the military and support for harsh interrogation after invented films (1–7)</p>
 
@@ -206,7 +206,7 @@ The case of Bryan Johnson, an entrepreneur who reportedly takes about 100 supple
 
 The *Predictive History* channel is useful as a case study of persuasion rather than as a source of facts. Its presenter advertises successful predictions while remaining silent about failures, sets tests far in the future, connects people and events in chains of loose links, uses personal stories and hints at secret knowledge. The channel also repeats antisemitic and "replacement" conspiracy tropes, recorded here only as examples of how prejudice is packaged. In my view, audiences drawn to such channels want certainty, a world that works like an equation, and a channel that connects the dots sells that certainty while making listeners feel they are among the few who see the truth. My own experience as a viewer followed a clear course. The first videos made me think the presenter knew something; after more, that he really knew his subject. With further viewing I noticed that he repeated the same ideas, that he treated subjects he was personally attached to gently, and that he would make a damaging claim about a group and move on immediately to the next topic, which I came to see as a sign that he was not being honest. I now skip his videos when they appear. The first exposure to a message can feel perfect; repeated exposure becomes boring and, eventually, repellent. Research on repetition describes the first half of this course well; the second half, in which familiarity turns into rejection, deserves more attention.
 
-Institutions can also act as defaults. Ruchir Sharma, a guest on *WTF*, argued that capitalism does not require equal outcomes but does require a feeling of equal opportunity. Across 25 years of survey data, more unequal countries believe more strongly in meritocracy (Mijs, 2021), and children from the richest 1% of American families are more than twice as likely as middle-class children with the same test scores to attend the most selective colleges (Chetty et al., 2023). India's entrance examinations do not, in my experience, constitute a fair race, though not for the reason usually given. The examination paper is the same for everyone; what differs is everything before it, from coaching costing lakhs of rupees to living in a city with good institutes and having parents who understand the system, and after the examination personal contacts often open doors that ranks do not. The system depends on the belief that the race is fair, because nobody runs a race they believe is rigged. Giving up is not the answer either: people who worked hard and found that it did not pay often reject effort altogether, which is its own trap. I would also take an advantage if one were offered, since everyone protects their own family first. What would change my view is evidence that a student from a village without coaching had the same chance of a top rank as one who had spent two years in a coaching centre in Kota.
+Institutions can also act as defaults. Ruchir Sharma, a guest on *WTF*, argued that capitalism does not require equal outcomes but does require a feeling of equal opportunity. Across 25 years of survey data, more unequal countries believe more strongly in meritocracy (Mijs, 2021), and children from the richest 1% of American families are more than twice as likely as middle-class children with the same test scores to attend the most selective colleges (Chetty et al., 2026). India's entrance examinations do not, in my experience, constitute a fair race, though not for the reason usually given. The examination paper is the same for everyone; what differs is everything before it, from coaching costing lakhs of rupees to living in a city with good institutes and having parents who understand the system, and after the examination personal contacts often open doors that ranks do not. The system depends on the belief that the race is fair, because nobody runs a race they believe is rigged. Giving up is not the answer either: people who worked hard and found that it did not pay often reject effort altogether, which is its own trap. I would also take an advantage if one were offered, since everyone protects their own family first. What would change my view is evidence that a student from a village without coaching had the same chance of a top rank as one who had spent two years in a coaching centre in Kota.
 
 ## Discussion
 
@@ -248,140 +248,142 @@ The question I would like to test next is whether these results hold for real pe
 
 <div class="refs" markdown="1">
 
-Adena, M., et al. (2015). Radio and the rise of the Nazis in prewar Germany. *Quarterly Journal of Economics*, 130(4).
+Adena, M., Enikolopov, R., Petrova, M., Santarosa, V., & Zhuravskaya, E. (2015). Radio and the rise of the Nazis in prewar Germany. *The Quarterly Journal of Economics, 130*(4), 1885–1939.
 
-Arnold, J. R., Reckendorf, A., & Wintersieck, A. L. (2021). Source alerts can reduce the harms of foreign disinformation. *Harvard Kennedy School Misinformation Review*.
+Arnold, J. R., Reckendorf, A., & Wintersieck, A. L. (2021). Source alerts can reduce the harms of foreign disinformation. *Harvard Kennedy School Misinformation Review, 1*(7). https://doi.org/10.37016/mr-2020-68
 
-Asch, S. E. (1951). Effects of group pressure upon the modification and distortion of judgments.
+Asch, S. E. (1951). Effects of group pressure upon the modification and distortion of judgments. In H. Guetzkow (Ed.), *Groups, leadership and men* (pp. 177–190). Carnegie Press.
 
-Bail, C. A., et al. (2020). Assessing the Russian Internet Research Agency's impact on the political attitudes and behaviors of American Twitter users in late 2017. *PNAS*, 117(1), 243–250.
+Bail, C. A., Guay, B., Maloney, E., Combs, A., Hillygus, D. S., Merhout, F., Freelon, D., & Volfovsky, A. (2020). Assessing the Russian Internet Research Agency's impact on the political attitudes and behaviors of American Twitter users in late 2017. *Proceedings of the National Academy of Sciences, 117*(1), 243–250.
 
-Barber, M., & Pope, J. C. (2019). Does party trump ideology? Disentangling party and ideology in America. *American Political Science Review*, 113(1), 38–54.
+Barber, M., & Pope, J. C. (2019). Does party trump ideology? Disentangling party and ideology in America. *American Political Science Review, 113*(1), 38–54.
 
-Bernays, E. (1928). *Propaganda*. Horace Liveright.
+Bernays, E. L. (1928). *Propaganda*. Horace Liveright.
 
-Blake, T., Moshary, S., Sweeney, K., & Tadelis, S. (2021). Price salience and product choice. *Marketing Science*, 40(4), 619–636.
+Bing, C., & Schectman, J. (2024, June 14). Pentagon ran secret anti-vax campaign to undermine China during pandemic. *Reuters*.
 
-Bond, R., & Smith, P. B. (1996). Culture and conformity: A meta-analysis of studies using Asch's line judgment task. *Psychological Bulletin*, 119(1).
+Blake, T., Moshary, S., Sweeney, K., & Tadelis, S. (2021). Price salience and product choice. *Marketing Science, 40*(4), 619–636.
 
-Brader, T., & Tucker, J. A. (2012). Following the party's lead: Party cues, policy opinion, and the power of partisanship in three multiparty systems. *Comparative Politics*, 44(4).
+Bond, R., & Smith, P. B. (1996). Culture and conformity: A meta-analysis of studies using Asch's (1952b, 1956) line judgment task. *Psychological Bulletin, 119*(1), 111–137.
 
-Brady, W. J., Wills, J. A., Jost, J. T., Tucker, J. A., & Van Bavel, J. J. (2017). Emotion shapes the diffusion of moralized content in social networks. *PNAS*, 114(28), 7313–7318.
+Brader, T., & Tucker, J. A. (2012). Following the party's lead: Party cues, policy opinion, and the power of partisanship in three multiparty systems. *Comparative Politics, 44*(4), 403–415.
 
-Butler, A. C., Zaromb, F. M., Lyle, K. B., & Roediger, H. L. (2009). Using popular films to enhance classroom learning: The good, the bad, and the interesting. *Psychological Science*, 20(9), 1161–1168.
+Brady, W. J., Wills, J. A., Jost, J. T., Tucker, J. A., & Van Bavel, J. J. (2017). Emotion shapes the diffusion of moralized content in social networks. *Proceedings of the National Academy of Sciences, 114*(28), 7313–7318.
 
-Chetty, R., Deming, D. J., & Friedman, J. N. (2023). Diversifying society's leaders? The determinants and causal effects of admission to highly selective private colleges. NBER Working Paper 31492 (published in *Quarterly Journal of Economics*, 2026, 141(1), 51–145).
+Butler, A. C., Zaromb, F. M., Lyle, K. B., & Roediger, H. L. (2009). Using popular films to enhance classroom learning: The good, the bad, and the interesting. *Psychological Science, 20*(9), 1161–1168.
 
-Cialdini, R. B. (1984/2021). *Influence: The Psychology of Persuasion*. Harper Business.
+Chetty, R., Deming, D. J., & Friedman, J. N. (2026). Diversifying society's leaders? The determinants and causal effects of admission to highly selective private colleges. *The Quarterly Journal of Economics, 141*(1), 51–145. (Original work circulated as NBER Working Paper No. 31492, 2023)
 
-Cohen, G. L. (2003). Party over policy: The dominating impact of group influence on political beliefs. *Journal of Personality and Social Psychology*, 85(5), 808–822.
+Cialdini, R. B. (2021). *Influence: The psychology of persuasion* (New and expanded ed.). Harper Business.
 
-Coppock, A., Hill, S. J., & Vavreck, L. (2020). The small effects of political advertising are small regardless of context, message, sender, or receiver. *Science Advances*, 6(36).
+Cohen, G. L. (2003). Party over policy: The dominating impact of group influence on political beliefs. *Journal of Personality and Social Psychology, 85*(5), 808–822.
 
-Deffuant, G., et al. (2000). Mixing beliefs among interacting agents. *Advances in Complex Systems*, 3.
+Coppock, A., Hill, S. J., & Vavreck, L. (2020). The small effects of political advertising are small regardless of context, message, sender, or receiver: Evidence from 59 real-time randomized experiments. *Science Advances, 6*(36), eabc4046.
 
-DeJong, C., et al. (2016). Pharmaceutical industry–sponsored meals and physician prescribing patterns for Medicare beneficiaries. *JAMA Internal Medicine*, 176(8), 1114–1122.
+Deffuant, G., Neau, D., Amblard, F., & Weisbuch, G. (2000). Mixing beliefs among interacting agents. *Advances in Complex Systems, 3*(1–4), 87–98.
 
-Eady, G., Paskhalis, T., Zilinsky, J., Bonneau, R., Nagler, J., & Tucker, J. A. (2023). Exposure to the Russian Internet Research Agency foreign influence campaign on Twitter in the 2016 US election and its relationship to attitudes and voting behavior. *Nature Communications*, 14, 62.
+DeJong, C., Aguilar, T., Tseng, C.-W., Lin, G. A., Boscardin, W. J., & Dudley, R. A. (2016). Pharmaceutical industry–sponsored meals and physician prescribing patterns for Medicare beneficiaries. *JAMA Internal Medicine, 176*(8), 1114–1122.
 
-Eisend, M., van Reijmersdal, E. A., Boerman, S. C., & Tarrahi, F. (2020). A meta-analysis of the effects of disclosing sponsored content. *Journal of Advertising*, 49(3), 344–366.
+Eady, G., Paskhalis, T., Zilinsky, J., Bonneau, R., Nagler, J., & Tucker, J. A. (2023). Exposure to the Russian Internet Research Agency foreign influence campaign on Twitter in the 2016 US election and its relationship to attitudes and voting behavior. *Nature Communications, 14*, 62.
 
-Fagerlin, A., Wang, C., & Ubel, P. A. (2005). Reducing the influence of anecdotal reasoning on people's health care decisions: Is a picture worth a thousand statistics? *Medical Decision Making*, 25(4), 398–405.
+Eisend, M., van Reijmersdal, E. A., Boerman, S. C., & Tarrahi, F. (2020). A meta-analysis of the effects of disclosing sponsored content. *Journal of Advertising, 49*(3), 344–366.
 
-Frederick, S., Lee, L., & Baskin, E. (2014). The limits of attraction. *Journal of Marketing Research*, 51(4).
+Fagerlin, A., Wang, C., & Ubel, P. A. (2005). Reducing the influence of anecdotal reasoning on people's health care decisions: Is a picture worth a thousand statistics? *Medical Decision Making, 25*(4), 398–405.
 
-Hackenburg, K., & Margetts, H. (2024). Evaluating the persuasive influence of political microtargeting with large language models. *PNAS*, 121(24).
+Frederick, S., Lee, L., & Baskin, E. (2014). The limits of attraction. *Journal of Marketing Research, 51*(4), 487–507.
 
-Harris, T. (2017). How a handful of tech companies control billions of minds every day. TED talk.
+Hackenburg, K., & Margetts, H. (2024). Evaluating the persuasive influence of political microtargeting with large language models. *Proceedings of the National Academy of Sciences, 121*(24), e2403116121.
 
-Hasher, L., Goldstein, D., & Toppino, T. (1977). Frequency and the conference of referential validity. *J. Verbal Learning and Verbal Behavior*, 16.
+Harris, T. (2017, April). *How a handful of tech companies control billions of minds every day* [Video]. TED Conferences.
 
-Haslam, S. A., & Reicher, S. D. (2012). Contesting the "nature" of conformity: What Milgram and Zimbardo's studies really show. *PLoS Biology*, 10(11).
+Hasher, L., Goldstein, D., & Toppino, T. (1977). Frequency and the conference of referential validity. *Journal of Verbal Learning and Verbal Behavior, 16*(1), 107–112.
 
-Hassan, A., & Barber, S. J. (2021). The effects of repetition frequency on the illusory truth effect. *Cognitive Research*, 6:38.
+Haslam, S. A., & Reicher, S. D. (2012). Contesting the "nature" of conformity: What Milgram and Zimbardo's studies really show. *PLoS Biology, 10*(11), e1001426.
 
-Hegselmann, R., & Krause, U. (2002). Opinion dynamics and bounded confidence. *JASSS*, 5(3).
+Hassan, A., & Barber, S. J. (2021). The effects of repetition frequency on the illusory truth effect. *Cognitive Research: Principles and Implications, 6*, 38.
 
-Hewitt, L., Ashokkumar, A., Ghezae, I., & Willer, R. (2024). Predicting results of social science experiments using large language models. Working paper.
+Hegselmann, R., & Krause, U. (2002). Opinion dynamics and bounded confidence: Models, analysis and simulation. *Journal of Artificial Societies and Social Simulation, 5*(3), 2.
 
-Huber, J., Payne, J. W., & Puto, C. (1982). Adding asymmetrically dominated alternatives. *J. Consumer Research*, 9.
+Hewitt, L., Ashokkumar, A., Ghezae, I., & Willer, R. (2024). *Predicting results of social science experiments using large language models* [Working paper]. Stanford University.
 
-Johnson, E. J., & Goldstein, D. (2003). Do defaults save lives? *Science*, 302, 1338–1339..)
+Huber, J., Payne, J. W., & Puto, C. (1982). Adding asymmetrically dominated alternatives: Violations of regularity and the similarity hypothesis. *Journal of Consumer Research, 9*(1), 90–98.
 
-Kalla, J., & Broockman, D. (2018). The minimal persuasive effects of campaign contact in general elections. *APSR*, 112(1).
+Johnson, E. J., & Goldstein, D. (2003). Do defaults save lives? *Science, 302*(5649), 1338–1339.
 
-Kaustia, M., & Knüpfer, S. (2012). Peer performance and stock market entry. *Journal of Financial Economics*, 104(2), 321–338.
+Kalla, J. L., & Broockman, D. E. (2018). The minimal persuasive effects of campaign contact in general elections: Evidence from 49 field experiments. *American Political Science Review, 112*(1), 148–166.
 
-Kearns, E. M., & Young, J. K. (2017). "If torture is wrong, what about 24?" Torture and the Hollywood effect. *Crime & Delinquency*.
+Kaustia, M., & Knüpfer, S. (2012). Peer performance and stock market entry. *Journal of Financial Economics, 104*(2), 321–338.
 
-King, D. (1997). *The Commissar Vanishes: The Falsification of Photographs and Art in Stalin's Russia*. Metropolitan Books.
+Kearns, E. M., & Young, J. K. (2018). "If torture is wrong, what about 24?" Torture and the Hollywood effect. *Crime & Delinquency, 64*(12), 1568–1589. (Original work published online 2017)
 
-Lippmann, W. (1922). *Public Opinion*.
+King, D. (1997). *The commissar vanishes: The falsification of photographs and art in Stalin's Russia*. Metropolitan Books.
 
-Liu, R., Geng, J., Peterson, J. C., Sucholutsky, I., & Griffiths, T. L. (2024). Large language models assume people are more rational than we really are. arXiv:2406.17055.
+Le Bon, G. (1896). *The crowd: A study of the popular mind*. T. Fisher Unwin. (Original work published 1895)
 
-Luguri, J., & Strahilevitz, L. (2021). Shining a light on dark patterns. *J. Legal Analysis*, 13.
+Lippmann, W. (1922). *Public opinion*. Harcourt, Brace.
 
-Machiavelli, N. (1532). *The Prince*.
+Liu, R., Geng, J., Peterson, J. C., Sucholutsky, I., & Griffiths, T. L. (2024). *Large language models assume people are more rational than we really are* (arXiv:2406.17055). arXiv.
 
-Maron, D. J., et al. (ISCHEMIA Research Group) (2020). Initial invasive or conservative strategy for stable coronary disease. *New England Journal of Medicine*, 382, 1395–1407.
+Luguri, J., & Strahilevitz, L. J. (2021). Shining a light on dark patterns. *Journal of Legal Analysis, 13*(1), 43–109.
 
-McPherson, M., Smith-Lovin, L., & Cook, J. (2001). Birds of a feather. *Annual Review of Sociology*, 27.
+Machiavelli, N. (1532). *Il principe* [The prince]. Antonio Blado.
 
-Mercier, H. (2017). How gullible are we? *Review of General Psychology*, 21(2).
+Maron, D. J., Hochman, J. S., Reynolds, H. R., Bangalore, S., O'Brien, S. M., Boden, W. E., ... ISCHEMIA Research Group. (2020). Initial invasive or conservative strategy for stable coronary disease. *New England Journal of Medicine, 382*(15), 1395–1407.
 
-Mijs, J. J. B. (2021). The paradox of inequality: income inequality and belief in meritocracy go hand in hand. *Socio-Economic Review*, 19(1), 7–35.
+McPherson, M., Smith-Lovin, L., & Cook, J. M. (2001). Birds of a feather: Homophily in social networks. *Annual Review of Sociology, 27*, 415–444.
 
-Milgram, S. (1963). Behavioral study of obedience. *J. Abnormal and Social Psychology*, 67.
+Mercier, H. (2017). How gullible are we? A review of the evidence from psychology and social science. *Review of General Psychology, 21*(2), 103–122.
 
-Modirrousta-Galian, A., & Higham, P. A. (2023). Gamified inoculation interventions do not improve discrimination between true and fake news. *Journal of Experimental Psychology: General*, 152, 2411–2437.
+Mijs, J. J. B. (2021). The paradox of inequality: Income inequality and belief in meritocracy go hand in hand. *Socio-Economic Review, 19*(1), 7–35.
 
-Muchnik, L., Aral, S., & Taylor, S. J. (2013). Social influence bias. *Science*, 341.
+Milgram, S. (1963). Behavioral study of obedience. *Journal of Abnormal and Social Psychology, 67*(4), 371–378.
 
-Nisbett, R. E., & Wilson, T. D. (1977). Telling more than we can know. *Psychological Review*, 84(3).
+Modirrousta-Galian, A., & Higham, P. A. (2023). Gamified inoculation interventions do not improve discrimination between true and fake news: Reanalyzing existing research with receiver operating characteristic analysis. *Journal of Experimental Psychology: General, 152*(9), 2411–2437.
 
-Open Science Collaboration (2015). Estimating the reproducibility of psychological science. *Science*, 349(6251).
+Muchnik, L., Aral, S., & Taylor, S. J. (2013). Social influence bias: A randomized experiment. *Science, 341*(6146), 647–651.
 
-Perry, G. (2013). *Behind the Shock Machine: The Untold Story of the Notorious Milgram Psychology Experiments*. The New Press.
+Nisbett, R. E., & Wilson, T. D. (1977). Telling more than we can know: Verbal reports on mental processes. *Psychological Review, 84*(3), 231–259.
 
-Plato. *Republic*, Book VII (trans. Jowett).
+Open Science Collaboration. (2015). Estimating the reproducibility of psychological science. *Science, 349*(6251), aac4716.
 
-Reicher, S. (1984). The St. Pauls' riot: An explanation of the limits of crowd action in terms of a social identity model. *European Journal of Social Psychology*, 14.
+Perry, G. (2013). *Behind the shock machine: The untold story of the notorious Milgram psychology experiments*. The New Press.
 
-Reicher, S., Spears, R., & Postmes, T. (1995). A social identity model of deindividuation phenomena. *European Review of Social Psychology*, 6.
+Plato. (c. 375 BCE). *The republic* (B. Jowett, Trans.). (Book VII)
 
-Reuters (2024, 14 June). Pentagon ran secret anti-vax campaign to undermine China during pandemic. Special report.
+Reicher, S. D. (1984). The St. Pauls' riot: An explanation of the limits of crowd action in terms of a social identity model. *European Journal of Social Psychology, 14*(1), 1–21.
 
-Roozenbeek, J., & van der Linden, S. (2019). Fake news game confers psychological resistance against online misinformation. *Palgrave Communications*, 5, 65.
+Reicher, S. D., Spears, R., & Postmes, T. (1995). A social identity model of deindividuation phenomena. *European Review of Social Psychology, 6*(1), 161–198.
 
-Salganik, M. J., Dodds, P. S., & Watts, D. J. (2006). Experimental study of inequality and unpredictability in an artificial cultural market. *Science*, 311.
+Roozenbeek, J., & van der Linden, S. (2019). Fake news game confers psychological resistance against online misinformation. *Palgrave Communications, 5*, 65.
 
-Salvi, F., Horta Ribeiro, M., Gallotti, R., & West, R. (2025). On the conversational persuasiveness of GPT-4. *Nature Human Behaviour*.
+Salganik, M. J., Dodds, P. S., & Watts, D. J. (2006). Experimental study of inequality and unpredictability in an artificial cultural market. *Science, 311*(5762), 854–856.
 
-Samuels, D., & Zucco, C. (2014). The power of partisanship in Brazil: Evidence from survey experiments. *American Journal of Political Science*, 58(1), 212–225.
+Salvi, F., Horta Ribeiro, M., Gallotti, R., & West, R. (2025). On the conversational persuasiveness of GPT-4. *Nature Human Behaviour, 9*(8), 1645–1653.
 
-SEBI (2024, 23 September). Updated SEBI study reveals 93% of individual traders incurred losses in equity F&O between FY22 and FY24. Press release 37/2024.
+Samuels, D., & Zucco, C. (2014). The power of partisanship in Brazil: Evidence from survey experiments. *American Journal of Political Science, 58*(1), 212–225.
 
-Slothuus, R., & Bisgaard, M. (2021). How political parties shape public opinion in the real world. *American Journal of Political Science*, 65(4), 896–911.
+Securities and Exchange Board of India [SEBI]. (2024, September 23). *Updated SEBI study reveals 93% of individual traders incurred losses in equity F&O between FY22 and FY24* (Press Release No. 37/2024).
 
-Tannenbaum, M. B., Hepler, J., Zimmerman, R. S., Saul, L., Jacobs, S., Wilson, K., & Albarracín, D. (2015). Appealing to fear: A meta-analysis of fear appeal effectiveness and theories. *Psychological Bulletin*, 141(6), 1178–1204.
+Slothuus, R., & Bisgaard, M. (2021). How political parties shape public opinion in the real world. *American Journal of Political Science, 65*(4), 896–911.
 
-Tappin, B. M., Wittenberg, C., Hewitt, L. B., Berinsky, A. J., & Rand, D. G. (2023). Quantifying the potential persuasive returns to political microtargeting. *PNAS*, 120(25).
+Tannenbaum, M. B., Hepler, J., Zimmerman, R. S., Saul, L., Jacobs, S., Wilson, K., & Albarracín, D. (2015). Appealing to fear: A meta-analysis of fear appeal effectiveness and theories. *Psychological Bulletin, 141*(6), 1178–1204.
 
-Tversky, A., & Kahneman, D. (1981). The framing of decisions and the psychology of choice. *Science*, 211.
+Tappin, B. M., Wittenberg, C., Hewitt, L. B., Berinsky, A. J., & Rand, D. G. (2023). Quantifying the potential persuasive returns to political microtargeting. *Proceedings of the National Academy of Sciences, 120*(25), e2216261120.
 
-Vallone, R. P., Ross, L., & Lepper, M. R. (1985). The hostile media phenomenon: Biased perception and perceptions of media bias in coverage of the Beirut massacre. *Journal of Personality and Social Psychology*, 49(3), 577–585.
+Tversky, A., & Kahneman, D. (1981). The framing of decisions and the psychology of choice. *Science, 211*(4481), 453–458.
 
-Walter, N., & Tukachinsky, R. (2020). A meta-analytic examination of the continued influence of misinformation. *Communication Research*, 47(2).
+Vallone, R. P., Ross, L., & Lepper, M. R. (1985). The hostile media phenomenon: Biased perception and perceptions of media bias in coverage of the Beirut massacre. *Journal of Personality and Social Psychology, 49*(3), 577–585.
 
-Wang, A., Morgenstern, J., & Dickerson, J. P. (2025). Large language models that replace human participants can harmfully misportray and flatten identity groups. arXiv:2402.01908.
+Walter, N., & Tukachinsky, R. (2020). A meta-analytic examination of the continued influence of misinformation in the face of correction: How powerful is it, why does it happen, and how to stop it? *Communication Research, 47*(2), 155–177.
 
-Worchel, S., Lee, J., & Adewole, A. (1975). Effects of supply and demand on ratings of object value. *JPSP*, 32(5).
+Wang, A., Morgenstern, J., & Dickerson, J. P. (2025). *Large language models that replace human participants can harmfully misportray and flatten identity groups* (arXiv:2402.01908). arXiv.
 
-Yang, S., & Lynn, M. (2014). More evidence challenging the robustness and usefulness of the attraction effect. *J. Marketing Research*, 51(4).
+Worchel, S., Lee, J., & Adewole, A. (1975). Effects of supply and demand on ratings of object value. *Journal of Personality and Social Psychology, 32*(5), 906–914.
 
-Yao, L. (2024). Working paper: a randomised field experiment with the film *Wolf Warrior* on a Chinese streaming platform (362 participants).
+Yang, S., & Lynn, M. (2014). More evidence challenging the robustness and usefulness of the attraction effect. *Journal of Marketing Research, 51*(4), 508–513.
 
-Zajonc, R. B. (1968). Attitudinal effects of mere exposure. *JPSP*, 9(2).
+Yao, L. (2024). *Making propaganda sell: The effects of propaganda movies* [Working paper; pre-registered as AEARCTR-0009897]. AEA RCT Registry.
+
+Zajonc, R. B. (1968). Attitudinal effects of mere exposure. *Journal of Personality and Social Psychology, 9*(2, Pt. 2), 1–27.
 
 </div>
