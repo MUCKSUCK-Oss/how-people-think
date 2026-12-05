@@ -64,7 +64,7 @@ html = f"""<!DOCTYPE html><html lang="en"><head><meta charset="utf-8">
 <title>{meta['running']}</title><style>{css}</style></head><body>
 <div class="title">{meta['title']}</div>
 <div class="author">{meta['author']}</div>
-<div class="affil">{meta['affiliation']}</div>
+{'<div class="affil">'+meta['affiliation']+'</div>' if meta.get('affiliation') else ''}
 <div class="abstract">{abstract}</div>
 <div class="main">{main}</div>
 </body></html>"""

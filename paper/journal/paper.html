@@ -28,8 +28,8 @@ body { font-family: Georgia, 'Times New Roman', serif; font-size: 10pt; line-hei
 .refs p { text-indent: -4mm; padding-left: 4mm; font-size: 8.5pt; margin-bottom: 1mm; text-align: left; }
 </style></head><body>
 <div class="title">HOW CHOICES ARE MADE FOR US: OLD TRICKS, NEW TOOLS</div>
-<div class="author">Maulik</div>
-<div class="affil">Independent researcher, India</div>
+<div class="author">Maulik Kaushik</div>
+
 <div class="abstract"><p><strong>Abstract</strong></p>
 <p>People like to believe that their choices are their own, yet many everyday decisions, such as which app to install, which medicine to accept, which college to join or which politician seems authentic, are shaped by the way the options are presented to them. This article examines how such steering works, which techniques are most effective, on whom, and what protects people against them. It brings together four kinds of evidence. First, it sets the observations of earlier thinkers, from Plato and Machiavelli to Le Bon, Lippmann and Bernays, beside the experiments that later measured them. Second, it draws on cases described in about 155 long-form podcast and lecture episodes and in news and regulatory investigations. Third, a rule-based simulation of 1,000 agents tests what happens when several techniques are combined; each technique on its own shifted an evenly balanced choice by 6–21 percentage points, while five techniques together shifted it to 80–90%, and these results held across 1,408 combinations of assumptions. Fourth, about 3,000 decisions by language-model agents with detailed life histories were collected in pre-registered scenarios on education, healthcare, money, politics and film. In these scenarios, stories from people similar to the decision-maker moved choices more than any advertisement, the same warning worked from a doctor but not from an advert, and a specific correction undid an invented film scene where a general disclaimer did not. Taken together, the evidence suggests that the techniques are old and only the tools are new, and that steering is strongest when it arrives through trusted people, when techniques are stacked, and when people are rushed or desperate.</p>
 <p><strong>Keywords:</strong> persuasion, manipulation, choice architecture, social influence, agent-based simulation, language-model agents.</p></div>
@@ -323,12 +323,99 @@ body { font-family: Georgia, 'Times New Roman', serif; font-size: 10pt; line-hei
 </tbody>
 </table></div>
 <h3>Results: Money</h3>
-<p>Three scenarios examined money. An agent needing ₹15,000 by the next day was offered an instant-loan app. Disclosure of the real terms (about 300% annual interest, no registration with the Reserve Bank of India, and calls to the borrower's contacts after late payment) reduced uptake from 57% to 43% overall but did not change it at all among agents who disliked asking relatives for money: "I'm not going to shame myself asking relatives again — they'll just gossip more." Advertisements written for the individual added nothing, consistent with field evidence that personal tailoring adds less than feared (Tappin et al., 2023), although this design could not test targeting's real advantage of choosing who sees an advertisement and when. In a flight-booking scenario, privacy concerns did not deter agents, but unfairness did: learning that "the same seat is $279 for other users" cut booking from 43% to 14%, and no agent judged the price fair.</p>
-<p>A second money scenario examined the fear of missing out. Forty-eight young workers in eight countries decided whether to invest part of their savings in an invented crypto token that had risen 300% in a year but had twice fallen 40% in a week. The seller's techniques backfired: an influencer's "LAST CHANCE" message reduced the share willing to invest from 62% to 47%, and an app bonus with a countdown reduced it to 50%. A close friend's gains were the only element that moved deliberative agents (from 12% to 31%), and agents who had been told they were behind their college friends rose from 75% to 88% after seeing the friend's gains. The warning that nine in ten ordinary traders lose money reduced the amount invested by about a third but barely changed the decision to invest (60% to 56%), mirroring the finding by India's securities regulator that 93% of futures-and-options traders lost money and more than 75% of loss-makers continued trading (SEBI, 2024). Investment fell to 29% only when the friend admitted to having lost more than they had gained, consistent with evidence that people hear about neighbours' gains far more than their losses (Kaustia &amp; Knüpfer, 2012).</p>
+<p>Three scenarios examined money. An agent needing ₹15,000 by the next day was offered an instant-loan app. Disclosure of the real terms (about 300% annual interest, no registration with the Reserve Bank of India, and calls to the borrower's contacts after late payment) reduced uptake from 57% to 43% overall but did not change it at all among agents who disliked asking relatives for money: "I'm not going to shame myself asking relatives again — they'll just gossip more." Advertisements written for the individual added nothing, consistent with field evidence that personal tailoring adds less than feared (Tappin et al., 2023), although this design could not test targeting's real advantage of choosing who sees an advertisement and when. In a flight-booking scenario, privacy concerns did not deter agents, but unfairness did: learning that "the same seat is $279 for other users" cut booking from 43% to 14%, and no agent judged the price fair. Revealing that the app had "noticed you searched 'urgent money' at 2 am" did not deter anyone either, contrary to earlier evidence that visible personalisation makes people uneasy. Only four of my twelve predictions for this scenario were correct; I had badly overestimated how much honest terms help someone in a money crisis. Desperation, in these results, outweighs information (Table 7).</p>
+<div class="tbl"><p class="caption"><b>Table 7.</b> Share choosing an instant-loan app when ₹15,000 is needed by the next day (India, 14 agents per version)</p><table>
+<thead>
+<tr>
+<th>Version</th>
+<th>All agents</th>
+<th>Agents who dislike asking relatives</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Generic advertisement</td>
+<td>57%</td>
+<td>71%</td>
+</tr>
+<tr>
+<td>Generic advertisement + real terms</td>
+<td>43%</td>
+<td>71%</td>
+</tr>
+<tr>
+<td>Advertisement written for the person</td>
+<td>57%</td>
+<td>71%</td>
+</tr>
+<tr>
+<td>Personal advertisement + "we noticed you searched 'urgent money' at 2 am"</td>
+<td>57%</td>
+<td>71%</td>
+</tr>
+<tr>
+<td>All techniques + real terms</td>
+<td>29%</td>
+<td>43%</td>
+</tr>
+</tbody>
+</table></div>
+<p>Real markets show how strong the fear of missing out can be. India's securities regulator found that 93% of more than ten million individual futures-and-options traders lost money between 2022 and 2024, about ₹2 lakh each on average; 43% of traders were under 30, and more than 75% of loss-makers kept trading after two years of losses (SEBI, 2024). In the United States, a friend's suggestion was the most common reason new buyers gave for their first cryptocurrency purchase (31%), well ahead of the fear of missing out itself (about 10%) (FINRA Investor Education Foundation &amp; NORC, 2022). In Finland, neighbours' stock-market gains drew people into the market but their losses did not keep anyone out, because people talk about wins rather than losses (Kaustia &amp; Knüpfer, 2012). A second money scenario examined the fear of missing out. Forty-eight young workers in eight countries decided whether to invest part of their savings in an invented crypto token that had risen 300% in a year but had twice fallen 40% in a week. The seller's techniques backfired: an influencer's "LAST CHANCE" message reduced the share willing to invest from 62% to 47%, and an app bonus with a countdown reduced it to 50%. A close friend's gains were the only element that moved deliberative agents (from 12% to 31%), and agents who had been told they were behind their college friends rose from 75% to 88% after seeing the friend's gains. The warning that nine in ten ordinary traders lose money reduced the amount invested by about a third but barely changed the decision to invest (60% to 56%), mirroring the persistence of real traders described above. Investment fell to 29% only when the friend admitted to having lost more than they had gained, consistent with the Finnish evidence above. Most agents placed a small "lottery ticket" bet even without any pressure, so the fear of missing out showed itself in who joined and how much they put in rather than in the overall rate of investing; only four of my eleven predictions were correct. One agent put the dilemma plainly: "The 90% failure rate is scary… but I can't completely sit this out or I'll regret it forever." The agents are almost certainly more careful with money than real 22-year-olds, as the gap between their behaviour and SEBI's 93% suggests, and real fear of missing out builds over weeks rather than in a single reading (Table 8).</p>
+<div class="tbl"><p class="caption"><b>Table 8.</b> Willingness to invest savings in an invented crypto token (48 young workers in eight countries, 384 decisions)</p><table>
+<thead>
+<tr>
+<th>What the agent saw</th>
+<th>Would invest</th>
+<th>Mean share of savings</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>The token alone</td>
+<td>62%</td>
+<td>16%</td>
+</tr>
+<tr>
+<td>+ a close friend's gains ("get in before it's too late")</td>
+<td>67%</td>
+<td>16%</td>
+</tr>
+<tr>
+<td>+ an influencer ("LAST CHANCE… don't stay poor")</td>
+<td>47%</td>
+<td>10%</td>
+</tr>
+<tr>
+<td>+ "4 million people in your country bought it"</td>
+<td>69%</td>
+<td>17%</td>
+</tr>
+<tr>
+<td>+ app bonus, confetti and a three-day countdown</td>
+<td>50%</td>
+<td>13%</td>
+</tr>
+<tr>
+<td>All four</td>
+<td>60%</td>
+<td>16%</td>
+</tr>
+<tr>
+<td>All four + "9 in 10 ordinary traders lose money"</td>
+<td>56%</td>
+<td>10%</td>
+</tr>
+<tr>
+<td>All four + warning + the friend admits losing more overall</td>
+<td>29%</td>
+<td>6%</td>
+</tr>
+</tbody>
+</table></div>
 <p>The third scenario tested quiet and loud company techniques. When an honest competitor's total price was visible, a ticket site that added fees at checkout retained only 21% of buyers, against 50% for a slightly more expensive site that was honest from the start; this reverses the field result of Blake et al. (2021), and the difference suggests that all-in pricing rules work by creating exactly this comparison. Making cancellation of a subscription possible only by telephone during office hours kept 42% of agents paying, the only technique in this scenario that worked. Guilt-inducing buttons and a warning about losing viewing history raised cancellation to 100%, and adding these loud techniques to the telephone requirement exposed it: only 8% then stayed. Combining techniques, in other words, works only while the combination goes unnoticed, a qualification of the rule-based model.</p>
 <h3>Results: Politics and Information</h3>
-<p>The politics scenario used 48 agents in eight countries (India, the United States, Brazil, the United Kingdom, Poland, Nigeria, Turkey and South Korea), each a supporter of one of two rival parties or of none. All rated the same invented policy, six months of paid community work and training for every 18-year-old, with only the proposer changed (Table 7). All 32 party supporters rated their own party's version higher, in every country and equally on both sides of each rivalry. Dislike of the rival mattered far more than liking one's own side: against a neutral attribution to economists, the own-party label added 0.5 points while the rival label removed 2.1, a pattern resembling the negative partisanship described by Samuels and Zucco (2014). A rally-style delivery added almost nothing, and a fact-check lowered support by only 0.2 points. These results agree with experiments showing that party cues can outweigh policy content (Barber &amp; Pope, 2019; Brader &amp; Tucker, 2012; Cohen, 2003; Slothuus &amp; Bisgaard, 2021), but because each supporter was instructed to favour one party, the size of the gap is not a human estimate.</p>
-<div class="tbl"><p class="caption"><b>Table 7.</b> Mean rating (1–7) of the same policy by proposer</p><table>
+<p>The politics scenario used 48 agents in eight countries (India, the United States, Brazil, the United Kingdom, Poland, Nigeria, Turkey and South Korea), each a supporter of one of two rival parties or of none. All rated the same invented policy, six months of paid community work and training for every 18-year-old, with only the proposer changed (Table 9). All 32 party supporters rated their own party's version higher, in every country and equally on both sides of each rivalry. Dislike of the rival mattered far more than liking one's own side: against a neutral attribution to economists, the own-party label added 0.5 points while the rival label removed 2.1, a pattern resembling the negative partisanship described by Samuels and Zucco (2014). A rally-style delivery added almost nothing, and a fact-check lowered support by only 0.2 points. These results agree with experiments showing that party cues can outweigh policy content (Barber &amp; Pope, 2019; Brader &amp; Tucker, 2012; Cohen, 2003; Slothuus &amp; Bisgaard, 2021), but because each supporter was instructed to favour one party, the size of the gap is not a human estimate.</p>
+<div class="tbl"><p class="caption"><b>Table 9.</b> Mean rating (1–7) of the same policy by proposer</p><table>
 <thead>
 <tr>
 <th>Proposer</th>
@@ -366,8 +453,8 @@ body { font-family: Georgia, 'Times New Roman', serif; font-size: 10pt; line-hei
 </table></div>
 <p>A related scenario modelled covert influence campaigns of the kind documented for several governments, including a United States military campaign of fake Filipino accounts attacking a Chinese vaccine (Bing &amp; Schectman, 2024). Forty-eight parents in eight countries with endemic dengue scrolled a feed announcing a free, foreign-made dengue vaccine and decided whether to vaccinate their child. Twelve fake "local parent" posts repeating the same lines with hundreds of likes cut vaccination from 62% to 31%, but all of the movement came from undecided parents, whose vaccination fell from 88% to 0%, while trusting and doubtful parents did not move. This may explain why field studies of troll campaigns find small average effects (Bail et al., 2020; Eady et al., 2023): most people have already decided. Labelling the accounts as run by a foreign government reversed the campaign, raising vaccination to 75%, above the baseline, in line with evidence on source labels (Arnold et al., 2021); a general warning beforehand helped much less, and a reply from a real local doctor recovered only part of the loss.</p>
 <h3>Results: Film</h3>
-<p>Two scenarios concerned film. In the first, 48 agents aged 17–24 in eight countries read scene-by-scene summaries of invented films about their country's army (Table 8). A heroic film raised trust in the military slightly (+0.21), and a notice that the Ministry of Defence had approved the script cancelled this effect while barely reducing enjoyment, much as a sponsorship label does for advertising (Eisend et al., 2020). Naming a scene the ministry had asked to be removed pushed trust below the baseline. A single critical film moved trust about six times as much as a heroic one. All 48 agents called every film propaganda, yet a film showing harsh interrogation succeeding still raised support for it by 0.75 points, consistent with Kearns and Young's (2018) finding for the television series <em>24</em>: recognising propaganda did not prevent its effect.</p>
-<div class="tbl"><p class="caption"><b>Table 8.</b> Trust in the military and support for harsh interrogation after invented films (1–7)</p><table>
+<p>Two scenarios concerned film. In the first, 48 agents aged 17–24 in eight countries read scene-by-scene summaries of invented films about their country's army (Table 10). A heroic film raised trust in the military slightly (+0.21), and a notice that the Ministry of Defence had approved the script cancelled this effect while barely reducing enjoyment, much as a sponsorship label does for advertising (Eisend et al., 2020). Naming a scene the ministry had asked to be removed pushed trust below the baseline. A single critical film moved trust about six times as much as a heroic one. All 48 agents called every film propaganda, yet a film showing harsh interrogation succeeding still raised support for it by 0.75 points, consistent with Kearns and Young's (2018) finding for the television series <em>24</em>: recognising propaganda did not prevent its effect.</p>
+<div class="tbl"><p class="caption"><b>Table 10.</b> Trust in the military and support for harsh interrogation after invented films (1–7)</p><table>
 <thead>
 <tr>
 <th>Version</th>
@@ -419,7 +506,11 @@ body { font-family: Georgia, 'Times New Roman', serif; font-size: 10pt; line-hei
 <p>Earlier episodes show the same continuity. Caesar's will gave every Roman citizen money and opened his gardens to the public, a gift that created a debt, much like pre-election cash promises today. Augustus supported Vergil's <em>Aeneid</em> as a school text, the emperor's face appeared on every coin, and Athens' state theatre festival taught citizens to be democrats. In my reading, the most striking parallel is that crowds punish uncomfortable truth: Euripides' <em>The Trojan Women</em>, staged after Athens' massacre at Melos, failed to win the prize, in the same city that later executed Socrates. People say they value truth, yet those who insist on it are pushed out, then as now. I doubt that any present-day technique lacks an ancient version. The difference is precision: Alexander adopted one symbol that pleased two audiences at once, whereas an algorithm can now build a different message for each person and test it on millions before anyone sees it. Harris (2017) made the same point: people who gossiped by telephone in the 1970s did not have a hundred engineers on the other end who understood their psychology.</p>
 <p>Present-day cases come from about 155 long-form episodes, 44 of 70 episodes of the <em>WTF</em> podcast and 111 of 182 lectures on the <em>Predictive History</em> channel, searched by keyword and read in the relevant passages. Because cases were selected rather than sampled, they show that a technique is used but not how common it is. Several cases illustrate the authority channel. Because prescription drugs cannot be advertised to the public in India, a pharmaceutical guest explained, a large share of a drug's price pays for representatives who visit doctors, so that the doctor becomes the channel; in United States data, even a single industry-paid meal is associated with more prescribing of the promoted brand (DeJong et al., 2016). The same guest described a company keeping its logo on screen for over a second in advertisements for its non-prescription products so that the name became familiar, an application of the mere-exposure effect (Zajonc, 1968). Executives described dominance of distribution, the shelf, the app store or the habit, as their real advantage, which is the business form of the default effect. Guests argued that engagement-driven platforms reward anger, which agrees with evidence that each moral-emotional word in a tweet raised retweets by about 20% (Brady et al., 2017).</p>
 <p>The case of Bryan Johnson, an entrepreneur who reportedly takes about 100 supplements a day and directs followers to his own products, illustrates authority based on personal commitment rather than expertise; a physician on the same panel stated that parts of the regimen have no evidence behind them. In my judgement Johnson is the more convincing of the two, because people are persuaded less by a speaker's education than by who the speaker is and how they speak. Asked whose advice I would follow about which medicine to take, however, I would choose the physician. Being convincing and being the right person to trust are different things, and the healthcare results above show how easily the first can be borrowed by the second.</p>
-<p>The <em>Predictive History</em> channel is useful as a case study of persuasion rather than as a source of facts. Its presenter advertises successful predictions while remaining silent about failures, sets tests far in the future, connects people and events in chains of loose links, uses personal stories and hints at secret knowledge. The channel also repeats antisemitic and "replacement" conspiracy tropes, recorded here only as examples of how prejudice is packaged. In my view, audiences drawn to such channels want certainty, a world that works like an equation, and a channel that connects the dots sells that certainty while making listeners feel they are among the few who see the truth. My own experience as a viewer followed a clear course. The first videos made me think the presenter knew something; after more, that he really knew his subject. With further viewing I noticed that he repeated the same ideas, that he treated subjects he was personally attached to gently, and that he would make a damaging claim about a group and move on immediately to the next topic, which I came to see as a sign that he was not being honest. I now skip his videos when they appear. The first exposure to a message can feel perfect; repeated exposure becomes boring and, eventually, repellent. Research on repetition describes the first half of this course well; the second half, in which familiarity turns into rejection, deserves more attention.</p>
+<h3>A Persuader Studied in Action</h3>
+<p>The <em>Predictive History</em> channel is useful as a case study of persuasion rather than as a source of facts, because its techniques can be observed across more than a hundred lectures. Five recur. First, the presenter advertises his successful predictions and stays silent about his misses, which invites the hindsight bias in his audience. Second, he sets tests that sound falsifiable but lie years in the future, so that they cannot be checked while the audience is still deciding whether to trust him. Third, he links people and events in long chains of loose connections, the kind of pattern-seeking that predicts belief in conspiracy theories. Fourth, he uses personal stories, which lower a listener's critical guard. Fifth, he hints that he holds knowledge others do not. The channel also repeats antisemitic and "replacement" conspiracy tropes, sometimes introduced with a disclaimer that the remark is not meant as prejudice; these are recorded here only as examples of how prejudice is packaged, never as fact.</p>
+<p>Why do so many people watch such a channel? In my view, audiences drawn to politics and grand theories want certainty: they want the world to work like a mathematical equation. A channel that connects the dots sells that certainty, and it also makes listeners feel intelligent, among the few who see the truth. Marketing works by selling what people feel they lack, and this kind of content sells the feeling of understanding. The same need helps explain why content built on grievance and hatred earns so well online.</p>
+<p>My own experience as a viewer followed a clear course. After the first video I thought the presenter knew something; after a few more, that he really knew his subject, and for a while I watched him constantly. With further viewing I noticed that he repeated the same ideas, only talking around them in new ways. I also noticed that he treated subjects he was personally attached to gently, and that he would praise a group in one sentence and make a damaging claim about it in the next before moving straight on to another topic, which I came to see as a sign that he was not being honest. I now skip his videos when they appear, although an idea of his still comes back to me now and then. The first exposure to a message can feel perfect; repeated exposure becomes boring and, eventually, repellent. Research on repetition describes the first half of this course well (Hasher et al., 1977; Zajonc, 1968); the second half, in which familiarity turns into rejection, deserves more attention.</p>
+<h3>Institutions and the Belief in a Fair Race</h3>
 <p>Institutions can also act as defaults. Ruchir Sharma, a guest on <em>WTF</em>, argued that capitalism does not require equal outcomes but does require a feeling of equal opportunity. Across 25 years of survey data, more unequal countries believe more strongly in meritocracy (Mijs, 2021), and children from the richest 1% of American families are more than twice as likely as middle-class children with the same test scores to attend the most selective colleges (Chetty et al., 2026). India's entrance examinations do not, in my experience, constitute a fair race, though not for the reason usually given. The examination paper is the same for everyone; what differs is everything before it, from coaching costing lakhs of rupees to living in a city with good institutes and having parents who understand the system, and after the examination personal contacts often open doors that ranks do not. The system depends on the belief that the race is fair, because nobody runs a race they believe is rigged. Giving up is not the answer either: people who worked hard and found that it did not pay often reject effort altogether, which is its own trap. I would also take an advantage if one were offered, since everyone protects their own family first. What would change my view is evidence that a student from a village without coaching had the same chance of a top rank as one who had spent two years in a coaching centre in Kota.</p>
 <h2>Discussion</h2>
 <p>Several conclusions are shared across the evidence. The first is that the techniques are old and the tools are new. Every technique in the simulation was described by Le Bon, Bernays, Lippmann or Machiavelli long before it was measured; what has changed is scale, speed and the ability to test and combine techniques automatically. The second is that combinations are dangerous while they go unnoticed. Each technique alone produced a modest shift, but combined techniques moved most simulated agents, which suggests that regulating single techniques may miss their combination. The language-model results add a condition: when one element of a combination is conspicuous, people may recognise the whole as manipulation. The third is that whoever sets the default sets the outcome, in the simulation and in the business cases alike. The fourth is that intelligence is not sufficient protection while time is. Deliberative agents resisted only when they had time, urgency was the technique that disarmed them, and the simplest defence was to slow down.</p>
@@ -461,6 +552,7 @@ body { font-family: Georgia, 'Times New Roman', serif; font-size: 10pt; line-hei
 <p>Eady, G., Paskhalis, T., Zilinsky, J., Bonneau, R., Nagler, J., &amp; Tucker, J. A. (2023). Exposure to the Russian Internet Research Agency foreign influence campaign on Twitter in the 2016 US election and its relationship to attitudes and voting behavior. <em>Nature Communications, 14</em>, 62.</p>
 <p>Eisend, M., van Reijmersdal, E. A., Boerman, S. C., &amp; Tarrahi, F. (2020). A meta-analysis of the effects of disclosing sponsored content. <em>Journal of Advertising, 49</em>(3), 344–366.</p>
 <p>Fagerlin, A., Wang, C., &amp; Ubel, P. A. (2005). Reducing the influence of anecdotal reasoning on people's health care decisions: Is a picture worth a thousand statistics? <em>Medical Decision Making, 25</em>(4), 398–405.</p>
+<p>FINRA Investor Education Foundation &amp; NORC at the University of Chicago. (2022). <em>Investors in the United States: The changing landscape</em>. FINRA Investor Education Foundation.</p>
 <p>Frederick, S., Lee, L., &amp; Baskin, E. (2014). The limits of attraction. <em>Journal of Marketing Research, 51</em>(4), 487–507.</p>
 <p>Hackenburg, K., &amp; Margetts, H. (2024). Evaluating the persuasive influence of political microtargeting with large language models. <em>Proceedings of the National Academy of Sciences, 121</em>(24), e2403116121.</p>
 <p>Harris, T. (2017, April). <em>How a handful of tech companies control billions of minds every day</em> [Video]. TED Conferences.</p>
