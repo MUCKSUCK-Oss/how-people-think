@@ -428,9 +428,9 @@ The *Predictive History* channel is useful as a **case study of persuasion techn
 
 This is a large-scale "default" too: a belief everyone grows up with and rarely examines.
 
-*Does India's exam system feel like a fair race to me?*
+*Is India's school and exam system the problem?*
 
-**My view:** No, but not for the reason people usually give. The exam paper is the same for everyone; what isn't the same is everything before it: coaching that costs lakhs, living in a city with the good institutes, parents who know how the system works. And after the exam, who you know still matters more than the rank: referrals, contacts and how you present yourself open doors that marks don't. The system needs us to believe the race is fair, because nobody runs a race they think is rigged. Still, I don't think the answer is to give up. People who worked hard and found it didn't pay off often reject effort completely, and that is its own trap. And honestly, if I had the chance to get the advantage, I'd take it too; everyone protects their own family first. What would change my mind: if a student from a village with no coaching had the same chance of a top rank as a student who spent two years in Kota. Until the numbers show that, it's a race with different starting lines.
+**My view:** India's system is actually an interesting one, and the system itself is good. A lot of people say the system is messed up and society is bad because of the system. I don't agree: the system is fine, the people running it are the problem. CBSE offers a huge number of subjects (dozens of academic electives plus around 40 skill subjects; I had heard 96, which I could not confirm) [CHECK: CBSE Senior School Curriculum 2025–26]. But schools only give us PCM, PCB, commerce with maths, commerce, humanities with maths or humanities. They don't have the infrastructure or the capability to offer so many options. Some very good schools give real choice, but even big chains like DPS mostly give PCM and PCB, and then add psychology like it matters. So the board gives the choice on paper, and the school decides what we actually get.
 
 ### 6.9 Platforms and AI: the people who build the machines explain them
 *(Added 6 Nov 2026 from WTF Ep 2 "Social Media" and Ep 4 "ChatGPT"; see `sources/topic_notes/`.)*
