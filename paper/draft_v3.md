@@ -1,5 +1,7 @@
 # How Choices Are Made For Us: Old Tricks, New Tools
 
+> ⚠ **Old version, kept only as a record. It has known mistakes.** Please read the corrected paper instead: [`paper/journal/paper.md`](journal/paper.md).
+
 *Third draft, 16 Nov 2026. It reorganises the second draft into three parts (how people think and choose; how choices are made for us; what it means), adds Section 7.1 on old rulers' tricks, and includes the second film test (Section 7.5). No findings were changed. The earlier drafts are kept as `paper/archive/draft_v1.md` and `paper/archive/draft_v2.md`. Everything here is a starting point for you to rewrite in your own voice.*
 
 **How to use this draft**

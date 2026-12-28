@@ -2,36 +2,36 @@
 
 **How are people's choices steered by companies, media, institutions and the people they trust, and what protects them?**
 
-An independent research project by **Maulik** (Class 11, India), started October 2026. It combines old writing on persuasion, published psychology experiments, real cases from India and abroad, and two kinds of simulation: a rule-based agent model, and pre-registered experiments with AI "people".
+An independent research project by **Maulik** (Class 11, India), started October 2026. It combines old writing on persuasion, published psychology experiments, real cases from India and abroad, and two kinds of simulation: a rule-based agent model, and experiments with AI "people" whose predictions were written down and dated before each run (not in an official registry).
 
-📄 **Current paper draft:** [`paper/draft_v3.md`](paper/draft_v3.md) (three parts: how people think and choose; how choices are made for us; what it means)
+📄 **Current paper:** [`paper/journal/paper.md`](paper/journal/paper.md) (corrected 28 December 2026 after a full check of its claims, numbers and references). [`paper/draft_v3.md`](paper/draft_v3.md) is an old version with known mistakes.
 
 ---
 
 ## Main findings so far
 
-**AI-people experiments** (about 2,350 decisions, 7 topics, predictions saved before each run):
+**AI-people experiments** (2,926 decisions, 8 topics). AI people are not real people: these are ideas to test, and most groups are small (14 to 48).
 
 | Finding | Example |
 |---|---|
-| Stories about "people like us" beat advertising | Choosing a ₹30 lakh (about $34,000) study-abroad route through an agent: 10% with basic facts → **65%** after "the neighbour's son sends ₹40,000 (about $450) home a month" |
-| The same fear works from a doctor and fails from an ad | "Ticking time bomb" from a cardiologist: stent choices 43% → 64%. "Could be something serious" from a clinic ad: MRI choices 43% → 36% |
-| People are easier to push when deciding for someone they love | After the doctor's warning: 86% of sons and daughters chose the stent, against 43% of patients |
-| Honest disclosure undoes most tricks, but not stories or desperation | Canada: 65% → 10% with honest facts. Instant-loan app for someone ashamed to ask family: 71% → 71% |
-| Party supporters judge a policy by who proposed it | The same policy scored 5.5 of 7 from their own party and 2.9 from the rival, in all 8 countries tested |
-| Fake "local" accounts move the undecided, and exposing them backfires on the sender | 12 fake parent posts cut vaccination 62% → 31% (undecided parents 88% → 0%); a label saying a foreign government ran them brought it to 75% |
-| FOMO works through friends, and "9 in 10 lose" only shrinks the bet | A friend's gains: careful people investing 12% → 31%. "9 in 10 lose money": 60% → 56%. The friend admitting their losses: → 29% |
-| Hidden fees backfire when an honest price is in view; friction works until loud tricks expose it | Honest but dearer ticket site kept 50%, fee-at-checkout site 21%. Phone-only cancelling kept 42% paying; adding guilt buttons on top: 8% |
-| Unfairness angers people more than privacy loss | "Other users see this seat for $279" cut flight booking from 43% to 14% |
+| In some decisions, a personal story moved choices more than anything else | Study in Canada through an agent (about ₹30 lakh): 10% with basic facts, 25% with the agent's promises, **65%** when a neighbour's story and "300 people from here have gone" were added. A stent: 43%, and **93%** after a neighbour's and a cousin's stories |
+| In other decisions, a story did little or nothing | Birth hospital: 50% to 43% after a close friend's story. Crypto token: 62% to 67% after a friend's gains |
+| Honest disclosure worked in some cases and not in others | Canada: 65% to 10%. Stent: 100% to 29%. Private college: no change (20% before and after). Instant loan: 57% to 43%, two of 14 people |
+| Party supporters judged a policy by who proposed it | The same policy scored 5.5 of 7 from their own party and 2.9 from the rival. Party loyalty was written into these AI people, so the size means little |
+| Fake "local" accounts moved the undecided, and exposing them backfired on the sender | 12 fake parent posts cut vaccination from 62% to 31% (undecided parents 88% to 0%). A label saying a foreign government ran them brought it to 75% |
+| Loud selling could backfire | Crypto token: 62% to 47% after an influencer's "LAST CHANCE" message |
+| Hidden fees lost buyers when an honest price was in view | A dearer but honest ticket site kept 50% of buyers; the same site with fees added at checkout kept 21% |
+| Obvious tricks could undo a quiet one | Phone-only cancelling kept 42% paying (8% with an easy button). With guilt buttons and other loud tricks added: 4%, plus 4% who took a discount |
+| An unfair price put people off more than lost privacy | "The same seat is $279 for other users" cut flight booking from 43% to 14% |
 
 **Rule-based simulation** (1,000 simulated people, tricks tuned to published experiments):
 - Single tricks move a 50/50 choice by 6–21 points.
-- Five stacked tricks reach roughly 80–90%.
-- The default is the strongest single trick.
+- Five tricks together move it from 50% to about 87%, a shift of 37 points. Part of this size is built into the model.
+- The default is the strongest single trick, largely because it was set to match a human study.
 - Slowing down protects more than learning the tricks in advance.
-- Checked across 1,408 combinations of assumptions (SALib).
+- Across 1,408 combinations of assumptions (SALib), the five tricks together always beat every single one.
 
-⚠ **AI people matched humans in direction on 3 of 3 classic experiments, but in size on only 1.** All AI-people results are read as directions, not exact human percentages. Details and limits: [`paper/draft_v3.md`](paper/draft_v3.md), Sections 5 and 13.
+⚠ **AI people matched humans in direction on 3 of 3 classic experiments, but came close in size on only 1.** All AI-people results are read as directions, not exact human percentages. Details and limits: [`paper/journal/paper.md`](paper/journal/paper.md), "Study 2" and "Limitations".
 
 ---
 
@@ -39,13 +39,14 @@ An independent research project by **Maulik** (Class 11, India), started October
 
 ```
 paper/                     The paper
-  draft_v3.md              current draft (about 18,000 words)
+  journal/                 current paper (paper.md, paper.html)
+  draft_v3.md              old draft with known mistakes, kept as a record
   archive/                 earlier drafts and the strict review of draft 1
 
 simulation/
   requirements.txt         Python packages (for the SALib / NDlib checks only)
   rule_based/              agent-based model of stacked tricks (standard library only)
-  ai_people/               pre-registered experiments with AI "people"
+  ai_people/               experiments with AI "people", predictions written first
     ai_person.py           shared helper: one fresh AI-person call
     classics/              method check: framing, default, sunk cost vs human results
     universities/          coaching ads, private colleges, study-abroad agents
@@ -54,6 +55,7 @@ simulation/
     politics/              the same policy under different party labels, 8 countries
     state_ops/             fake-account campaigns (secret agencies, meme wars), 8 countries
     fomo/                  FOMO and risky investing, 8 countries
+    movies/                invented army and spy films, 8 countries
     corporations/          drip pricing and subscription traps, 6 countries
     earbuds_pilot/         the first test of the method (superseded)
     RELATED_WORK.md        papers on using AI models to simulate people
@@ -115,14 +117,14 @@ Each AI person is a separate, fresh call to Claude Haiku. The person has no tool
 
 ## Research rules followed
 1. **Research each topic before simulating it.**
-2. **Write predictions and commit them before running.** Wrong predictions are reported as wrong (51 of 94 fully right so far).
+2. **Write predictions and commit them before running.** Wrong predictions are reported as wrong (62 of 118 fully right).
 3. **Small pilot first.** If a design change is needed, record it before re-running.
 4. **Label what was actually read.** Most papers were checked through abstracts or reliable summaries; anything unconfirmed is marked **[CHECK]**.
 5. **Balance:** cases from India and abroad, and from both left and right.
 
 ## Status
-- **Done (researched, simulated and in the paper):** universities, healthcare, personal targeting, world politics (party labels in 8 countries), secret agencies and meme wars (fake-account campaigns, 8 countries), FOMO (risky investing, 8 countries), corporations (drip pricing and subscription traps, 6 countries).
-- **Next:** writing my own parts of the paper (all eight topics are now simulated and in the paper).
+- **Done (researched, simulated and in the paper):** universities, healthcare, personal targeting, world politics (party labels in 8 countries), secret agencies and meme wars (fake-account campaigns, 8 countries), FOMO (risky investing, 8 countries), corporations (drip pricing and subscription traps, 6 countries), movies and propaganda (8 countries).
+- **Still to fix in the paper:** sources for the podcast episodes and most of the historical cases, and one reference (Roozenbeek & van der Linden, 2019) whose 2026 correction I have not been able to read.
 - **Not yet done:** testing the key results with real people (with consent and an ethics check).
 
 ## Copyright and privacy
