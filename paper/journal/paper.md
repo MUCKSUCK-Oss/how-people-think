@@ -81,7 +81,7 @@ Table 2 shows the share of agents choosing A under each technique and under the 
 
 Repetition showed diminishing returns: one exposure raised the share choosing A to 53.7%, five to 58.9% and twenty to 63.1%. A fact-check reduced the effect by about 60% without removing it, although this figure is an assumption chosen to match the direction rather than the size of published findings.
 
-The effects of thinking style and of protective measures are shown in Table 3. Under the combined attack, intuitive agents reached 90.2% and deliberative agents 84.2%, a modest difference. In this model the difference is small because urgency removes the time deliberative agents need. Learning the techniques in advance (prebunking) reduced the combined effect only slightly, to 85.0%, whereas slowing down reduced it to 73.1%, and both together to 71.2%. The weak effect of prebunking is consistent with van der Linden's remark, in an interview for the American Psychological Association's *Speaking of Psychology* podcast (American Psychological Association, n.d.), that resistance gains of about 60% in laboratory settings fall to about 10% for a short advertisement in the field. Even both protections together left 71% choosing A, mainly because a default still works on agents who never examine the options.
+The effects of thinking style and of protective measures are shown in Table 3. Under the combined attack, intuitive agents reached 90.2% and deliberative agents 84.2%, a modest difference. In this model the difference is small because urgency removes the time deliberative agents need. Learning the techniques in advance (prebunking) reduced the combined effect only slightly, to 85.0%, whereas slowing down reduced it to 73.1%, and both together to 71.2%. The weak effect of prebunking is consistent with van der Linden's remark, in an interview for the American Psychological Association's *Speaking of Psychology* podcast (Mills, 2023), that, by his rough estimate, resistance gains of about 60% in laboratory settings fall to about 10% for a short advertisement in the field. Even both protections together left 71% choosing A, mainly because a default still works on agents who never examine the options.
 
 <p class="caption"><b>Table 3.</b> Share choosing A under the combined attack, by thinking style and protective measure</p>
 
@@ -220,17 +220,17 @@ In the second film scenario, 48 new agents read a thriller in which a senior opp
 
 ## Influence in Practice: From Ancient Rulers to Platforms
 
-The experimental and simulated findings can be compared with how influence has been practised. Rulers needed people to obey, fight, pay and believe long before advertising existed, and across more than 3,000 years the same few moves recur. Ramesses II carved the Battle of Kadesh on temple walls as a personal victory, although the battle was a stalemate and the Hittites also claimed to have won. Ashoka's edicts expressed remorse for the conquest of Kalinga, but at the sites in Kalinga itself that edict was omitted and local officials received instructions on order instead: one ruler, a different message for each region. Augustus claimed to have restored the Republic while holding the army, provinces and treasury, and his own account never names his rival Mark Antony. A Mughal court painting shows Jahangir embracing the Shah of Persia, although the two never met. Napoleon wrote his own army bulletins and closed most newspapers, the Vernacular Press Act of 1878 in British India censored only papers in Indian languages, and Stalin had executed officials painted out of photographs (King, 1997). Four moves persist through these cases: leaving things out, repeating the hero story, controlling the channel and tailoring the message. What changed is speed, precision and measurement. Ashoka could vary his message by region; an application can vary it by person, test different versions and keep the one that works. Studies of Nazi radio (Adena et al., 2015) and a Chinese state-backed film (Yao, 2024) suggest that the effect of propaganda depends on what people already lean toward and that it can backfire on sceptics, although other experiments in China found larger effects on people who normally avoid propaganda (Shen, 2026).
+The experimental and simulated findings can be compared with how influence has been practised. Rulers needed people to obey, fight, pay and believe long before advertising existed, and across more than 3,000 years the same few moves recur. Ramesses II carved the Battle of Kadesh on temple walls as a personal victory, although the result was indecisive and the Hittites also claimed success (McShane, 2022). Ashoka's edicts expressed remorse for the conquest of Kalinga, but at the two sites in Kalinga itself that edict was left out, and separate edicts there told local officials to govern fairly and avoid unjust punishment (Hultzsch, 1925). Why it was left out is not known, but the result was one ruler with a different message for one region. Augustus claimed to have restored the Republic while holding the army, provinces and treasury, and his own account never names his rival Mark Antony (Augustus, n.d.). A Mughal court painting shows Jahangir embracing the Shah of Persia, a scene he is said to have dreamed, since the two never met (Abu'l Hasan, ca. 1618). Napoleon dictated at least some of his army bulletins himself (Bourrienne, 2004) and closed most of the political newspapers in Paris (McIlvenna, n.d.), the Vernacular Press Act of 1878 in British India was aimed at publications in "Oriental languages" (Das Gupta, 1977), and Stalin had executed officials painted out of photographs (King, 1997). Four moves persist through these cases: leaving things out, repeating the hero story, controlling the channel and tailoring the message. What changed is speed, precision and measurement. Ashoka could vary his message by region; an application can vary it by person, test different versions and keep the one that works. Studies of Nazi radio (Adena et al., 2015) and a Chinese state-backed film (Yao, 2024) suggest that the effect of propaganda depends on what people already lean toward and that it can backfire on sceptics, although other experiments in China found larger effects on people who normally avoid propaganda (Shen, 2026).
 
-Earlier episodes show the same continuity. Caesar's will gave every Roman citizen money and opened his gardens to the public, a gift that created a debt, much like pre-election cash promises today. Augustus supported Vergil's *Aeneid* as a school text, the emperor's face appeared on every coin, and Athens' state theatre festival taught citizens to be democrats. In my reading, the most striking parallel is that crowds punish uncomfortable truth: Euripides' *The Trojan Women*, staged after Athens' massacre at Melos, failed to win the prize, in the same city that later executed Socrates. People say they value truth, yet those who insist on it are pushed out, then as now. I doubt that any present-day technique lacks an ancient version. The difference is precision: Alexander adopted one symbol that pleased two audiences at once, whereas an algorithm can now build a different message for each person and test it on millions before anyone sees it. Harris (2017) made the same point: people who gossiped by telephone in the 1970s did not have a hundred engineers on the other end who understood their psychology.
+Earlier episodes show the same continuity. Caesar's will gave every Roman citizen money and opened his gardens to the public (Suetonius, 2004), in my reading a gift that created a sense of debt which his heir could use, much like pre-election cash promises today. Augustus had Vergil's *Aeneid* edited and saved after the poet's death, against the poet's own wish (Suetonius, 1914), and the emperor's portrait became a normal feature of coins (Wallace-Hadrill, 1986). Athens' state theatre festival is often read as a lesson in citizenship, although others doubt that it was specifically democratic (Rhodes, 2003). One parallel strikes me most. Euripides' *The Trojan Women*, probably staged months after Athens' massacre at Melos, came second in the contest (Griffith & Most, 2013), in the same city that later executed Socrates. We do not know why it lost, but in my view people say they value truth, yet often push out those who insist on it, then as now. I doubt that any present-day technique lacks an ancient version. The difference is precision: Alexander was greeted as the son of Ammon (Plutarch, n.d.), a god known to both Egyptians and Greeks, so one title could speak to two audiences at once, whereas an algorithm can now build a different message for each person and test it on millions before anyone sees it. Harris (2017) made the same point: people who gossiped by telephone in the 1970s did not have a hundred engineers on the other end who understood their psychology.
 
-Present-day cases come from about 155 long-form episodes, 44 of 70 episodes of the *WTF* podcast and 111 of 182 lectures on the *Predictive History* channel, searched by keyword and read in the relevant passages. Because cases were selected rather than sampled, they show that a technique is used but not how common it is. Several cases illustrate the authority channel. Because prescription drugs cannot be advertised to the public in India, a pharmaceutical guest explained, a large share of a drug's price pays for representatives who visit doctors, so that the doctor becomes the channel; in United States data, even a single industry-paid meal is associated with more prescribing of the promoted brand (DeJong et al., 2016). The same guest described a company keeping its logo on screen for over a second in advertisements for its non-prescription products so that the name became familiar, an application of the mere-exposure effect (Zajonc, 1968). Executives described dominance of distribution, the shelf, the app store or the habit, as their real advantage, which works partly like a default, since people take what is already in front of them. Guests argued that engagement-driven platforms reward anger; in line with this, each moral-emotional word in a tweet was associated with about 20% more retweets (Brady et al., 2017).
+Present-day cases come from about 155 long-form episodes, 44 of 70 episodes of the *WTF* podcast and 111 of 182 lectures on the *Predictive History* channel, searched by keyword and read in the relevant passages. Because cases were selected rather than sampled, they show that a technique is used but not how common it is. Several cases illustrate the authority channel. Prescription drugs cannot be advertised to the public in India. Rajeev Juneja of Mankind Pharma described employing about 17,000 representatives, whose visits and relationships shape which brand a doctor prescribes, so that the doctor becomes the channel (Kamath, 2026b); in United States data, even a single industry-paid meal is associated with more prescribing of the promoted brand (DeJong et al., 2016). The same guest described a company keeping its logo on screen for over a second in advertisements for its non-prescription products so that the name became familiar, an application of the mere-exposure effect (Zajonc, 1968). One executive said that a consumer company's advantage can become its distribution even when its product slips, at least for a while (Kamath, 2025b). In my reading this works partly like a default, since people take what is already in front of them. Yuval Noah Harari argued that engagement-driven platforms reward anger (Kamath, 2026a); in line with this, each moral-emotional word in a tweet was associated with about 20% more retweets (Brady et al., 2017).
 
-The case of Bryan Johnson, an entrepreneur who reportedly takes about 100 supplements a day and directs followers to his own products, illustrates authority based on personal commitment rather than expertise; a physician on the same panel stated that parts of the regimen have no evidence behind them. In my judgement Johnson is the more convincing of the two, because people are persuaded less by a speaker's education than by who the speaker is and how they speak. Asked whose advice I would follow about which medicine to take, however, I would choose the physician. Being convincing and being the right person to trust are different things, and the healthcare results above show how easily the first can be borrowed by the second.
+The case of Bryan Johnson, an entrepreneur who says he takes about 100 pills a day and sells his own products, illustrates authority based on personal commitment rather than expertise. Another guest on the same panel said that Johnson does more right than wrong but that most of the experimental parts of his routine are unvalidated (Kamath, 2025a). In my judgement Johnson is convincing because he lives what he sells, and people are often persuaded less by a speaker's education than by who the speaker is and how they speak. For a decision about medicine, however, I would ask a doctor, not him. Being convincing and being the right person to trust are different things, and the healthcare results above show how easily the first can be borrowed by the second.
 
 ### A Persuader Studied in Action
 
-The *Predictive History* channel is useful as a case study of persuasion rather than as a source of facts, because its techniques can be observed across more than a hundred lectures. In the lectures I read, I noticed five recurring techniques; I did not count them. First, the presenter advertises his successful predictions and stays silent about his misses, which invites the hindsight bias in his audience. Second, he sets tests that sound falsifiable but lie years in the future, so that they cannot be checked while the audience is still deciding whether to trust him. Third, he links people and events in long chains of loose connections, the kind of pattern-seeking that predicts belief in conspiracy theories. Fourth, he uses personal stories, which lower a listener's critical guard. Fifth, he hints that he holds knowledge others do not. The channel also repeats antisemitic and "replacement" conspiracy tropes, sometimes introduced with a disclaimer that the remark is not meant as prejudice; these are recorded here only as examples of how prejudice is packaged, never as fact.
+The *Predictive History* channel is useful as a case study of persuasion rather than as a source of facts, because its techniques can be observed across more than a hundred lectures. In the lectures I read, I noticed five recurring techniques; I did not count them. First, the presenter often advertises his successful predictions (Predictive History, 2026e) and says much less about his misses, although he does sometimes admit one (Predictive History, 2026d); this may invite hindsight bias in his audience. Second, he sets tests that sound falsifiable but lie years in the future, so that they cannot be checked while the audience is still deciding whether to trust him. Third, he links people and events in long chains of loose connections (Predictive History, 2026b). Fourth, he uses personal stories, which may lower a listener's critical guard. Fifth, he hints that he holds knowledge others do not; the second, fourth and fifth techniques all appear in one lecture (Predictive History, 2026e). The channel also repeats antisemitic and "replacement" conspiracy tropes, sometimes introduced with a disclaimer that the remark is not meant as prejudice (Predictive History, 2026a, 2026c); these are recorded here only as examples of how prejudice is packaged, never as fact.
 
 Why do so many people watch such a channel? In my view, audiences drawn to politics and grand theories want certainty: they want the world to work like a mathematical equation. A channel that connects the dots sells that certainty, and it also makes listeners feel intelligent, among the few who see the truth. Marketing works by selling what people feel they lack, and this kind of content sells the feeling of understanding. The same need helps explain why content built on grievance and hatred earns so well online.
 
@@ -238,7 +238,7 @@ My own experience as a viewer followed a clear course. After the first video I t
 
 ### Institutions as Defaults
 
-Institutions can also act as defaults. Ruchir Sharma, a guest on *WTF*, argued that capitalism does not require equal outcomes but does require a feeling of equal opportunity. Across 25 years of survey data, more unequal countries believe more strongly in meritocracy (Mijs, 2021), and children from the richest 1% of American families are more than twice as likely as middle-class children with the same test scores to attend the most selective colleges (Chetty et al., 2026). India's school system, in my view, is better designed than its critics claim. Many people say the system is broken and that society suffers because of it; I disagree. The system is sound, and the fault lies with the people and institutions who are supposed to carry it out. The Central Board of Secondary Education lets senior-secondary students combine languages with about two dozen academic electives, from psychology and sociology to legal studies and fine arts, and 43 skill subjects (Central Board of Secondary Education, 2025). In my experience, most schools nevertheless offer only a few fixed streams: physics, chemistry and mathematics; physics, chemistry and biology; commerce with or without mathematics; and humanities with or without mathematics. They do not have the teachers or the infrastructure to offer more, so the choice that exists on paper never reaches most students. Even well-known private school chains largely offer the same streams, with a subject such as psychology added almost as a token. A few elite schools offer a genuinely wide range, which means that the subjects a student can actually choose depend on the school their family can afford. The board writes the menu, but the school serves it, and the school's limits become the student's default, the same default effect that appears throughout this article.
+Institutions can also act as defaults. Ruchir Sharma, a guest on *WTF*, argued that capitalism does not require equal outcomes but does require a feeling of equal opportunity (Kamath, 2025c). Across 25 years of survey data, more unequal countries believe more strongly in meritocracy (Mijs, 2021), and children from the richest 1% of American families are more than twice as likely as middle-class children with the same test scores to attend the most selective colleges (Chetty et al., 2026). India's school system, in my view, is better designed than its critics claim. Many people say the system is broken and that society suffers because of it; I disagree. The system is sound, and the fault lies with the people and institutions who are supposed to carry it out. The Central Board of Secondary Education lets senior-secondary students combine languages with about two dozen academic electives, from psychology and sociology to legal studies and fine arts, and 43 skill subjects (Central Board of Secondary Education, 2025). In my experience, most schools nevertheless offer only a few fixed streams: physics, chemistry and mathematics; physics, chemistry and biology; commerce with or without mathematics; and humanities with or without mathematics. They do not have the teachers or the infrastructure to offer more, so the choice that exists on paper never reaches most students. Even well-known private school chains largely offer the same streams, with a subject such as psychology added almost as a token. A few elite schools offer a genuinely wide range, which means that the subjects a student can actually choose depend on the school their family can afford. The board writes the menu, but the school serves it, and the school's limits become the student's default, the same default effect that appears throughout this article.
 
 ## Discussion
 
@@ -280,15 +280,17 @@ The question I would like to test next is whether these results hold for real pe
 
 <div class="refs" markdown="1">
 
-Adena, M., Enikolopov, R., Petrova, M., Santarosa, V., & Zhuravskaya, E. (2015). Radio and the rise of the Nazis in prewar Germany. *The Quarterly Journal of Economics, 130*(4), 1885–1939.
+Abu'l Hasan. (ca. 1618). *Jahangir embracing Shah Abbas* [Painting]. Freer Gallery of Art, Smithsonian Institution (F1945.9). https://asia-archive.si.edu/interactives/worlds-within-worlds/zoom/jahangir-embracing-shah-abbas.html
 
-American Psychological Association. (n.d.). *Speaking of Psychology* [Audio podcast episode with S. van der Linden]. https://youtu.be/EIFSofwEoOc
+Adena, M., Enikolopov, R., Petrova, M., Santarosa, V., & Zhuravskaya, E. (2015). Radio and the rise of the Nazis in prewar Germany. *The Quarterly Journal of Economics, 130*(4), 1885–1939.
 
 Arnold, J. R., Reckendorf, A., & Wintersieck, A. L. (2021). Source alerts can reduce the harms of foreign disinformation. *Harvard Kennedy School Misinformation Review, 1*(7). https://doi.org/10.37016/mr-2020-68
 
 Asch, S. E. (1951). Effects of group pressure upon the modification and distortion of judgments. In H. Guetzkow (Ed.), *Groups, leadership and men* (pp. 177–190). Carnegie Press.
 
 Ashokkumar, A., Hewitt, L., Ghezae, I., & Willer, R. (2026). Large language models can predict the results of social science experiments. *Nature, 656*(8126), 115–122. https://doi.org/10.1038/s41586-026-10742-x
+
+Augustus. (n.d.). *The deeds of the divine Augustus* (T. Bushnell, Trans.). Internet Classics Archive. https://classics.mit.edu/Augustus/deeds.html (Original work published 14 C.E.)
 
 Bail, C. A., Guay, B., Maloney, E., Combs, A., Hillygus, D. S., Merhout, F., Freelon, D., & Volfovsky, A. (2020). Assessing the Russian Internet Research Agency's impact on the political attitudes and behaviors of American Twitter users in late 2017. *Proceedings of the National Academy of Sciences, 117*(1), 243–250.
 
@@ -301,6 +303,8 @@ Bing, C., & Schectman, J. (2024, June 14). Pentagon ran secret anti-vax campaign
 Blake, T., Moshary, S., Sweeney, K., & Tadelis, S. (2021). Price salience and product choice. *Marketing Science, 40*(4), 619–636.
 
 Bond, R., & Smith, P. B. (1996). Culture and conformity: A meta-analysis of studies using Asch's (1952b, 1956) line judgment task. *Psychological Bulletin, 119*(1), 111–137.
+
+Bourrienne, L. A. F. de. (2004). *Memoirs of Napoleon Bonaparte*. Project Gutenberg. https://www.gutenberg.org/ebooks/3567
 
 Brader, T., & Tucker, J. A. (2012). Following the party's lead: Party cues, policy opinion, and the power of partisanship in three multiparty systems. *Comparative Politics, 44*(4), 403–415.
 
@@ -320,6 +324,8 @@ Cohen, G. L. (2003). Party over policy: The dominating impact of group influence
 
 Coppock, A., Hill, S. J., & Vavreck, L. (2020). The small effects of political advertising are small regardless of context, message, sender, or receiver: Evidence from 59 real-time randomized experiments. *Science Advances, 6*(36), eabc4046.
 
+Das Gupta, U. (1977). The Indian press 1870–1880: A small world of journalism. *Modern Asian Studies, 11*(2), 213–235. https://doi.org/10.1017/S0026749X00015092
+
 Deffuant, G., Neau, D., Amblard, F., & Weisbuch, G. (2000). Mixing beliefs among interacting agents. *Advances in Complex Systems, 3*(1–4), 87–98.
 
 DeJong, C., Aguilar, T., Tseng, C.-W., Lin, G. A., Boscardin, W. J., & Dudley, R. A. (2016). Pharmaceutical industry–sponsored meals and physician prescribing patterns for Medicare beneficiaries. *JAMA Internal Medicine, 176*(8), 1114–1122.
@@ -333,6 +339,8 @@ Fagerlin, A., Wang, C., & Ubel, P. A. (2005). Reducing the influence of anecdota
 Fontes, A., Meagher, K., Mulford, B., Bloomfield, A., Ganem, R., Valdes, O., & Mottola, G. (2023). *New investors 2022: Entering the market in novel and traditional ways*. FINRA Investor Education Foundation. https://www.finrafoundation.org/sites/finrafoundation/files/New-Investors-2022-Entering-The-Market-In-Novel-and-Traditional-Ways.pdf
 
 Frederick, S., Lee, L., & Baskin, E. (2014). The limits of attraction. *Journal of Marketing Research, 51*(4), 487–507.
+
+Griffith, M., & Most, G. W. (2013). The Trojan women: Introduction. In D. Grene & R. Lattimore (Eds.), *Euripides III* (3rd ed.). University of Chicago Press.
 
 Hackenburg, K., & Margetts, H. (2024). Evaluating the persuasive influence of political microtargeting with large language models. *Proceedings of the National Academy of Sciences, 121*(24), e2403116121.
 
@@ -348,9 +356,21 @@ Hegselmann, R., & Krause, U. (2002). Opinion dynamics and bounded confidence: Mo
 
 Huber, J., Payne, J. W., & Puto, C. (1982). Adding asymmetrically dominated alternatives: Violations of regularity and the similarity hypothesis. *Journal of Consumer Research, 9*(1), 90–98.
 
+Hultzsch, E. (Ed. & Trans.). (1925). *Inscriptions of Asoka* (New ed.). Clarendon Press.
+
 Johnson, E. J., & Goldstein, D. (2003). Do defaults save lives? *Science, 302*(5649), 1338–1339.
 
 Kalla, J. L., & Broockman, D. E. (2018). The minimal persuasive effects of campaign contact in general elections: Evidence from 49 field experiments. *American Political Science Review, 112*(1), 148–166.
+
+Kamath, N. (Host). (2025a, February 1). *Ep #21 | WTF is longevity? | Nikhil ft. Nithin Kamath, Bryan Johnson, Prashanth, Jitendra & Seema* [Video podcast episode]. YouTube. https://www.youtube.com/watch?v=fEUoJSTYtyc
+
+Kamath, N. (Host). (2025b, June 28). *From Ghaziabad to Silicon Valley: Nikhil Kamath x Nikesh Arora | People by WTF | Ep. 11* [Video podcast episode]. YouTube. https://www.youtube.com/watch?v=vPvnzWoK24Q
+
+Kamath, N. (Host). (2025c, September 2). *India vs. China vs. US: Who wins the next decade? | WTF is Finance | Ep 1 ft. Ruchir Sharma* [Video podcast episode]. YouTube. https://www.youtube.com/watch?v=lTCzIDITaac
+
+Kamath, N. (Host). (2026a, February 11). *Yuval Noah Harari: Stories, power & why truth doesn't matter | Nikhil Kamath | People by WTF* [Video podcast episode]. YouTube. https://www.youtube.com/watch?v=N0S048D2tj4
+
+Kamath, N. (Host). (2026b, June 17). *Two pharma giants who'd never met | Mankind & Dr. Reddy's | WTF is Pharma?* [Video podcast episode]. YouTube. https://www.youtube.com/watch?v=WMRO9dvD5T0
 
 Kaustia, M., & Knüpfer, S. (2012). Peer performance and stock market entry. *Journal of Financial Economics, 104*(2), 321–338.
 
@@ -374,13 +394,19 @@ Machiavelli, N. (1532). *Il principe* [The prince]. Antonio Blado.
 
 Maron, D. J., Hochman, J. S., Reynolds, H. R., Bangalore, S., O'Brien, S. M., Boden, W. E., Chaitman, B. R., Senior, R., López-Sendón, J., Alexander, K. P., Lopes, R. D., Shaw, L. J., Berger, J. S., Newman, J. D., Sidhu, M. S., Goodman, S. G., Ruzyllo, W., Gosselin, G., Maggioni, A. P., . . . Rosenberg, Y. (2020). Initial invasive or conservative strategy for stable coronary disease. *New England Journal of Medicine, 382*(15), 1395–1407. https://doi.org/10.1056/NEJMoa1915922
 
+McIlvenna, U. (n.d.). *How Napoleon tried to silence the press*. History.com. https://www.history.com/articles/napoleon-press-censorship
+
 McPherson, M., Smith-Lovin, L., & Cook, J. M. (2001). Birds of a feather: Homophily in social networks. *Annual Review of Sociology, 27*, 415–444.
+
+McShane, R. B. (2022). *Battle of Kadesh*. EBSCO Research Starters. https://www.ebsco.com/research-starters/military-history-and-science/battle-kadesh
 
 Mercier, H. (2017). How gullible are we? A review of the evidence from psychology and social science. *Review of General Psychology, 21*(2), 103–122.
 
 Mijs, J. J. B. (2021). The paradox of inequality: Income inequality and belief in meritocracy go hand in hand. *Socio-Economic Review, 19*(1), 7–35.
 
 Milgram, S. (1963). Behavioral study of obedience. *Journal of Abnormal and Social Psychology, 67*(4), 371–378.
+
+Mills, K. (Host). (2023, November 29). Stopping the spread of misinformation, with Sander van der Linden, PhD [Video podcast episode]. In *Speaking of Psychology*. American Psychological Association. https://youtu.be/EIFSofwEoOc
 
 Modirrousta-Galian, A., & Higham, P. A. (2023). Gamified inoculation interventions do not improve discrimination between true and fake news: Reanalyzing existing research with receiver operating characteristic analysis. *Journal of Experimental Psychology: General, 152*(9), 2411–2437.
 
@@ -398,9 +424,23 @@ Perry, G., Brannigan, A., Wanner, R. A., & Stam, H. (2020). Credibility and incr
 
 Plato. (1998). *The republic* (B. Jowett, Trans.). Project Gutenberg. https://www.gutenberg.org/ebooks/1497 (Original work published ca. 375 B.C.E.)
 
+Plutarch. (n.d.). *Alexander* (J. Dryden, Trans.). Internet Classics Archive. https://classics.mit.edu/Plutarch/alexandr.html
+
+Predictive History. (2026a, July 31). *Emergency discussion #2: The blackmailing of Spain* [Video]. YouTube. https://www.youtube.com/watch?v=Z1G6WI1Q0M8
+
+Predictive History. (2026b, August 16). *Global meet-up #3 (New York City): The eschatology of capitalism* [Video]. YouTube. https://www.youtube.com/watch?v=5rDMq-5_xkM
+
+Predictive History. (2026c, September 15). *Global meet-up #5 (Toronto): Canada's corporate re-structuring* [Video]. YouTube. https://www.youtube.com/watch?v=hcuT_mpeTxo
+
+Predictive History. (2026d, September 25). *Emergency discussion #3: Xi visits Trump* [Video]. YouTube. https://www.youtube.com/watch?v=q7GdLK1xwAo
+
+Predictive History. (2026e, October 25). *Global meet-up #8 (Hong Kong): The occult of the meritocracy* [Video]. YouTube. https://www.youtube.com/watch?v=3xwJFjWcFow
+
 Reicher, S. D. (1984). The St. Pauls' riot: An explanation of the limits of crowd action in terms of a social identity model. *European Journal of Social Psychology, 14*(1), 1–21.
 
 Reicher, S. D., Spears, R., & Postmes, T. (1995). A social identity model of deindividuation phenomena. *European Review of Social Psychology, 6*(1), 161–198.
+
+Rhodes, P. J. (2003). Nothing to do with democracy: Athenian drama and the *polis*. *Journal of Hellenic Studies, 123*, 104–119. https://doi.org/10.2307/3246262
 
 Roozenbeek, J., & van der Linden, S. (2019). Fake news game confers psychological resistance against online misinformation. *Palgrave Communications, 5*, 65.
 
@@ -418,6 +458,10 @@ Shen, X. (2026). The effects of forced versus selective exposure to propaganda i
 
 Slothuus, R., & Bisgaard, M. (2021). How political parties shape public opinion in the real world. *American Journal of Political Science, 65*(4), 896–911.
 
+Suetonius. (1914). *Lives of illustrious men* (J. C. Rolfe, Trans.). Internet Ancient History Sourcebook. https://sourcebooks.web.fordham.edu/ancient/suet-viribus-rolfe.asp
+
+Suetonius. (2004). *The lives of the twelve Caesars* (A. Thomson, Trans.). Project Gutenberg. https://www.gutenberg.org/ebooks/6400
+
 Tannenbaum, M. B., Hepler, J., Zimmerman, R. S., Saul, L., Jacobs, S., Wilson, K., & Albarracín, D. (2015). Appealing to fear: A meta-analysis of fear appeal effectiveness and theories. *Psychological Bulletin, 141*(6), 1178–1204.
 
 Tappin, B. M., Wittenberg, C., Hewitt, L. B., Berinsky, A. J., & Rand, D. G. (2023). Quantifying the potential persuasive returns to political microtargeting. *Proceedings of the National Academy of Sciences, 120*(25), e2216261120.
@@ -425,6 +469,8 @@ Tappin, B. M., Wittenberg, C., Hewitt, L. B., Berinsky, A. J., & Rand, D. G. (20
 Tversky, A., & Kahneman, D. (1981). The framing of decisions and the psychology of choice. *Science, 211*(4481), 453–458.
 
 Vallone, R. P., Ross, L., & Lepper, M. R. (1985). The hostile media phenomenon: Biased perception and perceptions of media bias in coverage of the Beirut massacre. *Journal of Personality and Social Psychology, 49*(3), 577–585.
+
+Wallace-Hadrill, A. (1986). Image and authority in the coinage of Augustus. *Journal of Roman Studies, 76*, 66–87. https://doi.org/10.2307/300366
 
 Walter, N., & Tukachinsky, R. (2020). A meta-analytic examination of the continued influence of misinformation in the face of correction: How powerful is it, why does it happen, and how to stop it? *Communication Research, 47*(2), 155–177.
 
